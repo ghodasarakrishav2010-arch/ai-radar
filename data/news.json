@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-28T15:28:26+00:00",
+ "updated": "2026-11-28T23:39:21+00:00",
  "items": [
+  {
+   "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+   "source": "Hacker News",
+   "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T14:06:19+00:00",
+   "field": "",
+   "points": 47,
+   "image": "https://koppar.ai/blog/lte-modem-bring-up/cover.png",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "source": "Hacker News",
@@ -8,19 +20,19 @@
    "date": "2026-11-28",
    "ts": "2026-11-28T11:57:04+00:00",
    "field": "open-source",
-   "points": 81,
+   "points": 247,
    "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
-   "title": "Claude Code sabotage: preliminary benchmarking",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "source": "Hacker News",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "date": "2026-11-28",
    "ts": "2026-11-28T10:37:40+00:00",
    "field": "code",
-   "points": 300,
+   "points": 883,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -32,7 +44,7 @@
    "date": "2026-11-28",
    "ts": "2026-11-28T03:55:15+00:00",
    "field": "text",
-   "points": 38,
+   "points": 39,
    "image": "https://pbs.twimg.com/profile_images/2105266666829410304/Rtr4_Efn_400x400.jpg",
    "score": 0,
    "tier": "medium"
@@ -44,7 +56,7 @@
    "date": "2026-11-27",
    "ts": "2026-11-27T08:28:08+00:00",
    "field": "text",
-   "points": 742,
+   "points": 783,
    "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large",
    "score": 3,
    "tier": "top"
@@ -56,7 +68,7 @@
    "date": "2026-11-27",
    "ts": "2026-11-27T04:56:18+00:00",
    "field": "text",
-   "points": 204,
+   "points": 210,
    "image": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/images/dithers/claude-fable-header_dithered.png",
    "score": 1,
    "tier": "medium"
@@ -115,7 +127,7 @@
    "date": "2026-11-26",
    "ts": "2026-11-26T14:38:57+00:00",
    "field": "text",
-   "points": 47,
+   "points": 48,
    "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/11/claude-opus-text-official-hero.webp",
    "score": 0,
    "tier": "medium"
@@ -127,7 +139,7 @@
    "date": "2026-11-26",
    "ts": "2026-11-26T13:43:14+00:00",
    "field": "code",
-   "points": 30,
+   "points": 31,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -173,7 +185,7 @@
    "date": "2026-11-26",
    "ts": "2026-11-26T04:49:21+00:00",
    "field": "text",
-   "points": 125,
+   "points": 128,
    "image": "https://pbs.twimg.com/profile_images/1620194266533199874/rCtE0hYR_400x400.jpg",
    "score": 2,
    "tier": "medium"
@@ -220,7 +232,7 @@
    "date": "2026-11-25",
    "ts": "2026-11-25T21:48:10+00:00",
    "field": "",
-   "points": 566,
+   "points": 568,
    "image": "https://opengraph.githubassets.com/ad307f6064a8d1a4515876a6d7930905bdcc0eea76945f3ece4405ef9c88fe33/lsernau/grh-lean",
    "score": 2,
    "tier": "medium"
@@ -266,7 +278,7 @@
    "date": "2026-11-25",
    "ts": "2026-11-25T03:28:06+00:00",
    "field": "open-source",
-   "points": 137,
+   "points": 138,
    "image": "https://noahbuilt.it/og-lambda-layers.jpg",
    "score": 1,
    "tier": "medium"
@@ -290,7 +302,7 @@
    "date": "2026-11-25",
    "ts": "2026-11-25T03:01:36+00:00",
    "field": "text",
-   "points": 105,
+   "points": 106,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -373,7 +385,7 @@
    "date": "2026-11-24",
    "ts": "2026-11-24T17:10:45+00:00",
    "field": "",
-   "points": 228,
+   "points": 229,
    "image": "https://novaramedia.com/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-2.42.06-pm-e1795535439679-1200x630.png",
    "score": 1,
    "tier": "medium"
@@ -385,7 +397,7 @@
    "date": "2026-11-24",
    "ts": "2026-11-24T16:45:44+00:00",
    "field": "",
-   "points": 477,
+   "points": 478,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -802,7 +814,7 @@
    "date": "2026-11-20",
    "ts": "2026-11-20T13:29:59+00:00",
    "field": "",
-   "points": 532,
+   "points": 533,
    "image": "https://i.guim.co.uk/img/media/578833ee207aab76c1b6a542f17226703dbd735b/686_0_5336_4269/master/5336.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a36857abb7bd0660d819105186f898a0",
    "score": 2,
    "tier": "medium"
@@ -1716,17 +1728,6 @@
    "image": "",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "At Holiday Extras, dots get to work before anyone asks",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-   "date": "2026-11-16",
-   "ts": "2026-11-16T00:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 2,
-   "tier": "medium"
   }
  ]
 }
