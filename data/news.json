@@ -1,14 +1,50 @@
 {
- "updated": "2026-11-29T17:46:53+00:00",
+ "updated": "2026-11-30T00:08:48+00:00",
  "items": [
   {
-   "title": "Google account banned due to Gemini usage",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "source": "Hacker News",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T21:46:02+00:00",
+   "field": "",
+   "points": 243,
+   "image": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "source": "Hacker News",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T19:54:02+00:00",
+   "field": "",
+   "points": 121,
+   "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+   "source": "Hacker News",
+   "url": "https://twitter.com/edandersen/status/2127012038471987306",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T19:27:42+00:00",
+   "field": "text",
+   "points": 37,
+   "image": "https://pbs.twimg.com/profile_images/2013596854626246656/-X2AfkGF_400x400.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Google account banned due to Gemini usage?",
    "source": "Hacker News",
    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
    "date": "2026-11-29",
    "ts": "2026-11-29T14:01:07+00:00",
    "field": "text",
-   "points": 507,
+   "points": 554,
    "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
    "score": 0,
    "tier": "medium"
@@ -20,7 +56,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T08:00:29+00:00",
    "field": "text",
-   "points": 57,
+   "points": 71,
    "image": "https://pbs.twimg.com/media/HYL5-2eaMAAly6p?format=webp&name=large",
    "score": 0,
    "tier": "medium"
@@ -32,8 +68,20 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T04:43:45+00:00",
    "field": "",
-   "points": 37,
+   "points": 40,
    "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+   "source": "Hacker News",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T02:49:46+00:00",
+   "field": "",
+   "points": 30,
+   "image": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg",
    "score": 0,
    "tier": "medium"
   },
@@ -56,7 +104,7 @@
    "date": "2026-11-28",
    "ts": "2026-11-28T11:57:04+00:00",
    "field": "open-source",
-   "points": 315,
+   "points": 318,
    "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
    "score": 3,
    "tier": "top"
@@ -68,7 +116,7 @@
    "date": "2026-11-28",
    "ts": "2026-11-28T10:37:40+00:00",
    "field": "code",
-   "points": 975,
+   "points": 982,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -104,7 +152,7 @@
    "date": "2026-11-27",
    "ts": "2026-11-27T08:28:08+00:00",
    "field": "text",
-   "points": 810,
+   "points": 813,
    "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large",
    "score": 3,
    "tier": "top"
@@ -233,7 +281,7 @@
    "date": "2026-11-26",
    "ts": "2026-11-26T04:49:21+00:00",
    "field": "text",
-   "points": 130,
+   "points": 131,
    "image": "https://pbs.twimg.com/profile_images/1620194266533199874/rCtE0hYR_400x400.jpg",
    "score": 2,
    "tier": "medium"
@@ -245,7 +293,7 @@
    "date": "2026-11-26",
    "ts": "2026-11-26T03:36:58+00:00",
    "field": "text",
-   "points": 514,
+   "points": 515,
    "image": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_400x400.jpg",
    "score": 2,
    "tier": "medium"
@@ -409,7 +457,7 @@
    "date": "2026-11-24",
    "ts": "2026-11-24T19:51:01+00:00",
    "field": "",
-   "points": 38,
+   "points": 39,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -445,7 +493,7 @@
    "date": "2026-11-24",
    "ts": "2026-11-24T16:45:44+00:00",
    "field": "",
-   "points": 478,
+   "points": 479,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -755,7 +803,7 @@
    "date": "2026-11-22",
    "ts": "2026-11-22T08:57:34+00:00",
    "field": "",
-   "points": 1043,
+   "points": 1044,
    "image": "https://i0.wp.com/betterdatacenterproject.com/wp-content/uploads/2026/11/anthropic-total-co2.png?fit=1200%2C1065&ssl=1",
    "score": 2,
    "tier": "medium"
@@ -1688,50 +1736,6 @@
    "image": "",
    "score": 2,
    "tier": "medium"
-  },
-  {
-   "title": "How Revolut raises ambition without lowering the bar",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/revolut",
-   "date": "2026-11-16",
-   "ts": "2026-11-16T09:30:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/lvmh-media-division-partnership",
-   "date": "2026-11-16",
-   "ts": "2026-11-16T09:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Our first phase of embedded assessments",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-   "date": "2026-11-16",
-   "ts": "2026-11-16T08:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Advancing computer-use agents for healthcare teams",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "date": "2026-11-16",
-   "ts": "2026-11-16T06:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
