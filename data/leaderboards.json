@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:08:49+00:00",
+ "updated": "2026-11-30T08:12:58+00:00",
  "fields": [
   {
    "id": "text",
@@ -327,27 +327,22 @@
    "source": "Arena text-to-image leaderboard",
    "source_url": "https://arena.ai/leaderboard",
    "category": "overall",
-   "published": "2026-11-20",
+   "published": "2026-11-29",
    "models": [
     {
      "name": "GPT-Image-2.5 Sunburst",
      "company": "OpenAI",
-     "score": 1429
+     "score": 1430
     },
     {
      "name": "GPT-Image-2.6 Sunburst (Medium)",
      "company": "OpenAI",
-     "score": 1412
+     "score": 1414
     },
     {
      "name": "GPT-Image-2.5 Flare",
      "company": "OpenAI",
-     "score": 1400
-    },
-    {
-     "name": "MAI-Image-2.7",
-     "company": "Microsoft-Ai",
-     "score": 1385
+     "score": 1397
     },
     {
      "name": "GPT-Image-2 (Medium)",
@@ -355,9 +350,14 @@
      "score": 1382
     },
     {
+     "name": "MAI-Image-2.7",
+     "company": "Microsoft-Ai",
+     "score": 1378
+    },
+    {
      "name": "GPT-Image-2.6 Flare (Medium)",
      "company": "OpenAI",
-     "score": 1376
+     "score": 1377
     },
     {
      "name": "MAI-Image-2.6",
@@ -380,9 +380,14 @@
      "score": 1302
     },
     {
+     "name": "Seedream 5.5",
+     "company": "ByteDance",
+     "score": 1296
+    },
+    {
      "name": "Grok Imagine Image 2.0 (20260801)",
      "company": "xAI",
-     "score": 1288
+     "score": 1289
     },
     {
      "name": "Reve 2.0",
@@ -397,7 +402,7 @@
     {
      "name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
      "company": "Google",
-     "score": 1256
+     "score": 1257
     },
     {
      "name": "Qwen-Image-3.0-Pro",
@@ -407,7 +412,7 @@
     {
      "name": "MAI-Image-2.5",
      "company": "Microsoft-Ai",
-     "score": 1253
+     "score": 1252
     },
     {
      "name": "Gemini 3.1 Flash-Lite Image (nano-banana-2-lite)",
@@ -440,13 +445,13 @@
      "score": 1227
     },
     {
-     "name": "Ideogram 4.0 (Quality)",
-     "company": "Ideogram",
-     "score": 1200
-    },
-    {
      "name": "MiniMax H3-Image",
      "company": "MiniMax",
+     "score": 1199
+    },
+    {
+     "name": "Ideogram 4.0 (Quality)",
+     "company": "Ideogram",
      "score": 1198
     },
     {
@@ -472,11 +477,6 @@
     {
      "name": "Recraft V4.1 Utility Pro",
      "company": "Recraft",
-     "score": 1169
-    },
-    {
-     "name": "Grok Imagine Image",
-     "company": "xAI",
      "score": 1169
     }
    ]
