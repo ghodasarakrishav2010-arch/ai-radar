@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:29:59+00:00",
+ "updated": "2026-12-01T16:01:09+00:00",
  "fields": [
   {
    "id": "text",
@@ -487,42 +487,42 @@
    "source": "Arena text-to-video leaderboard",
    "source_url": "https://arena.ai/leaderboard",
    "category": "overall",
-   "published": "2026-11-09",
+   "published": "2026-11-30",
    "models": [
     {
      "name": "Gemini Omni 1.2 Flash",
      "company": "Google",
-     "score": 1540
+     "score": 1541
     },
     {
      "name": "Gemini Omni 1.1 Flash",
      "company": "Google",
-     "score": 1513
+     "score": 1514
     },
     {
      "name": "gemini-omni-flash",
      "company": "Google",
-     "score": 1509
+     "score": 1511
     },
     {
-     "name": "FLUX 3 Video",
-     "company": "Bfl",
-     "score": 1491
+     "name": "kling-4.0-20261103",
+     "company": "Kling",
+     "score": 1505
     },
     {
      "name": "Grok Imagine Video 1.5",
      "company": "xAI",
-     "score": 1488
-    },
-    {
-     "name": "Dreamina Seedance 2.0 (720p)",
-     "company": "ByteDance",
-     "score": 1483
+     "score": 1487
     },
     {
      "name": "Dreamina Seedance 2.5 (720p)",
      "company": "ByteDance",
-     "score": 1479
+     "score": 1487
+    },
+    {
+     "name": "Dreamina Seedance 2.0 (720p)",
+     "company": "ByteDance",
+     "score": 1480
     },
     {
      "name": "Wan 3.0",
@@ -530,14 +530,14 @@
      "score": 1476
     },
     {
-     "name": "SkyReels V4",
-     "company": "Skyreel",
-     "score": 1459
-    },
-    {
      "name": "Muse Video",
      "company": "Meta",
-     "score": 1457
+     "score": 1458
+    },
+    {
+     "name": "SkyReels V4",
+     "company": "Skyreel",
+     "score": 1458
     },
     {
      "name": "MiniMax H3",
@@ -545,24 +545,29 @@
      "score": 1456
     },
     {
+     "name": "FLUX 3 Video",
+     "company": "Bfl",
+     "score": 1456
+    },
+    {
      "name": "HappyHorse 1.0",
      "company": "Aorizon",
-     "score": 1429
+     "score": 1428
     },
     {
      "name": "Sora 2 Pro",
      "company": "OpenAI",
-     "score": 1367
+     "score": 1368
     },
     {
      "name": "Veo 3.1 (Audio)",
      "company": "Google",
-     "score": 1363
+     "score": 1364
     },
     {
      "name": "Veo 3.1 (Audio, 1080p)",
      "company": "Google",
-     "score": 1363
+     "score": 1362
     },
     {
      "name": "Veo 3.1 Fast (Audio)",
@@ -577,7 +582,7 @@
     {
      "name": "Veo 3 Fast (Audio)",
      "company": "Google",
-     "score": 1347
+     "score": 1348
     },
     {
      "name": "Sora 2",
@@ -587,7 +592,7 @@
     {
      "name": "Grok Imagine Video (720p)",
      "company": "xAI",
-     "score": 1341
+     "score": 1340
     },
     {
      "name": "Veo 3 (Audio)",
@@ -602,12 +607,12 @@
     {
      "name": "Wan 2.6",
      "company": "Alibaba",
-     "score": 1324
+     "score": 1325
     },
     {
      "name": "Seedance 1.5 Pro",
      "company": "ByteDance",
-     "score": 1256
+     "score": 1257
     },
     {
      "name": "Veo 3",
@@ -626,18 +631,13 @@
     },
     {
      "name": "PixVerse V5.6",
-     "company": "",
-     "score": 1238
+     "company": "Pixverse",
+     "score": 1236
     },
     {
      "name": "Runway Gen-4.5",
      "company": "Runway",
-     "score": 1223
-    },
-    {
-     "name": "Kling 2.5 Turbo (1080p)",
-     "company": "Kling",
-     "score": 1219
+     "score": 1224
     }
    ]
   },
