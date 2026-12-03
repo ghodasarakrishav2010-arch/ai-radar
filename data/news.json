@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-02T15:05:47+00:00",
+ "updated": "2026-12-03T17:16:33+00:00",
  "items": [
+  {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T16:00:33+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Virtual-Nursing-21-scaled.jpg",
+   "video": true,
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T15:55:32+00:00",
+   "field": "vision",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T14:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Transferring Human Thoughts into Qwen",
+   "source": "Hacker News",
+   "url": "https://ruxytrace.com/research/thought-transfer/",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T13:20:42+00:00",
+   "field": "open-source",
+   "points": 119,
+   "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+   "source": "Hacker News",
+   "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T10:20:19+00:00",
+   "field": "",
+   "points": 39,
+   "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-icecat-openai-lawsuit-1.jpg",
+   "score": -2,
+   "tier": "medium"
+  },
+  {
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T05:01:31+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T21:58:18+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "source": "Hacker News",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T20:28:54+00:00",
+   "field": "",
+   "points": 817,
+   "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+   "score": 4,
+   "tier": "top"
+  },
+  {
+   "title": "The demand for frontier intelligence",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T20:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T20:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T17:13:01+00:00",
+   "field": "text",
+   "points": 129,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "SubQSavant: 4M Context Window LLM",
+   "source": "Hacker News",
+   "url": "https://subq.ai/",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T16:21:27+00:00",
+   "field": "text",
+   "points": 59,
+   "image": "https://subq.ai/images/introducing-subq.png",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T15:06:47+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T08:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Code-driven AI illustrations are more useful than images from image models",
    "source": "Hacker News",
@@ -8,7 +168,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T01:56:11+00:00",
    "field": "code",
-   "points": 345,
+   "points": 459,
    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
    "score": 3,
    "tier": "top"
@@ -25,6 +185,39 @@
    "tier": "medium"
   },
   {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T01:05:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "field": "code",
+   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
    "title": "Bringing dots to more people in ChatGPT",
    "source": "OpenAI",
    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -34,6 +227,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Momentic builds software tests that adapt as products change",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -80,6 +284,28 @@
    "tier": "medium"
   },
   {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T17:01:46+00:00",
+   "field": "",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T16:58:29+00:00",
+   "field": "",
+   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "source": "OpenAI",
    "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -97,7 +323,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T16:27:59+00:00",
    "field": "text",
-   "points": 431,
+   "points": 460,
    "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
    "score": 3,
    "tier": "top"
@@ -131,7 +357,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T15:41:50+00:00",
    "field": "",
-   "points": 487,
+   "points": 506,
    "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
    "score": 2,
    "tier": "medium"
@@ -143,7 +369,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T14:24:52+00:00",
    "field": "open-source",
-   "points": 63,
+   "points": 66,
    "image": "https://gomodel.enterpilot.io/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -155,7 +381,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T12:13:00+00:00",
    "field": "",
-   "points": 228,
+   "points": 241,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -266,7 +492,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T08:57:09+00:00",
    "field": "text",
-   "points": 74,
+   "points": 75,
    "image": "https://images.flaviocopes.com/google-ai-account-bans/og.jpg?v=09b28201",
    "score": -2,
    "tier": "medium"
@@ -290,7 +516,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T02:30:07+00:00",
    "field": "code",
-   "points": 59,
+   "points": 62,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -314,7 +540,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:55:32+00:00",
    "field": "",
-   "points": 806,
+   "points": 811,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -326,7 +552,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:27:19+00:00",
    "field": "open-source",
-   "points": 260,
+   "points": 262,
    "image": "https://bel.belfortlabs.com/preview.png",
    "score": 1,
    "tier": "medium"
@@ -361,7 +587,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T18:46:45+00:00",
    "field": "",
-   "points": 55,
+   "points": 56,
    "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3ea3e8daeabc960488189d4ddd0913a0",
    "score": 1,
    "tier": "medium"
@@ -373,7 +599,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T18:11:45+00:00",
    "field": "text",
-   "points": 265,
+   "points": 266,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -385,7 +611,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T17:47:14+00:00",
    "field": "",
-   "points": 51,
+   "points": 52,
    "image": "https://gentable.ai/opengraph-image?3d3de3b4a19b3e31",
    "score": 1,
    "tier": "medium"
@@ -420,7 +646,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T15:41:36+00:00",
    "field": "",
-   "points": 558,
+   "points": 560,
    "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ",
    "score": 3,
    "tier": "top"
@@ -454,7 +680,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T13:00:19+00:00",
    "field": "code",
-   "points": 531,
+   "points": 534,
    "image": "https://weights-as-code.pages.dev/og.png",
    "score": 2,
    "tier": "medium"
@@ -466,7 +692,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T12:09:28+00:00",
    "field": "text",
-   "points": 1108,
+   "points": 1115,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -546,7 +772,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T23:39:37+00:00",
    "field": "text",
-   "points": 532,
+   "points": 534,
    "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
    "score": 2,
    "tier": "medium"
@@ -570,7 +796,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T19:54:02+00:00",
    "field": "",
-   "points": 647,
+   "points": 648,
    "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -690,7 +916,7 @@
    "date": "2026-11-28",
    "ts": "2026-11-28T08:37:09+00:00",
    "field": "",
-   "points": 35,
+   "points": 36,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -706,6 +932,17 @@
    "image": "https://pbs.twimg.com/profile_images/2105266666829410304/Rtr4_Efn_400x400.jpg",
    "score": 0,
    "tier": "medium"
+  },
+  {
+   "title": "Evaluating agents entirely on the Hub",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Claude sabotaging ML research tasks?",
@@ -1153,15 +1390,15 @@
    "tier": "medium"
   },
   {
-   "title": "How iFood scales coding agents across 15,000 repositories",
+   "title": "How Intentful uses dots to make more time for growth",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ifood",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
    "date": "2026-11-24",
    "ts": "2026-11-24T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -1175,15 +1412,15 @@
    "tier": "medium"
   },
   {
-   "title": "How Intentful uses dots to make more time for growth",
+   "title": "How iFood scales coding agents across 15,000 repositories",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "url": "https://openai.com/business/customer-stories/ifood",
    "date": "2026-11-24",
    "ts": "2026-11-24T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
@@ -1317,7 +1554,7 @@
    "date": "2026-11-22",
    "ts": "2026-11-22T21:01:16+00:00",
    "field": "open-source",
-   "points": 785,
+   "points": 786,
    "image": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth/opengraph-image-17m7t5?6653c98c6cd84ba6",
    "score": 3,
    "tier": "top"
@@ -1496,249 +1733,6 @@
    "ts": "2026-11-20T00:00:00+00:00",
    "field": "",
    "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/hebbia",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T00:00:00+00:00",
-   "field": "text",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&h=900&fit=fill",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Can AI help scientists identify promising drug candidates?",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-medchembench",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-   "source": "Hacker News",
-   "url": "https://git-aarvin.github.io/mei/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T23:35:35+00:00",
-   "field": "text",
-   "points": 378,
-   "image": "https://git-aarvin.github.io/mei/scatter/cost.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "An FBI agent called a Claude user about his chats",
-   "source": "Hacker News",
-   "url": "https://austinpatrick.substack.com/p/when-should-ai-labs-alert-police",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T22:36:51+00:00",
-   "field": "text",
-   "points": 35,
-   "image": "https://substackcdn.com/image/fetch/$s_!NWUr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4762:0.3834:1.05!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40d557e9-ee2f-486f-8ce6-c7cf6e819d91_1468x1560.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T20:00:15+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nvidia-microsoft.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
-   "source": "Hacker News",
-   "url": "https://www.techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T18:42:13+00:00",
-   "field": "",
-   "points": 51,
-   "image": "https://cdn.sanity.io/images/3tzzh18d/production/4ce401d4cfc4533fae7db892ef9dd1164b0048e3-2048x1366.jpg",
-   "score": -2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude solves two open problems in the physics of black holes",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T17:30:44+00:00",
-   "field": "text",
-   "points": 580,
-   "image": "https://assets.claude.com/57a443b51d13727573b7c1290130d09c5f434b2c.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic’s Nasdaq debut",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T17:02:40+00:00",
-   "field": "",
-   "points": 1147,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T17:00:35+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-   "video": true,
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic (ANT) stock lists at nearly $2T valuation",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50562528",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T16:47:32+00:00",
-   "field": "",
-   "points": 39,
-   "image": "",
-   "score": -4,
-   "tier": "medium"
-  },
-  {
-   "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-   "source": "Hacker News",
-   "url": "https://thedataexchange.media/pete-warden-moonshine/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T15:38:12+00:00",
-   "field": "audio",
-   "points": 274,
-   "image": "https://thedataexchange.media/wp-content/uploads/2026/11/pete-warden-local-ai.001.jpeg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI still has a WebRTC Problem",
-   "source": "Hacker News",
-   "url": "https://moq.dev/blog/webrtc-is-still-the-problem/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T14:20:08+00:00",
-   "field": "",
-   "points": 101,
-   "image": "https://moq.dev/og/blog/webrtc-is-still-the-problem/context.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T08:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2607.29378",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T01:27:02+00:00",
-   "field": "text",
-   "points": 48,
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-   "source": "Hacker News",
-   "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T00:29:45+00:00",
-   "field": "text",
-   "points": 259,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Fable: Written, painted and directed by Claude Fable 5.2",
-   "source": "Hacker News",
-   "url": "https://claudia.gallery/fable/",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T00:18:18+00:00",
-   "field": "text",
-   "points": 61,
-   "image": "https://claudia.gallery/og/fable.jpg",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Deploying Daybreak Red",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/learn/deploying-daybreak-red",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T00:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "See PR scans in action",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/learn/pr-scans-demo",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T00:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Get started with Daybreak Blue",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T00:00:00+00:00",
-   "field": "",
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Explore the Codex Security Plugin",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "date": "2026-11-19",
-   "ts": "2026-11-19T00:00:00+00:00",
-   "field": "code",
-   "image": "",
    "score": 2,
    "tier": "medium"
   }
