@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-03T17:16:33+00:00",
+ "updated": "2026-12-04T09:40:06+00:00",
  "items": [
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "source": "Hacker News",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T04:14:12+00:00",
+   "field": "",
+   "points": 191,
+   "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+   "score": -1,
+   "tier": "medium"
+  },
+  {
+   "title": "I quit big tech to build with AI",
+   "source": "Hacker News",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T00:55:48+00:00",
+   "field": "",
+   "points": 577,
+   "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Personal Finance in Claude",
+   "source": "Hacker News",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T00:23:05+00:00",
+   "field": "text",
+   "points": 165,
+   "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T00:00:00+00:00",
+   "field": "open-source",
+   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T23:53:06+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T23:41:53+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "source": "Hacker News",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T20:30:54+00:00",
+   "field": "open-source",
+   "points": 329,
+   "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T17:43:50+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
    "source": "NVIDIA",
@@ -8,7 +100,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T16:00:33+00:00",
    "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Virtual-Nursing-21-scaled.jpg",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
    "video": true,
    "score": 2,
    "tier": "medium"
@@ -23,6 +115,18 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+   "source": "Hacker News",
+   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T14:56:10+00:00",
+   "field": "text",
+   "points": 46,
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/05/jason-lucia-trunk-gta-6.jpg",
+   "score": 0,
+   "tier": "medium"
   },
   {
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -42,9 +146,20 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T13:20:42+00:00",
    "field": "open-source",
-   "points": 119,
+   "points": 230,
    "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
    "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "How we measure alignment",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T12:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -54,9 +169,20 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T10:20:19+00:00",
    "field": "",
-   "points": 39,
+   "points": 47,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-icecat-openai-lawsuit-1.jpg",
    "score": -2,
+   "tier": "medium"
+  },
+  {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T08:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -88,7 +214,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 817,
+   "points": 866,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -122,7 +248,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T17:13:01+00:00",
    "field": "text",
-   "points": 129,
+   "points": 132,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
    "score": 1,
    "tier": "medium"
@@ -134,7 +260,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T16:21:27+00:00",
    "field": "text",
-   "points": 59,
+   "points": 63,
    "image": "https://subq.ai/images/introducing-subq.png",
    "score": 0,
    "tier": "medium"
@@ -168,7 +294,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T01:56:11+00:00",
    "field": "code",
-   "points": 459,
+   "points": 465,
    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
    "score": 3,
    "tier": "top"
@@ -218,17 +344,6 @@
    "tier": "medium"
   },
   {
-   "title": "Bringing dots to more people in ChatGPT",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Momentic builds software tests that adapt as products change",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/momentic",
@@ -238,6 +353,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "Bringing dots to more people in ChatGPT",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -323,7 +449,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T16:27:59+00:00",
    "field": "text",
-   "points": 460,
+   "points": 461,
    "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
    "score": 3,
    "tier": "top"
@@ -357,7 +483,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T15:41:50+00:00",
    "field": "",
-   "points": 506,
+   "points": 509,
    "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
    "score": 2,
    "tier": "medium"
@@ -381,7 +507,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T12:13:00+00:00",
    "field": "",
-   "points": 241,
+   "points": 243,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -540,7 +666,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:55:32+00:00",
    "field": "",
-   "points": 811,
+   "points": 812,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -552,7 +678,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:27:19+00:00",
    "field": "open-source",
-   "points": 262,
+   "points": 263,
    "image": "https://bel.belfortlabs.com/preview.png",
    "score": 1,
    "tier": "medium"
@@ -599,7 +725,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T18:11:45+00:00",
    "field": "text",
-   "points": 266,
+   "points": 267,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -646,7 +772,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T15:41:36+00:00",
    "field": "",
-   "points": 560,
+   "points": 562,
    "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ",
    "score": 3,
    "tier": "top"
@@ -692,7 +818,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T12:09:28+00:00",
    "field": "text",
-   "points": 1115,
+   "points": 1118,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -726,7 +852,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T05:12:15+00:00",
    "field": "text",
-   "points": 59,
+   "points": 60,
    "image": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
    "score": 0,
    "tier": "medium"
@@ -738,7 +864,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T04:12:57+00:00",
    "field": "text",
-   "points": 38,
+   "points": 39,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -796,7 +922,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T19:54:02+00:00",
    "field": "",
-   "points": 648,
+   "points": 649,
    "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -951,7 +1077,7 @@
    "date": "2026-11-27",
    "ts": "2026-11-27T08:28:08+00:00",
    "field": "text",
-   "points": 831,
+   "points": 832,
    "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large",
    "score": 3,
    "tier": "top"
@@ -1115,7 +1241,7 @@
    "date": "2026-11-25",
    "ts": "2026-11-25T22:15:34+00:00",
    "field": "open-source",
-   "points": 239,
+   "points": 240,
    "image": "https://opengraph.githubassets.com/cd9b90a4bcbe7333e361ec43414b901e54aff23056d32b8711a8c22158866d33/alesha-pro/llm.asm",
    "score": 1,
    "tier": "medium"
@@ -1390,17 +1516,6 @@
    "tier": "medium"
   },
   {
-   "title": "How Intentful uses dots to make more time for growth",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Clay helps sales teams win with Codex and ChatGPT",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -1421,6 +1536,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill",
    "score": 4,
    "tier": "top"
+  },
+  {
+   "title": "How Intentful uses dots to make more time for growth",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "date": "2026-11-24",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
@@ -1604,135 +1730,6 @@
    "field": "",
    "points": 1044,
    "image": "https://i0.wp.com/betterdatacenterproject.com/wp-content/uploads/2026/11/anthropic-total-co2.png?fit=1200%2C1065&ssl=1",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "A Slinky on an Escalator Is a Weirdly Good Test of LLM Intelligence",
-   "source": "Hacker News",
-   "url": "https://morethanamachine.com/posts/slinky-escalator-benchmark/",
-   "date": "2026-11-22",
-   "ts": "2026-11-22T07:31:41+00:00",
-   "field": "text",
-   "points": 31,
-   "image": "https://morethanamachine.com/_astro/slinky-og.BYHNVX-K.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Perplexity and Intelligence",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/perplexity-and-intelligence",
-   "date": "2026-11-22",
-   "ts": "2026-11-22T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic's IPO bank closed position meant to stabilize stock",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
-   "date": "2026-11-21",
-   "ts": "2026-11-21T12:43:24+00:00",
-   "field": "",
-   "points": 35,
-   "image": "",
-   "score": -4,
-   "tier": "medium"
-  },
-  {
-   "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-   "source": "Hacker News",
-   "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T22:18:20+00:00",
-   "field": "",
-   "points": 56,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-   "source": "Hacker News",
-   "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T21:18:46+00:00",
-   "field": "",
-   "points": 67,
-   "image": "",
-   "score": -2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-   "source": "Hacker News",
-   "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T17:44:01+00:00",
-   "field": "",
-   "points": 183,
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261120-new-york-stock-exchange-ew-302p-4b969a.jpg",
-   "score": -3,
-   "tier": "medium"
-  },
-  {
-   "title": "Google workers tell their employer not to punish schools that don't want AI",
-   "source": "Hacker News",
-   "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T16:59:27+00:00",
-   "field": "",
-   "points": 285,
-   "image": "https://www.motherjones.com/wp-content/uploads/2026/11/google-chromebook-la-school-covid.jpg?w=1200&h=630&crop=1",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Llms.txt and MCP didn't move the needle",
-   "source": "Hacker News",
-   "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T14:00:23+00:00",
-   "field": "",
-   "points": 31,
-   "image": "https://backpackforlaravel.com/presentation/img/backpack/socials/backpack_og_image_general.jpg",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-   "source": "Hacker News",
-   "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T13:29:59+00:00",
-   "field": "",
-   "points": 533,
-   "image": "https://i.guim.co.uk/img/media/578833ee207aab76c1b6a542f17226703dbd735b/686_0_5336_4269/master/5336.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a36857abb7bd0660d819105186f898a0",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Combatting adversarial distillation",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/combatting-adversarial-distillation",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T10:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/inkling2mini",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png",
    "score": 2,
    "tier": "medium"
   }
