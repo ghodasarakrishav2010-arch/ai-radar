@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-04T09:40:06+00:00",
+ "updated": "2026-12-04T20:46:51+00:00",
  "items": [
+  {
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "source": "Hacker News",
+   "url": "https://github.com/needlestack/lest-c64",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T19:33:25+00:00",
+   "field": "text",
+   "points": 32,
+   "image": "https://opengraph.githubassets.com/b36bc7045e3eb7f0ac942808a26b3fded5ed27975cc266f452c28e508fc55e5e/needlestack/lest-c64",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T18:03:19+00:00",
+   "field": "text",
+   "points": 165,
+   "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T16:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T15:30:06+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "source": "Hacker News",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T13:52:04+00:00",
+   "field": "",
+   "points": 225,
+   "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
    "source": "Hacker News",
@@ -8,9 +66,9 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T04:14:12+00:00",
    "field": "",
-   "points": 191,
+   "points": 349,
    "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
-   "score": -1,
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -20,7 +78,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 577,
+   "points": 822,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -32,7 +90,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:23:05+00:00",
    "field": "text",
-   "points": 165,
+   "points": 201,
    "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
    "score": 1,
    "tier": "medium"
@@ -77,7 +135,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T20:30:54+00:00",
    "field": "open-source",
-   "points": 329,
+   "points": 393,
    "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
    "score": 2,
    "tier": "medium"
@@ -123,7 +181,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T14:56:10+00:00",
    "field": "text",
-   "points": 46,
+   "points": 47,
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/05/jason-lucia-trunk-gta-6.jpg",
    "score": 0,
    "tier": "medium"
@@ -146,7 +204,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T13:20:42+00:00",
    "field": "open-source",
-   "points": 230,
+   "points": 233,
    "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
    "score": 1,
    "tier": "medium"
@@ -169,7 +227,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T10:20:19+00:00",
    "field": "",
-   "points": 47,
+   "points": 48,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-icecat-openai-lawsuit-1.jpg",
    "score": -2,
    "tier": "medium"
@@ -214,7 +272,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 866,
+   "points": 874,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -260,7 +318,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T16:21:27+00:00",
    "field": "text",
-   "points": 63,
+   "points": 64,
    "image": "https://subq.ai/images/introducing-subq.png",
    "score": 0,
    "tier": "medium"
@@ -294,7 +352,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T01:56:11+00:00",
    "field": "code",
-   "points": 465,
+   "points": 470,
    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
    "score": 3,
    "tier": "top"
@@ -449,7 +507,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T16:27:59+00:00",
    "field": "text",
-   "points": 461,
+   "points": 462,
    "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
    "score": 3,
    "tier": "top"
@@ -483,7 +541,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T15:41:50+00:00",
    "field": "",
-   "points": 509,
+   "points": 510,
    "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
    "score": 2,
    "tier": "medium"
@@ -495,7 +553,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T14:24:52+00:00",
    "field": "open-source",
-   "points": 66,
+   "points": 68,
    "image": "https://gomodel.enterpilot.io/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -507,7 +565,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T12:13:00+00:00",
    "field": "",
-   "points": 243,
+   "points": 245,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -666,7 +724,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:55:32+00:00",
    "field": "",
-   "points": 812,
+   "points": 813,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -678,7 +736,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:27:19+00:00",
    "field": "open-source",
-   "points": 263,
+   "points": 264,
    "image": "https://bel.belfortlabs.com/preview.png",
    "score": 1,
    "tier": "medium"
@@ -725,7 +783,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T18:11:45+00:00",
    "field": "text",
-   "points": 267,
+   "points": 268,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -772,7 +830,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T15:41:36+00:00",
    "field": "",
-   "points": 562,
+   "points": 564,
    "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ",
    "score": 3,
    "tier": "top"
@@ -818,7 +876,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T12:09:28+00:00",
    "field": "text",
-   "points": 1118,
+   "points": 1121,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -898,7 +956,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T23:39:37+00:00",
    "field": "text",
-   "points": 534,
+   "points": 535,
    "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
    "score": 2,
    "tier": "medium"
@@ -922,7 +980,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T19:54:02+00:00",
    "field": "",
-   "points": 649,
+   "points": 650,
    "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -1516,17 +1574,6 @@
    "tier": "medium"
   },
   {
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "How iFood scales coding agents across 15,000 repositories",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/ifood",
@@ -1536,6 +1583,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill",
    "score": 4,
    "tier": "top"
+  },
+  {
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "date": "2026-11-24",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "How Intentful uses dots to make more time for growth",
@@ -1671,66 +1729,6 @@
    "points": 71,
    "image": "",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-   "source": "Hacker News",
-   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-   "date": "2026-11-22",
-   "ts": "2026-11-22T21:01:16+00:00",
-   "field": "open-source",
-   "points": 786,
-   "image": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth/opengraph-image-17m7t5?6653c98c6cd84ba6",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-   "source": "Hacker News",
-   "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-   "date": "2026-11-22",
-   "ts": "2026-11-22T16:44:48+00:00",
-   "field": "code",
-   "points": 471,
-   "image": "",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Show HN: I built a game where you are an LLM's subagent",
-   "source": "Hacker News",
-   "url": "https://github.com/gulivan/worker755",
-   "date": "2026-11-22",
-   "ts": "2026-11-22T13:56:58+00:00",
-   "field": "text",
-   "points": 362,
-   "image": "https://opengraph.githubassets.com/66915f01925a8171e095add7cd8a5e31c03e95378134ff2f3e9e99b1b9d91a02/gulivan/worker755",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2606.14068",
-   "date": "2026-11-22",
-   "ts": "2026-11-22T09:18:36+00:00",
-   "field": "",
-   "points": 95,
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-   "source": "Hacker News",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-   "date": "2026-11-22",
-   "ts": "2026-11-22T08:57:34+00:00",
-   "field": "",
-   "points": 1044,
-   "image": "https://i0.wp.com/betterdatacenterproject.com/wp-content/uploads/2026/11/anthropic-total-co2.png?fit=1200%2C1065&ssl=1",
-   "score": 2,
    "tier": "medium"
   }
  ]

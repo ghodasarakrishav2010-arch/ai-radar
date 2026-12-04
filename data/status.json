@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-04T09:40:06+00:00",
+ "updated": "2026-12-04T20:46:51+00:00",
  "sources": [
   {
    "source": "Hugging Face",
    "ok": true,
-   "items": 927
+   "items": 928
   },
   {
    "source": "Google DeepMind",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 1444
+   "items": 1445
   },
   {
    "source": "NVIDIA",
@@ -24,9 +24,9 @@
   {
    "source": "Hacker News",
    "ok": true,
-   "items": 113,
+   "items": 115,
    "failed_queries": 0
   }
  ],
- "with_picture": 128
+ "with_picture": 129
 }
