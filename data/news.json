@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:53:52+00:00",
+ "updated": "2026-12-05T11:52:41+00:00",
  "items": [
   {
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -8,8 +8,20 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T01:56:13+00:00",
    "field": "",
-   "points": 56,
+   "points": 207,
    "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+   "source": "Hacker News",
+   "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T01:54:12+00:00",
+   "field": "text",
+   "points": 36,
+   "image": "",
    "score": 0,
    "tier": "medium"
   },
@@ -20,7 +32,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T01:08:51+00:00",
    "field": "",
-   "points": 52,
+   "points": 97,
    "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
    "score": 1,
    "tier": "medium"
@@ -32,9 +44,9 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T00:32:42+00:00",
    "field": "",
-   "points": 209,
+   "points": 641,
    "image": "",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -44,8 +56,20 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T22:01:24+00:00",
    "field": "",
-   "points": 81,
+   "points": 199,
    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "source": "Hacker News",
+   "url": "https://offlaneai.com/",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T20:58:12+00:00",
+   "field": "",
+   "points": 33,
+   "image": "https://offlaneai.com/og.png",
    "score": 1,
    "tier": "medium"
   },
@@ -68,7 +92,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T19:33:25+00:00",
    "field": "text",
-   "points": 107,
+   "points": 121,
    "image": "https://opengraph.githubassets.com/b36bc7045e3eb7f0ac942808a26b3fded5ed27975cc266f452c28e508fc55e5e/needlestack/lest-c64",
    "score": 1,
    "tier": "medium"
@@ -80,7 +104,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T18:03:19+00:00",
    "field": "text",
-   "points": 318,
+   "points": 371,
    "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
    "score": 2,
    "tier": "medium"
@@ -114,7 +138,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T13:52:04+00:00",
    "field": "",
-   "points": 251,
+   "points": 263,
    "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
    "score": 0,
    "tier": "medium"
@@ -126,7 +150,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T04:14:12+00:00",
    "field": "",
-   "points": 359,
+   "points": 364,
    "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
    "score": 0,
    "tier": "medium"
@@ -140,7 +164,7 @@
    "field": "code",
    "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
    "video": true,
-   "points": 30,
+   "points": 31,
    "score": 0,
    "tier": "medium"
   },
@@ -151,7 +175,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 837,
+   "points": 852,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -163,7 +187,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:23:05+00:00",
    "field": "text",
-   "points": 207,
+   "points": 212,
    "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
    "score": 1,
    "tier": "medium"
@@ -219,7 +243,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T20:30:54+00:00",
    "field": "open-source",
-   "points": 401,
+   "points": 404,
    "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
    "score": 2,
    "tier": "medium"
@@ -288,7 +312,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T13:20:42+00:00",
    "field": "open-source",
-   "points": 242,
+   "points": 251,
    "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
    "score": 1,
    "tier": "medium"
@@ -356,7 +380,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 877,
+   "points": 878,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -649,7 +673,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T12:13:00+00:00",
    "field": "",
-   "points": 245,
+   "points": 248,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -1710,29 +1734,6 @@
    "ts": "2026-11-23T21:20:00+00:00",
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude Ship",
-   "source": "Hacker News",
-   "url": "https://claude.com/resources/articles/introducing-claude-ship",
-   "date": "2026-11-23",
-   "ts": "2026-11-23T20:14:18+00:00",
-   "field": "text",
-   "points": 91,
-   "image": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/robotrack",
-   "date": "2026-11-23",
-   "ts": "2026-11-23T17:20:37+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/0KlbITzhyUGtGPyvi09um.png",
    "score": 2,
    "tier": "medium"
   }
