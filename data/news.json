@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-06T11:49:56+00:00",
+ "updated": "2026-12-06T20:27:41+00:00",
  "items": [
+  {
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T17:08:35+00:00",
+   "field": "text",
+   "points": 59,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+   "source": "Hacker News",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T14:46:23+00:00",
+   "field": "",
+   "points": 286,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "LLM UI Smells and How to Avoid Them",
+   "source": "Hacker News",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T13:36:11+00:00",
+   "field": "text",
+   "points": 454,
+   "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+   "source": "Hacker News",
+   "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T03:58:14+00:00",
+   "field": "text",
+   "points": 37,
+   "image": "https://koody.co.uk/brand/koody-uk-share-card.png?v=2",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
    "source": "Hacker News",
@@ -8,9 +56,9 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T02:30:00+00:00",
    "field": "text",
-   "points": 78,
+   "points": 105,
    "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -20,9 +68,9 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T00:06:27+00:00",
    "field": "text",
-   "points": 88,
+   "points": 123,
    "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -32,8 +80,20 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T23:13:03+00:00",
    "field": "text",
-   "points": 214,
+   "points": 310,
    "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+   "source": "Hacker News",
+   "url": "https://d20bench.com",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T21:38:56+00:00",
+   "field": "code",
+   "points": 30,
+   "image": "https://d20bench.com/images/share.jpg",
    "score": 1,
    "tier": "medium"
   },
@@ -44,7 +104,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T20:43:01+00:00",
    "field": "",
-   "points": 369,
+   "points": 394,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
    "score": 2,
    "tier": "medium"
@@ -56,7 +116,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T17:22:31+00:00",
    "field": "",
-   "points": 1125,
+   "points": 1209,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -68,7 +128,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T15:16:06+00:00",
    "field": "",
-   "points": 48,
+   "points": 49,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -80,7 +140,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:41:55+00:00",
    "field": "open-source",
-   "points": 34,
+   "points": 36,
    "image": "https://opengraph.githubassets.com/fac7d6c25a7548beec0d71a07a74c77c76c38b8b1ac32d03f16c4b63cadc65c8/haschka/qe",
    "score": 1,
    "tier": "medium"
@@ -92,7 +152,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:04:26+00:00",
    "field": "text",
-   "points": 159,
+   "points": 161,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -104,7 +164,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T13:06:08+00:00",
    "field": "",
-   "points": 129,
+   "points": 133,
    "image": "https://opengraph.githubassets.com/c546cd8384835e000f8b45195731680108d07b5d3e3ea72cbac6e9d0fdf4eff9/openai/mcpfs",
    "score": 2,
    "tier": "medium"
@@ -127,7 +187,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T01:56:13+00:00",
    "field": "",
-   "points": 254,
+   "points": 256,
    "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
    "score": 1,
    "tier": "medium"
@@ -139,7 +199,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T01:54:12+00:00",
    "field": "text",
-   "points": 42,
+   "points": 43,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -163,7 +223,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T00:32:42+00:00",
    "field": "",
-   "points": 805,
+   "points": 811,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -187,7 +247,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T20:58:12+00:00",
    "field": "",
-   "points": 37,
+   "points": 39,
    "image": "https://offlaneai.com/og.png",
    "score": 1,
    "tier": "medium"
@@ -211,7 +271,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T19:33:25+00:00",
    "field": "text",
-   "points": 128,
+   "points": 129,
    "image": "https://opengraph.githubassets.com/b36bc7045e3eb7f0ac942808a26b3fded5ed27975cc266f452c28e508fc55e5e/needlestack/lest-c64",
    "score": 1,
    "tier": "medium"
@@ -223,7 +283,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T18:03:19+00:00",
    "field": "text",
-   "points": 404,
+   "points": 406,
    "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
    "score": 2,
    "tier": "medium"
@@ -257,7 +317,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T13:52:04+00:00",
    "field": "",
-   "points": 268,
+   "points": 271,
    "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
    "score": 0,
    "tier": "medium"
@@ -269,7 +329,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T04:14:12+00:00",
    "field": "",
-   "points": 371,
+   "points": 372,
    "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
    "score": 0,
    "tier": "medium"
@@ -283,8 +343,8 @@
    "field": "code",
    "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
    "video": true,
-   "points": 83,
-   "score": 0,
+   "points": 205,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -294,7 +354,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 873,
+   "points": 875,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -306,7 +366,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:23:05+00:00",
    "field": "text",
-   "points": 214,
+   "points": 215,
    "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
    "score": 1,
    "tier": "medium"
@@ -362,7 +422,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T20:30:54+00:00",
    "field": "open-source",
-   "points": 405,
+   "points": 408,
    "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
    "score": 2,
    "tier": "medium"
@@ -499,7 +559,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 881,
+   "points": 883,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -1091,7 +1151,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T13:00:19+00:00",
    "field": "code",
-   "points": 535,
+   "points": 536,
    "image": "https://weights-as-code.pages.dev/og.png",
    "score": 2,
    "tier": "medium"
@@ -1103,7 +1163,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T12:09:28+00:00",
    "field": "text",
-   "points": 1123,
+   "points": 1125,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -1682,65 +1742,6 @@
    "points": 100,
    "image": "https://opengraph.githubassets.com/04a5f89b0a9876378161a7a149b44d29250a53714084c0762ec8eaed503fe76f/openai/math",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
-   "source": "Hacker News",
-   "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T17:10:45+00:00",
-   "field": "",
-   "points": 229,
-   "image": "https://novaramedia.com/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-2.42.06-pm-e1795535439679-1200x630.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50630809",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T16:45:44+00:00",
-   "field": "",
-   "points": 487,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T16:34:13+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/M70tUMNd7N4KO5QGI37YZ.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Anthropic is below its IPO price",
-   "source": "Hacker News",
-   "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T14:41:15+00:00",
-   "field": "",
-   "points": 130,
-   "image": "",
-   "score": -1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic breaks below $83 IPO price",
-   "source": "Hacker News",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T13:23:47+00:00",
-   "field": "",
-   "points": 435,
-   "image": "",
-   "score": 0,
    "tier": "medium"
   }
  ]
