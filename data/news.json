@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T02:32:05+00:00",
+ "updated": "2026-12-07T13:15:45+00:00",
  "items": [
+  {
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "source": "Hacker News",
+   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T08:28:33+00:00",
+   "field": "open-source",
+   "points": 50,
+   "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "source": "Hacker News",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T07:08:03+00:00",
+   "field": "",
+   "points": 87,
+   "image": "https://vitalik.ca/images/icon.png",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "source": "Hacker News",
@@ -8,9 +32,9 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T22:53:09+00:00",
    "field": "text",
-   "points": 156,
+   "points": 491,
    "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -20,7 +44,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 474,
+   "points": 682,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -32,9 +56,9 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:02:17+00:00",
    "field": "text",
-   "points": 71,
+   "points": 109,
    "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -44,7 +68,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T17:08:35+00:00",
    "field": "text",
-   "points": 88,
+   "points": 98,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
    "score": 1,
    "tier": "medium"
@@ -56,7 +80,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T14:46:23+00:00",
    "field": "",
-   "points": 340,
+   "points": 351,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -68,7 +92,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 766,
+   "points": 1010,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -80,7 +104,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T03:58:14+00:00",
    "field": "text",
-   "points": 37,
+   "points": 39,
    "image": "https://koody.co.uk/brand/koody-uk-share-card.png?v=2",
    "score": 0,
    "tier": "medium"
@@ -92,7 +116,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T02:30:00+00:00",
    "field": "text",
-   "points": 109,
+   "points": 110,
    "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
    "score": 1,
    "tier": "medium"
@@ -104,7 +128,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T00:06:27+00:00",
    "field": "text",
-   "points": 127,
+   "points": 131,
    "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
    "score": 2,
    "tier": "medium"
@@ -116,7 +140,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T23:13:03+00:00",
    "field": "text",
-   "points": 318,
+   "points": 320,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -140,7 +164,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T20:43:01+00:00",
    "field": "",
-   "points": 401,
+   "points": 403,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
    "score": 2,
    "tier": "medium"
@@ -152,7 +176,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T17:22:31+00:00",
    "field": "",
-   "points": 1221,
+   "points": 1235,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -164,7 +188,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T15:16:06+00:00",
    "field": "",
-   "points": 49,
+   "points": 50,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -176,7 +200,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:41:55+00:00",
    "field": "open-source",
-   "points": 39,
+   "points": 40,
    "image": "https://opengraph.githubassets.com/fac7d6c25a7548beec0d71a07a74c77c76c38b8b1ac32d03f16c4b63cadc65c8/haschka/qe",
    "score": 1,
    "tier": "medium"
@@ -200,7 +224,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T13:06:08+00:00",
    "field": "",
-   "points": 135,
+   "points": 136,
    "image": "https://opengraph.githubassets.com/c546cd8384835e000f8b45195731680108d07b5d3e3ea72cbac6e9d0fdf4eff9/openai/mcpfs",
    "score": 2,
    "tier": "medium"
@@ -223,7 +247,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T01:56:13+00:00",
    "field": "",
-   "points": 259,
+   "points": 260,
    "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
    "score": 1,
    "tier": "medium"
@@ -259,7 +283,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T00:32:42+00:00",
    "field": "",
-   "points": 813,
+   "points": 814,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -365,7 +389,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T11:26:34+00:00",
    "field": "",
-   "points": 57,
+   "points": 63,
    "image": "",
    "score": -2,
    "tier": "medium"
@@ -377,7 +401,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T04:14:12+00:00",
    "field": "",
-   "points": 372,
+   "points": 373,
    "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
    "score": 0,
    "tier": "medium"
@@ -391,7 +415,7 @@
    "field": "code",
    "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
    "video": true,
-   "points": 228,
+   "points": 247,
    "score": 1,
    "tier": "medium"
   },
@@ -402,7 +426,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 877,
+   "points": 882,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -470,7 +494,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T20:30:54+00:00",
    "field": "open-source",
-   "points": 408,
+   "points": 409,
    "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
    "score": 2,
    "tier": "medium"
@@ -607,7 +631,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 883,
+   "points": 884,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -653,7 +677,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T16:21:27+00:00",
    "field": "text",
-   "points": 64,
+   "points": 66,
    "image": "https://subq.ai/images/introducing-subq.png",
    "score": 0,
    "tier": "medium"
@@ -1517,7 +1541,7 @@
    "date": "2026-11-26",
    "ts": "2026-11-26T17:11:29+00:00",
    "field": "open-source",
-   "points": 450,
+   "points": 451,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -1719,29 +1743,6 @@
    "points": 106,
    "image": "",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/inkling-2-mini-inference-hillclimb/thumbnail.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
-   "source": "Hacker News",
-   "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T22:27:19+00:00",
-   "field": "",
-   "points": 52,
-   "image": "",
-   "score": -4,
    "tier": "medium"
   }
  ]
