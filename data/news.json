@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-06T20:27:41+00:00",
+ "updated": "2026-12-07T02:32:05+00:00",
  "items": [
+  {
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "source": "Hacker News",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T22:53:09+00:00",
+   "field": "text",
+   "points": 156,
+   "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "source": "Hacker News",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T20:21:36+00:00",
+   "field": "",
+   "points": 474,
+   "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Learnings from running an LLM honeypot network",
+   "source": "Hacker News",
+   "url": "https://vectoral.com/blog/llm-honeypot-network",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T20:02:17+00:00",
+   "field": "text",
+   "points": 71,
+   "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Mid-conversation system instructions in the Gemini API",
    "source": "Hacker News",
@@ -8,31 +44,31 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T17:08:35+00:00",
    "field": "text",
-   "points": 59,
+   "points": 88,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
    "score": 1,
    "tier": "medium"
   },
   {
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
    "source": "Hacker News",
    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
    "date": "2026-12-06",
    "ts": "2026-12-06T14:46:23+00:00",
    "field": "",
-   "points": 286,
+   "points": 340,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
-   "title": "LLM UI Smells and How to Avoid Them",
+   "title": "LLM UI smells and how to avoid them",
    "source": "Hacker News",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 454,
+   "points": 766,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -56,7 +92,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T02:30:00+00:00",
    "field": "text",
-   "points": 105,
+   "points": 109,
    "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
    "score": 1,
    "tier": "medium"
@@ -68,7 +104,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T00:06:27+00:00",
    "field": "text",
-   "points": 123,
+   "points": 127,
    "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
    "score": 2,
    "tier": "medium"
@@ -80,7 +116,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T23:13:03+00:00",
    "field": "text",
-   "points": 310,
+   "points": 318,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -92,7 +128,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T21:38:56+00:00",
    "field": "code",
-   "points": 30,
+   "points": 33,
    "image": "https://d20bench.com/images/share.jpg",
    "score": 1,
    "tier": "medium"
@@ -104,7 +140,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T20:43:01+00:00",
    "field": "",
-   "points": 394,
+   "points": 401,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
    "score": 2,
    "tier": "medium"
@@ -116,7 +152,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T17:22:31+00:00",
    "field": "",
-   "points": 1209,
+   "points": 1221,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -140,7 +176,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:41:55+00:00",
    "field": "open-source",
-   "points": 36,
+   "points": 39,
    "image": "https://opengraph.githubassets.com/fac7d6c25a7548beec0d71a07a74c77c76c38b8b1ac32d03f16c4b63cadc65c8/haschka/qe",
    "score": 1,
    "tier": "medium"
@@ -152,7 +188,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:04:26+00:00",
    "field": "text",
-   "points": 161,
+   "points": 162,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -164,7 +200,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T13:06:08+00:00",
    "field": "",
-   "points": 133,
+   "points": 135,
    "image": "https://opengraph.githubassets.com/c546cd8384835e000f8b45195731680108d07b5d3e3ea72cbac6e9d0fdf4eff9/openai/mcpfs",
    "score": 2,
    "tier": "medium"
@@ -187,7 +223,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T01:56:13+00:00",
    "field": "",
-   "points": 256,
+   "points": 259,
    "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
    "score": 1,
    "tier": "medium"
@@ -211,7 +247,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T01:08:51+00:00",
    "field": "",
-   "points": 97,
+   "points": 98,
    "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
    "score": 1,
    "tier": "medium"
@@ -223,7 +259,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T00:32:42+00:00",
    "field": "",
-   "points": 811,
+   "points": 813,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -253,7 +289,7 @@
    "tier": "medium"
   },
   {
-   "title": "OpenAI Discloses P=BQP to Intelligence Community",
+   "title": "OpenAI discloses P=BQP to intelligence community?",
    "source": "Hacker News",
    "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
    "date": "2026-12-04",
@@ -283,7 +319,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T18:03:19+00:00",
    "field": "text",
-   "points": 406,
+   "points": 408,
    "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
    "score": 2,
    "tier": "medium"
@@ -317,9 +353,21 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T13:52:04+00:00",
    "field": "",
-   "points": 271,
+   "points": 272,
    "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
    "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI trails internal targets in year-end push to increase revenue",
+   "source": "Hacker News",
+   "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T11:26:34+00:00",
+   "field": "",
+   "points": 57,
+   "image": "",
+   "score": -2,
    "tier": "medium"
   },
   {
@@ -343,7 +391,7 @@
    "field": "code",
    "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
    "video": true,
-   "points": 205,
+   "points": 228,
    "score": 1,
    "tier": "medium"
   },
@@ -354,7 +402,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 875,
+   "points": 877,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -491,7 +539,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T13:20:42+00:00",
    "field": "open-source",
-   "points": 258,
+   "points": 260,
    "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
    "score": 1,
    "tier": "medium"
@@ -639,7 +687,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T01:56:11+00:00",
    "field": "code",
-   "points": 472,
+   "points": 473,
    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
    "score": 3,
    "tier": "top"
@@ -1694,54 +1742,6 @@
    "points": 52,
    "image": "",
    "score": -4,
-   "tier": "medium"
-  },
-  {
-   "title": "Working with AI",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/research/working-with-ai",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T21:07:38+00:00",
-   "field": "",
-   "points": 91,
-   "image": "https://assets.claude.com/cd30ce2e82eb423476801098073b39e025839018.jpg",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude artifacts can now be installed as desktop apps on Mac and Windows",
-   "source": "Hacker News",
-   "url": "https://claude.com/resources/articles/install-as-app",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T20:39:15+00:00",
-   "field": "text",
-   "points": 31,
-   "image": "https://claude.com/resources/articles/install-as-app/opengraph-image/og",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50633601",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T19:51:01+00:00",
-   "field": "",
-   "points": 43,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI reveals they solved VP ≠ VNP before Anthropic",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T18:55:12+00:00",
-   "field": "",
-   "points": 100,
-   "image": "https://opengraph.githubassets.com/04a5f89b0a9876378161a7a149b44d29250a53714084c0762ec8eaed503fe76f/openai/math",
-   "score": 1,
    "tier": "medium"
   }
  ]
