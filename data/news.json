@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-07T13:15:45+00:00",
+ "updated": "2026-12-08T04:21:47+00:00",
  "items": [
+  {
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T23:05:46+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T22:09:17+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T15:39:06+00:00",
+   "field": "",
+   "points": 229,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
    "source": "Hacker News",
@@ -8,9 +42,9 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T08:28:33+00:00",
    "field": "open-source",
-   "points": 50,
+   "points": 108,
    "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -20,9 +54,20 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T07:08:03+00:00",
    "field": "",
-   "points": 87,
+   "points": 242,
    "image": "https://vitalik.ca/images/icon.png",
-   "score": 0,
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Harness Adapters for All, Now!",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -32,7 +77,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T22:53:09+00:00",
    "field": "text",
-   "points": 491,
+   "points": 583,
    "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -44,7 +89,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 682,
+   "points": 749,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -56,7 +101,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:02:17+00:00",
    "field": "text",
-   "points": 109,
+   "points": 116,
    "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
    "score": 2,
    "tier": "medium"
@@ -68,7 +113,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T17:08:35+00:00",
    "field": "text",
-   "points": 98,
+   "points": 99,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
    "score": 1,
    "tier": "medium"
@@ -80,7 +125,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T14:46:23+00:00",
    "field": "",
-   "points": 351,
+   "points": 358,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -92,7 +137,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 1010,
+   "points": 1102,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -104,7 +149,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T03:58:14+00:00",
    "field": "text",
-   "points": 39,
+   "points": 40,
    "image": "https://koody.co.uk/brand/koody-uk-share-card.png?v=2",
    "score": 0,
    "tier": "medium"
@@ -116,7 +161,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T02:30:00+00:00",
    "field": "text",
-   "points": 110,
+   "points": 112,
    "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
    "score": 1,
    "tier": "medium"
@@ -128,7 +173,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T00:06:27+00:00",
    "field": "text",
-   "points": 131,
+   "points": 134,
    "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
    "score": 2,
    "tier": "medium"
@@ -140,7 +185,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T23:13:03+00:00",
    "field": "text",
-   "points": 320,
+   "points": 329,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -164,7 +209,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T20:43:01+00:00",
    "field": "",
-   "points": 403,
+   "points": 408,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
    "score": 2,
    "tier": "medium"
@@ -176,7 +221,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T17:22:31+00:00",
    "field": "",
-   "points": 1235,
+   "points": 1249,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -188,7 +233,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T15:16:06+00:00",
    "field": "",
-   "points": 50,
+   "points": 51,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -200,7 +245,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:41:55+00:00",
    "field": "open-source",
-   "points": 40,
+   "points": 41,
    "image": "https://opengraph.githubassets.com/fac7d6c25a7548beec0d71a07a74c77c76c38b8b1ac32d03f16c4b63cadc65c8/haschka/qe",
    "score": 1,
    "tier": "medium"
@@ -212,7 +257,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:04:26+00:00",
    "field": "text",
-   "points": 162,
+   "points": 164,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -224,7 +269,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T13:06:08+00:00",
    "field": "",
-   "points": 136,
+   "points": 138,
    "image": "https://opengraph.githubassets.com/c546cd8384835e000f8b45195731680108d07b5d3e3ea72cbac6e9d0fdf4eff9/openai/mcpfs",
    "score": 2,
    "tier": "medium"
@@ -241,13 +286,25 @@
    "tier": "medium"
   },
   {
+   "title": "Qwen 4 Is Looped?",
+   "source": "Hacker News",
+   "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T06:18:34+00:00",
+   "field": "open-source",
+   "points": 37,
+   "image": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/01_qwen4_v22_controlled_reanalysis.png",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "source": "Hacker News",
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "date": "2026-12-05",
    "ts": "2026-12-05T01:56:13+00:00",
    "field": "",
-   "points": 260,
+   "points": 266,
    "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
    "score": 1,
    "tier": "medium"
@@ -283,7 +340,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T00:32:42+00:00",
    "field": "",
-   "points": 814,
+   "points": 815,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -295,7 +352,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T22:01:24+00:00",
    "field": "",
-   "points": 244,
+   "points": 245,
    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
    "score": 2,
    "tier": "medium"
@@ -331,7 +388,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T19:33:25+00:00",
    "field": "text",
-   "points": 129,
+   "points": 130,
    "image": "https://opengraph.githubassets.com/b36bc7045e3eb7f0ac942808a26b3fded5ed27975cc266f452c28e508fc55e5e/needlestack/lest-c64",
    "score": 1,
    "tier": "medium"
@@ -343,7 +400,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T18:03:19+00:00",
    "field": "text",
-   "points": 408,
+   "points": 409,
    "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
    "score": 2,
    "tier": "medium"
@@ -415,7 +472,7 @@
    "field": "code",
    "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
    "video": true,
-   "points": 247,
+   "points": 263,
    "score": 1,
    "tier": "medium"
   },
@@ -426,7 +483,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 882,
+   "points": 886,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -438,7 +495,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:23:05+00:00",
    "field": "text",
-   "points": 215,
+   "points": 216,
    "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
    "score": 1,
    "tier": "medium"
@@ -563,7 +620,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T13:20:42+00:00",
    "field": "open-source",
-   "points": 260,
+   "points": 262,
    "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
    "score": 1,
    "tier": "medium"
@@ -631,7 +688,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 884,
+   "points": 885,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -711,7 +768,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T01:56:11+00:00",
    "field": "code",
-   "points": 473,
+   "points": 474,
    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
    "score": 3,
    "tier": "top"
@@ -912,7 +969,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T14:24:52+00:00",
    "field": "open-source",
-   "points": 68,
+   "points": 69,
    "image": "https://gomodel.enterpilot.io/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -1083,7 +1140,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:55:32+00:00",
    "field": "",
-   "points": 813,
+   "points": 814,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -1235,7 +1292,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T12:09:28+00:00",
    "field": "text",
-   "points": 1125,
+   "points": 1128,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -1315,7 +1372,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T23:39:37+00:00",
    "field": "text",
-   "points": 535,
+   "points": 536,
    "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
    "score": 2,
    "tier": "medium"
@@ -1685,65 +1742,6 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "An Indic Voice Agent with CUGA",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T10:22:09+00:00",
-   "field": "audio",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-   "source": "Hacker News",
-   "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T04:03:33+00:00",
-   "field": "text",
-   "points": 226,
-   "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/bff5d66072971917ceddac67792e86c36ea69bdec2ba9cb46d7994c29d79c5ad.44HS7JCKCR7PGP5YRJ884468FT/p1-s2024x1956/w1080.webp",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
-   "source": "Hacker News",
-   "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T03:28:06+00:00",
-   "field": "open-source",
-   "points": 138,
-   "image": "https://noahbuilt.it/og-lambda-layers.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: Carry – Save every AI conversations as Markdown, in a folder you Own",
-   "source": "Hacker News",
-   "url": "https://carry.md/",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T03:19:02+00:00",
-   "field": "",
-   "points": 32,
-   "image": "https://carry.md/og.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-   "source": "Hacker News",
-   "url": "https://www.proofatlas.ai/open-problems/",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T03:01:36+00:00",
-   "field": "text",
-   "points": 106,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
   }
  ]
 }
