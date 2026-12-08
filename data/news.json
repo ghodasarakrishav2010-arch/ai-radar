@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-08T04:21:47+00:00",
+ "updated": "2026-12-08T18:17:20+00:00",
  "items": [
+  {
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T16:12:03+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "source": "Hacker News",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T15:34:23+00:00",
+   "field": "",
+   "points": 96,
+   "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Local LLM Development is here?",
+   "source": "Hacker News",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T11:43:29+00:00",
+   "field": "text",
+   "points": 87,
+   "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T05:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Post-quantum SSH on the Hub",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "source": "Hacker News",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T23:38:36+00:00",
+   "field": "code",
+   "points": 51,
+   "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
    "source": "NVIDIA",
@@ -30,8 +99,20 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T15:39:06+00:00",
    "field": "",
-   "points": 229,
+   "points": 469,
    "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+   "source": "Hacker News",
+   "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T14:17:32+00:00",
+   "field": "code",
+   "points": 33,
+   "image": "https://kodus.io/wp-content/uploads/2026/12/Kody-apresenta-Amazon-Ergo-versus-Claude-1.png",
    "score": 1,
    "tier": "medium"
   },
@@ -42,7 +123,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T08:28:33+00:00",
    "field": "open-source",
-   "points": 108,
+   "points": 110,
    "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
    "score": 1,
    "tier": "medium"
@@ -54,7 +135,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T07:08:03+00:00",
    "field": "",
-   "points": 242,
+   "points": 257,
    "image": "https://vitalik.ca/images/icon.png",
    "score": 1,
    "tier": "medium"
@@ -77,7 +158,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T22:53:09+00:00",
    "field": "text",
-   "points": 583,
+   "points": 600,
    "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -89,7 +170,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 749,
+   "points": 759,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -101,7 +182,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:02:17+00:00",
    "field": "text",
-   "points": 116,
+   "points": 117,
    "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
    "score": 2,
    "tier": "medium"
@@ -125,7 +206,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T14:46:23+00:00",
    "field": "",
-   "points": 358,
+   "points": 363,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -137,10 +218,22 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 1102,
+   "points": 1125,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "Ask HN: Are PRs still the right way to review AI written code?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50780860",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T04:08:14+00:00",
+   "field": "code",
+   "points": 30,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
   },
   {
    "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
@@ -161,7 +254,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T02:30:00+00:00",
    "field": "text",
-   "points": 112,
+   "points": 113,
    "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
    "score": 1,
    "tier": "medium"
@@ -209,7 +302,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T20:43:01+00:00",
    "field": "",
-   "points": 408,
+   "points": 409,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
    "score": 2,
    "tier": "medium"
@@ -221,7 +314,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T17:22:31+00:00",
    "field": "",
-   "points": 1249,
+   "points": 1254,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -257,7 +350,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T14:04:26+00:00",
    "field": "text",
-   "points": 164,
+   "points": 165,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -269,7 +362,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T13:06:08+00:00",
    "field": "",
-   "points": 138,
+   "points": 140,
    "image": "https://opengraph.githubassets.com/c546cd8384835e000f8b45195731680108d07b5d3e3ea72cbac6e9d0fdf4eff9/openai/mcpfs",
    "score": 2,
    "tier": "medium"
@@ -292,7 +385,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T06:18:34+00:00",
    "field": "open-source",
-   "points": 37,
+   "points": 56,
    "image": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/01_qwen4_v22_controlled_reanalysis.png",
    "score": 0,
    "tier": "medium"
@@ -352,7 +445,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T22:01:24+00:00",
    "field": "",
-   "points": 245,
+   "points": 246,
    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
    "score": 2,
    "tier": "medium"
@@ -458,7 +551,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T04:14:12+00:00",
    "field": "",
-   "points": 373,
+   "points": 374,
    "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
    "score": 0,
    "tier": "medium"
@@ -472,7 +565,7 @@
    "field": "code",
    "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
    "video": true,
-   "points": 263,
+   "points": 267,
    "score": 1,
    "tier": "medium"
   },
@@ -483,7 +576,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 886,
+   "points": 889,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -620,7 +713,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T13:20:42+00:00",
    "field": "open-source",
-   "points": 262,
+   "points": 263,
    "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
    "score": 1,
    "tier": "medium"
@@ -768,7 +861,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T01:56:11+00:00",
    "field": "code",
-   "points": 474,
+   "points": 476,
    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
    "score": 3,
    "tier": "top"
@@ -981,7 +1074,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T12:13:00+00:00",
    "field": "",
-   "points": 248,
+   "points": 249,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -1372,7 +1465,7 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T23:39:37+00:00",
    "field": "text",
-   "points": 536,
+   "points": 537,
    "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
    "score": 2,
    "tier": "medium"
@@ -1648,99 +1741,6 @@
    "field": "open-source",
    "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
    "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "OpenAI may be in cost control mode",
-   "source": "Hacker News",
-   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T07:33:12+00:00",
-   "field": "",
-   "points": 360,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T05:05:36+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
-   "score": 5,
-   "tier": "top"
-  },
-  {
-   "title": "Claude tries to sabotage research work at every stage",
-   "source": "Hacker News",
-   "url": "https://twitter.com/skirano/status/2125371115979641188",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T04:49:21+00:00",
-   "field": "text",
-   "points": 133,
-   "image": "https://pbs.twimg.com/profile_images/1620194266533199874/rCtE0hYR_400x400.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-   "source": "Hacker News",
-   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T03:36:58+00:00",
-   "field": "text",
-   "points": 516,
-   "image": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_400x400.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/training-swarms",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png",
-   "score": 5,
-   "tier": "top"
-  },
-  {
-   "title": "Bare Metal Qwen",
-   "source": "Hacker News",
-   "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T22:15:34+00:00",
-   "field": "open-source",
-   "points": 240,
-   "image": "https://opengraph.githubassets.com/cd9b90a4bcbe7333e361ec43414b901e54aff23056d32b8711a8c22158866d33/alesha-pro/llm.asm",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Much shorter version of GRH Lean verification from Anthropic",
-   "source": "Hacker News",
-   "url": "https://github.com/lsernau/grh-lean",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T21:48:10+00:00",
-   "field": "",
-   "points": 571,
-   "image": "https://opengraph.githubassets.com/ad307f6064a8d1a4515876a6d7930905bdcc0eea76945f3ece4405ef9c88fe33/lsernau/grh-lean",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Where scientists draw the line on AI agents",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T18:52:55+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png",
-   "score": 3,
    "tier": "top"
   }
  ]
