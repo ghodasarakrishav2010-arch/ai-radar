@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-08T18:17:20+00:00",
+ "updated": "2026-12-09T03:47:42+00:00",
  "items": [
+  {
+   "title": "Anthropic bans cryptography research using Claude",
+   "source": "Hacker News",
+   "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T20:59:19+00:00",
+   "field": "text",
+   "points": 30,
+   "image": "https://pbs.twimg.com/media/HZCF5GhbgAAAJ89?format=webp&name=large",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T20:06:21+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "source": "Hacker News",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:57:30+00:00",
+   "field": "text",
+   "points": 248,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "source": "Hacker News",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:09:27+00:00",
+   "field": "",
+   "points": 552,
+   "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
    "source": "NVIDIA",
@@ -19,22 +77,57 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T15:34:23+00:00",
    "field": "",
-   "points": 96,
+   "points": 146,
    "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
-   "title": "Local LLM Development is here?",
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "source": "Hacker News",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T14:48:53+00:00",
+   "field": "code",
+   "points": 722,
+   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+   "source": "Hacker News",
+   "url": "https://github.com/riseandignite/minimail",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T12:47:36+00:00",
+   "field": "",
+   "points": 36,
+   "image": "https://opengraph.githubassets.com/0ae85333a6c755e8cc917b6a3fd834861106d5bce28174a550f848064c09836a/riseandignite/minimail",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Local LLM development is here?",
    "source": "Hacker News",
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "date": "2026-12-08",
    "ts": "2026-12-08T11:43:29+00:00",
    "field": "text",
-   "points": 87,
+   "points": 275,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
+  },
+  {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T08:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Millennium expands access to OpenAI models and expertise",
@@ -65,7 +158,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T23:38:36+00:00",
    "field": "code",
-   "points": 51,
+   "points": 53,
    "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
    "score": 0,
    "tier": "medium"
@@ -99,7 +192,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T15:39:06+00:00",
    "field": "",
-   "points": 469,
+   "points": 481,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -123,7 +216,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T08:28:33+00:00",
    "field": "open-source",
-   "points": 110,
+   "points": 111,
    "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
    "score": 1,
    "tier": "medium"
@@ -135,7 +228,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T07:08:03+00:00",
    "field": "",
-   "points": 257,
+   "points": 263,
    "image": "https://vitalik.ca/images/icon.png",
    "score": 1,
    "tier": "medium"
@@ -170,7 +263,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 759,
+   "points": 761,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -218,7 +311,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 1125,
+   "points": 1135,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -230,7 +323,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T04:08:14+00:00",
    "field": "code",
-   "points": 30,
+   "points": 31,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -254,7 +347,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T02:30:00+00:00",
    "field": "text",
-   "points": 113,
+   "points": 114,
    "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
    "score": 1,
    "tier": "medium"
@@ -314,7 +407,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T17:22:31+00:00",
    "field": "",
-   "points": 1254,
+   "points": 1257,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -385,7 +478,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T06:18:34+00:00",
    "field": "open-source",
-   "points": 56,
+   "points": 57,
    "image": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/01_qwen4_v22_controlled_reanalysis.png",
    "score": 0,
    "tier": "medium"
@@ -433,7 +526,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T00:32:42+00:00",
    "field": "",
-   "points": 815,
+   "points": 816,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -551,7 +644,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T04:14:12+00:00",
    "field": "",
-   "points": 374,
+   "points": 375,
    "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
    "score": 0,
    "tier": "medium"
@@ -576,7 +669,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:55:48+00:00",
    "field": "",
-   "points": 889,
+   "points": 890,
    "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
    "score": 3,
    "tier": "top"
@@ -644,7 +737,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T20:30:54+00:00",
    "field": "open-source",
-   "points": 409,
+   "points": 410,
    "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
    "score": 2,
    "tier": "medium"
@@ -781,7 +874,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 885,
+   "points": 886,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -861,7 +954,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T01:56:11+00:00",
    "field": "code",
-   "points": 476,
+   "points": 477,
    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
    "score": 3,
    "tier": "top"
@@ -1647,100 +1740,6 @@
    "points": 832,
    "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large",
    "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "\"What's Claude's fursona?\" and other questions",
-   "source": "Hacker News",
-   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T04:56:18+00:00",
-   "field": "text",
-   "points": 217,
-   "image": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/images/dithers/claude-fable-header_dithered.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-   "source": "Hacker News",
-   "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T00:03:18+00:00",
-   "field": "text",
-   "points": 56,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/gemini-4-neon__blog-header__sm.width-1600.format-webp.webp",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/video-trainium3",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "AMD-specific fork of llama.cpp",
-   "source": "Hacker News",
-   "url": "https://devnull.land/amd-specific-llama-cpp",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T17:11:29+00:00",
-   "field": "open-source",
-   "points": 451,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-   "source": "Hacker News",
-   "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T16:55:15+00:00",
-   "field": "",
-   "points": 61,
-   "image": "https://pbs.twimg.com/media/HX_3OC3bIAA4HDU?format=webp&name=large",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Testers think they're hitting Claude Opus 5.6 through an Opus 5.5 Extra route",
-   "source": "Hacker News",
-   "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T14:38:57+00:00",
-   "field": "text",
-   "points": 50,
-   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/11/claude-opus-text-official-hero.webp",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Back up your Claude Code sessions and use them on any machine",
-   "source": "Hacker News",
-   "url": "https://session-vault.dev/",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T13:43:14+00:00",
-   "field": "code",
-   "points": 31,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T11:37:17+00:00",
-   "field": "open-source",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
-   "score": 4,
    "tier": "top"
   }
  ]
