@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:47:45+00:00",
+ "updated": "2026-12-09T20:51:49+00:00",
  "fields": [
   {
    "id": "text",
@@ -167,17 +167,17 @@
    "source": "Arena Code (WebDev) leaderboard",
    "source_url": "https://arena.ai/leaderboard",
    "category": "overall",
-   "published": "2026-12-04",
+   "published": "2026-12-08",
    "models": [
-    {
-     "name": "Claude Opus 5.5 (Max)",
-     "company": "Anthropic",
-     "score": 1818
-    },
     {
      "name": "Claude Fable 5.2 (xHigh)",
      "company": "Anthropic",
-     "score": 1818
+     "score": 1817
+    },
+    {
+     "name": "Claude Opus 5.5 (Max)",
+     "company": "Anthropic",
+     "score": 1817
     },
     {
      "name": "Claude Sonnet 5.5 (xHigh)",
@@ -187,17 +187,12 @@
     {
      "name": "GPT-6.2 Astra (Max)",
      "company": "OpenAI",
-     "score": 1771
+     "score": 1769
     },
     {
      "name": "GPT-6 Astra (Max)",
      "company": "OpenAI",
-     "score": 1763
-    },
-    {
-     "name": "Gemini 4 Carbon (High)",
-     "company": "Google",
-     "score": 1759
+     "score": 1764
     },
     {
      "name": "Gemini 4 Neon (xHigh)",
@@ -205,14 +200,14 @@
      "score": 1759
     },
     {
-     "name": "GPT-6.2 Sol (Max)",
-     "company": "OpenAI",
-     "score": 1752
+     "name": "Gemini 4 Carbon (High)",
+     "company": "Google",
+     "score": 1758
     },
     {
-     "name": "Qwen4-Max (xHigh)",
-     "company": "Alibaba",
-     "score": 1749
+     "name": "GPT-6.2 Sol (Max)",
+     "company": "OpenAI",
+     "score": 1753
     },
     {
      "name": "GPT-6.1 Sol (Max)",
@@ -220,24 +215,29 @@
      "score": 1747
     },
     {
+     "name": "Qwen4-Max (xHigh)",
+     "company": "Alibaba",
+     "score": 1744
+    },
+    {
      "name": "Claude Fable 5.1 (Max)",
      "company": "Anthropic",
-     "score": 1742
+     "score": 1741
     },
     {
      "name": "Muse Wonder Full (Max)",
      "company": "Meta",
-     "score": 1724
+     "score": 1723
     },
     {
      "name": "Claude Sonnet 5.5 (High)",
      "company": "Anthropic",
-     "score": 1713
+     "score": 1714
     },
     {
      "name": "Gemini 4 Hydrogen (xHigh)",
      "company": "Google",
-     "score": 1701
+     "score": 1700
     },
     {
      "name": "Claude Opus 5 (Max)",
@@ -245,24 +245,24 @@
      "score": 1692
     },
     {
-     "name": "GLM-5.4 (Max)",
-     "company": "Z.ai",
-     "score": 1691
-    },
-    {
      "name": "GPT-6.1 Terra (Max)",
      "company": "OpenAI",
-     "score": 1691
+     "score": 1690
+    },
+    {
+     "name": "GLM-5.4 (Max)",
+     "company": "Z.ai",
+     "score": 1688
     },
     {
      "name": "Gemini 4 Argon (High)",
      "company": "Google",
-     "score": 1681
+     "score": 1682
     },
     {
      "name": "Kimi K3.1 Pro (Max)",
      "company": "Moonshot AI",
-     "score": 1681
+     "score": 1680
     },
     {
      "name": "GPT-6 Sol (Max)",
@@ -277,12 +277,7 @@
     {
      "name": "Qwen3.8-Max (0902)",
      "company": "Alibaba",
-     "score": 1670
-    },
-    {
-     "name": "DeepSeek-V4.1-Flash-20261017 (Max)",
-     "company": "DeepSeek",
-     "score": 1660
+     "score": 1669
     },
     {
      "name": "Kimi K3 (Max)",
@@ -290,14 +285,19 @@
      "score": 1660
     },
     {
-     "name": "Hy4",
-     "company": "Tencent",
-     "score": 1657
+     "name": "DeepSeek-V4.1-Flash-20261017 (Max)",
+     "company": "DeepSeek",
+     "score": 1659
     },
     {
      "name": "Claude Opus 5 (High)",
      "company": "Anthropic",
      "score": 1656
+    },
+    {
+     "name": "Hy4",
+     "company": "Tencent",
+     "score": 1655
     },
     {
      "name": "Muse Spark 1.3 (Max)",
@@ -310,13 +310,13 @@
      "score": 1644
     },
     {
-     "name": "Grok 4.7 (xHigh)",
-     "company": "xAI",
-     "score": 1641
+     "name": "Muse Ember 1.1 (Max)",
+     "company": "Meta",
+     "score": 1642
     },
     {
-     "name": "Inkling 2 Small",
-     "company": "Thinky",
+     "name": "Grok 4.7 (xHigh)",
+     "company": "xAI",
      "score": 1640
     }
    ]
@@ -327,37 +327,42 @@
    "source": "Arena text-to-image leaderboard",
    "source_url": "https://arena.ai/leaderboard",
    "category": "overall",
-   "published": "2026-11-29",
+   "published": "2026-12-08",
    "models": [
     {
      "name": "GPT-Image-2.5 Sunburst",
      "company": "OpenAI",
-     "score": 1430
+     "score": 1429
     },
     {
      "name": "GPT-Image-2.6 Sunburst (Medium)",
      "company": "OpenAI",
-     "score": 1414
+     "score": 1415
     },
     {
      "name": "GPT-Image-2.5 Flare",
      "company": "OpenAI",
-     "score": 1397
+     "score": 1399
     },
     {
      "name": "GPT-Image-2 (Medium)",
      "company": "OpenAI",
-     "score": 1382
+     "score": 1381
     },
     {
      "name": "MAI-Image-2.7",
      "company": "Microsoft-Ai",
-     "score": 1378
+     "score": 1377
     },
     {
      "name": "GPT-Image-2.6 Flare (Medium)",
      "company": "OpenAI",
-     "score": 1377
+     "score": 1375
+    },
+    {
+     "name": "Gemini Nano Banana 3",
+     "company": "Google",
+     "score": 1356
     },
     {
      "name": "MAI-Image-2.6",
@@ -367,7 +372,7 @@
     {
      "name": "Grok Imagine Image 2.0",
      "company": "xAI",
-     "score": 1318
+     "score": 1317
     },
     {
      "name": "Gemini Nano Banana 2.1",
@@ -387,7 +392,7 @@
     {
      "name": "Grok Imagine Image 2.0 (20260801)",
      "company": "xAI",
-     "score": 1289
+     "score": 1288
     },
     {
      "name": "Reve 2.0",
@@ -402,7 +407,7 @@
     {
      "name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
      "company": "Google",
-     "score": 1257
+     "score": 1256
     },
     {
      "name": "Qwen-Image-3.0-Pro",
@@ -447,12 +452,12 @@
     {
      "name": "MiniMax H3-Image",
      "company": "MiniMax",
-     "score": 1199
+     "score": 1200
     },
     {
      "name": "Ideogram 4.0 (Quality)",
      "company": "Ideogram",
-     "score": 1198
+     "score": 1197
     },
     {
      "name": "Qwen-Image-2.0-Pro (2026-06-22)",
@@ -473,11 +478,6 @@
      "name": "UNI-1.1",
      "company": "Luma-Ai",
      "score": 1181
-    },
-    {
-     "name": "Recraft V4.1 Utility Pro",
-     "company": "Recraft",
-     "score": 1169
     }
    ]
   },
@@ -967,62 +967,57 @@
    "source": "Arena Agent leaderboard",
    "source_url": "https://arena.ai/leaderboard",
    "category": "overall",
-   "published": "2026-12-04",
+   "published": "2026-12-08",
    "models": [
     {
      "name": "Claude Fable 5.2 (Max)",
      "company": "Anthropic",
-     "score": 0.334
+     "score": 0.332
     },
     {
      "name": "Claude Opus 5.5 (Max)",
      "company": "Anthropic",
-     "score": 0.247
+     "score": 0.259
     },
     {
      "name": "Gemini 4 Neon (xHigh)",
      "company": "Google",
-     "score": 0.213
+     "score": 0.214
     },
     {
      "name": "Gemini 4 Carbon (High)",
      "company": "Google",
-     "score": 0.204
-    },
-    {
-     "name": "GPT-6 Astra (Max)",
-     "company": "OpenAI",
-     "score": 0.181
+     "score": 0.206
     },
     {
      "name": "Claude Sonnet 5.5 (Max)",
      "company": "Anthropic",
-     "score": 0.18
+     "score": 0.189
     },
     {
      "name": "Claude Opus 5.5 (High)",
      "company": "Anthropic",
-     "score": 0.175
+     "score": 0.179
+    },
+    {
+     "name": "GPT-6 Astra (Max)",
+     "company": "OpenAI",
+     "score": 0.177
     },
     {
      "name": "Claude Fable 5.1 (Max)",
      "company": "Anthropic",
-     "score": 0.172
+     "score": 0.173
     },
     {
      "name": "Gemini 4 Hydrogen (xHigh)",
      "company": "Google",
-     "score": 0.162
+     "score": 0.164
     },
     {
      "name": "GPT-6.1 Sol (Max)",
      "company": "OpenAI",
      "score": 0.137
-    },
-    {
-     "name": "GPT-6.2 Astra (Max)",
-     "company": "OpenAI",
-     "score": 0.135
     },
     {
      "name": "GPT-6.1 Terra (Max)",
@@ -1032,37 +1027,47 @@
     {
      "name": "Gemini 4 Argon (High)",
      "company": "Google",
-     "score": 0.131
+     "score": 0.13
     },
     {
-     "name": "GPT-6.2 Sol (Max)",
+     "name": "GPT-6.2 Astra (Max)",
      "company": "OpenAI",
-     "score": 0.114
-    },
-    {
-     "name": "GPT-6.1 Sol (Medium)",
-     "company": "OpenAI",
-     "score": 0.107
-    },
-    {
-     "name": "Muse Wonder Full (Max)",
-     "company": "Meta",
-     "score": 0.099
+     "score": 0.127
     },
     {
      "name": "MiniMax-M4",
      "company": "MiniMax",
-     "score": 0.094
+     "score": 0.126
+    },
+    {
+     "name": "GPT-6.2 Sol (Max)",
+     "company": "OpenAI",
+     "score": 0.109
+    },
+    {
+     "name": "GPT-6.1 Sol (Medium)",
+     "company": "OpenAI",
+     "score": 0.102
+    },
+    {
+     "name": "Muse Wonder Full (Max)",
+     "company": "Meta",
+     "score": 0.101
     },
     {
      "name": "Claude Sonnet 5.5 (High)",
      "company": "Anthropic",
-     "score": 0.09
+     "score": 0.084
+    },
+    {
+     "name": "GPT-6 Sol (Max)",
+     "company": "OpenAI",
+     "score": 0.079
     },
     {
      "name": "Claude Opus 5 (Max)",
      "company": "Anthropic",
-     "score": 0.079
+     "score": 0.078
     },
     {
      "name": "Claude Fable 5 (High)",
@@ -1070,49 +1075,44 @@
      "score": 0.078
     },
     {
-     "name": "GPT-6 Sol (Max)",
-     "company": "OpenAI",
-     "score": 0.075
-    },
-    {
      "name": "Qwen4-Max (xHigh)",
      "company": "Alibaba",
-     "score": 0.071
+     "score": 0.073
     },
     {
      "name": "Hy4",
      "company": "Tencent",
-     "score": 0.066
+     "score": 0.068
     },
     {
      "name": "GPT-6.1 Terra (Medium)",
      "company": "OpenAI",
-     "score": 0.052
+     "score": 0.051
     },
     {
      "name": "Kimi K3.1 Pro (Max)",
      "company": "Moonshot AI",
-     "score": 0.046
+     "score": 0.049
     },
     {
      "name": "GPT-5.6 Sol (xHigh)",
      "company": "OpenAI",
-     "score": 0.044
+     "score": 0.042
     },
     {
      "name": "GLM-5.4 (Max)",
      "company": "Z.ai",
-     "score": 0.03
+     "score": 0.023
     },
     {
      "name": "Gemini 3.8 Flash (High)",
      "company": "Google",
-     "score": 0.02
+     "score": 0.022
     },
     {
      "name": "Grok 4.7 (xHigh)",
      "company": "xAI",
-     "score": 0.015
+     "score": 0.014
     },
     {
      "name": "Muse Spark 1.3 (Max)",

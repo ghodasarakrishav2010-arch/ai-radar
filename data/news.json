@@ -1,6 +1,133 @@
 {
- "updated": "2026-12-09T03:47:42+00:00",
+ "updated": "2026-12-09T20:51:47+00:00",
  "items": [
+  {
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:14:53+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+   "score": 4,
+   "tier": "top"
+  },
+  {
+   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "source": "Hacker News",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:43:50+00:00",
+   "field": "",
+   "points": 58,
+   "image": "https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&name=medium",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "source": "Hacker News",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:24:12+00:00",
+   "field": "text",
+   "points": 116,
+   "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "source": "Hacker News",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:06:21+00:00",
+   "field": "text",
+   "points": 167,
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:04:49+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T16:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "source": "Hacker News",
+   "url": "https://weightspacelabs.ai/theta/",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T14:59:58+00:00",
+   "field": "",
+   "points": 397,
+   "image": "",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Why are we taking AI executives seriously?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T14:23:33+00:00",
+   "field": "",
+   "points": 679,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/legal/aup",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T06:18:25+00:00",
+   "field": "text",
+   "points": 55,
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "score": -1,
+   "tier": "medium"
+  },
+  {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+   "score": 4,
+   "tier": "top"
+  },
   {
    "title": "Anthropic bans cryptography research using Claude",
    "source": "Hacker News",
@@ -8,7 +135,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T20:59:19+00:00",
    "field": "text",
-   "points": 30,
+   "points": 32,
    "image": "https://pbs.twimg.com/media/HZCF5GhbgAAAJ89?format=webp&name=large",
    "score": 1,
    "tier": "medium"
@@ -31,10 +158,10 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T19:57:30+00:00",
    "field": "text",
-   "points": 248,
+   "points": 479,
    "image": "",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
@@ -43,7 +170,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T18:09:27+00:00",
    "field": "",
-   "points": 552,
+   "points": 585,
    "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
    "score": 2,
    "tier": "medium"
@@ -77,7 +204,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T15:34:23+00:00",
    "field": "",
-   "points": 146,
+   "points": 158,
    "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
    "score": 1,
    "tier": "medium"
@@ -89,7 +216,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T14:48:53+00:00",
    "field": "code",
-   "points": 722,
+   "points": 1059,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
    "score": 2,
    "tier": "medium"
@@ -101,7 +228,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T12:47:36+00:00",
    "field": "",
-   "points": 36,
+   "points": 50,
    "image": "https://opengraph.githubassets.com/0ae85333a6c755e8cc917b6a3fd834861106d5bce28174a550f848064c09836a/riseandignite/minimail",
    "score": 1,
    "tier": "medium"
@@ -113,9 +240,9 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T11:43:29+00:00",
    "field": "text",
-   "points": 275,
+   "points": 492,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -158,7 +285,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T23:38:36+00:00",
    "field": "code",
-   "points": 53,
+   "points": 56,
    "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
    "score": 0,
    "tier": "medium"
@@ -192,7 +319,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T15:39:06+00:00",
    "field": "",
-   "points": 481,
+   "points": 498,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -216,7 +343,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T08:28:33+00:00",
    "field": "open-source",
-   "points": 111,
+   "points": 112,
    "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
    "score": 1,
    "tier": "medium"
@@ -228,7 +355,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T07:08:03+00:00",
    "field": "",
-   "points": 263,
+   "points": 264,
    "image": "https://vitalik.ca/images/icon.png",
    "score": 1,
    "tier": "medium"
@@ -263,7 +390,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 761,
+   "points": 762,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -275,7 +402,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:02:17+00:00",
    "field": "text",
-   "points": 117,
+   "points": 119,
    "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
    "score": 2,
    "tier": "medium"
@@ -311,7 +438,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 1135,
+   "points": 1145,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -407,7 +534,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T17:22:31+00:00",
    "field": "",
-   "points": 1257,
+   "points": 1260,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -526,7 +653,7 @@
    "date": "2026-12-05",
    "ts": "2026-12-05T00:32:42+00:00",
    "field": "",
-   "points": 816,
+   "points": 817,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -550,7 +677,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T20:58:12+00:00",
    "field": "",
-   "points": 39,
+   "points": 40,
    "image": "https://offlaneai.com/og.png",
    "score": 1,
    "tier": "medium"
@@ -586,7 +713,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T18:03:19+00:00",
    "field": "text",
-   "points": 409,
+   "points": 410,
    "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
    "score": 2,
    "tier": "medium"
@@ -658,7 +785,7 @@
    "field": "code",
    "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
    "video": true,
-   "points": 267,
+   "points": 272,
    "score": 1,
    "tier": "medium"
   },
@@ -874,7 +1001,7 @@
    "date": "2026-12-02",
    "ts": "2026-12-02T20:28:54+00:00",
    "field": "",
-   "points": 886,
+   "points": 887,
    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
    "score": 4,
    "tier": "top"
@@ -1143,7 +1270,7 @@
    "date": "2026-12-01",
    "ts": "2026-12-01T15:41:50+00:00",
    "field": "",
-   "points": 511,
+   "points": 512,
    "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
    "score": 2,
    "tier": "medium"
@@ -1338,7 +1465,7 @@
    "date": "2026-11-30",
    "ts": "2026-11-30T22:27:19+00:00",
    "field": "open-source",
-   "points": 264,
+   "points": 265,
    "image": "https://bel.belfortlabs.com/preview.png",
    "score": 1,
    "tier": "medium"
@@ -1606,141 +1733,10 @@
    "date": "2026-11-29",
    "ts": "2026-11-29T14:01:07+00:00",
    "field": "text",
-   "points": 597,
+   "points": 598,
    "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
    "score": 0,
    "tier": "medium"
-  },
-  {
-   "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-   "source": "Hacker News",
-   "url": "https://twitter.com/nixonist/status/2126542374914650114",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T08:00:29+00:00",
-   "field": "text",
-   "points": 76,
-   "image": "https://pbs.twimg.com/media/HYL5-2eaMAAly6p?format=webp&name=large",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50685061",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T04:43:45+00:00",
-   "field": "",
-   "points": 45,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-   "source": "Hacker News",
-   "url": "https://github.com/webbrain-one/webbrain",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T02:52:45+00:00",
-   "field": "open-source",
-   "points": 32,
-   "image": "https://repository-images.githubusercontent.com/1202954853/1f13bc3e-c6ee-4e8c-8ef3-cd7721f0b646",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-   "source": "Hacker News",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T02:49:46+00:00",
-   "field": "",
-   "points": 30,
-   "image": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-   "source": "Hacker News",
-   "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T14:06:19+00:00",
-   "field": "",
-   "points": 48,
-   "image": "https://koppar.ai/blog/lte-modem-bring-up/cover.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "source": "Hacker News",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T11:57:04+00:00",
-   "field": "open-source",
-   "points": 323,
-   "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "source": "Hacker News",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T10:37:40+00:00",
-   "field": "code",
-   "points": 998,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-   "source": "Hacker News",
-   "url": "https://fleetlayer.ai/",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T08:37:09+00:00",
-   "field": "",
-   "points": 36,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude silently added rules to ignore users skintone preferences in our app",
-   "source": "Hacker News",
-   "url": "https://twitter.com/jakozloski/status/2126281598517576049",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T03:55:15+00:00",
-   "field": "text",
-   "points": 40,
-   "image": "https://pbs.twimg.com/profile_images/2105266666829410304/Rtr4_Efn_400x400.jpg",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Evaluating agents entirely on the Hub",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Claude sabotaging ML research tasks?",
-   "source": "Hacker News",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T08:28:08+00:00",
-   "field": "text",
-   "points": 832,
-   "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
