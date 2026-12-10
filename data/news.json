@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-09T20:51:47+00:00",
+ "updated": "2026-12-10T09:32:05+00:00",
  "items": [
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T09:18:08+00:00",
+   "field": "audio",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "source": "Hacker News",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T21:50:25+00:00",
+   "field": "text",
+   "points": 139,
+   "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
    "source": "Hugging Face",
@@ -31,9 +54,9 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T18:24:12+00:00",
    "field": "text",
-   "points": 116,
+   "points": 418,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -54,7 +77,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T17:06:21+00:00",
    "field": "text",
-   "points": 167,
+   "points": 225,
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
    "score": 1,
    "tier": "medium"
@@ -88,7 +111,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T14:59:58+00:00",
    "field": "",
-   "points": 397,
+   "points": 550,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -100,8 +123,19 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T14:23:33+00:00",
    "field": "",
-   "points": 679,
+   "points": 794,
    "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How much water and electricity does AI use?",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -135,7 +169,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T20:59:19+00:00",
    "field": "text",
-   "points": 32,
+   "points": 33,
    "image": "https://pbs.twimg.com/media/HZCF5GhbgAAAJ89?format=webp&name=large",
    "score": 1,
    "tier": "medium"
@@ -158,7 +192,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T19:57:30+00:00",
    "field": "text",
-   "points": 479,
+   "points": 499,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -170,7 +204,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T18:09:27+00:00",
    "field": "",
-   "points": 585,
+   "points": 588,
    "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
    "score": 2,
    "tier": "medium"
@@ -204,7 +238,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T15:34:23+00:00",
    "field": "",
-   "points": 158,
+   "points": 159,
    "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
    "score": 1,
    "tier": "medium"
@@ -216,8 +250,19 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T14:48:53+00:00",
    "field": "code",
-   "points": 1059,
+   "points": 1092,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T14:20:38+00:00",
+   "field": "image",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
   },
@@ -228,7 +273,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T12:47:36+00:00",
    "field": "",
-   "points": 50,
+   "points": 52,
    "image": "https://opengraph.githubassets.com/0ae85333a6c755e8cc917b6a3fd834861106d5bce28174a550f848064c09836a/riseandignite/minimail",
    "score": 1,
    "tier": "medium"
@@ -240,7 +285,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T11:43:29+00:00",
    "field": "text",
-   "points": 492,
+   "points": 499,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
    "score": 2,
    "tier": "medium"
@@ -319,7 +364,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T15:39:06+00:00",
    "field": "",
-   "points": 498,
+   "points": 500,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -378,7 +423,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T22:53:09+00:00",
    "field": "text",
-   "points": 600,
+   "points": 601,
    "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -390,7 +435,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 762,
+   "points": 763,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -438,7 +483,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 1145,
+   "points": 1150,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -808,7 +853,7 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T00:23:05+00:00",
    "field": "text",
-   "points": 216,
+   "points": 217,
    "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
    "score": 1,
    "tier": "medium"
@@ -933,7 +978,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T13:20:42+00:00",
    "field": "open-source",
-   "points": 263,
+   "points": 265,
    "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
    "score": 1,
    "tier": "medium"
@@ -1131,17 +1176,6 @@
    "tier": "medium"
   },
   {
-   "title": "Momentic builds software tests that adapt as products change",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
-   "score": 3,
-   "tier": "top"
-  },
-  {
    "title": "Bringing dots to more people in ChatGPT",
    "source": "OpenAI",
    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -1151,6 +1185,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Momentic builds software tests that adapt as products change",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -1688,54 +1733,6 @@
    "points": 537,
    "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
    "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-   "source": "Hacker News",
-   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T21:46:02+00:00",
-   "field": "",
-   "points": 291,
-   "image": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "source": "Hacker News",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T19:54:02+00:00",
-   "field": "",
-   "points": 650,
-   "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
-   "source": "Hacker News",
-   "url": "https://twitter.com/edandersen/status/2127012038471987306",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T19:27:42+00:00",
-   "field": "text",
-   "points": 51,
-   "image": "https://pbs.twimg.com/profile_images/2013596854626246656/-X2AfkGF_400x400.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Google account banned due to Gemini usage?",
-   "source": "Hacker News",
-   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T14:01:07+00:00",
-   "field": "text",
-   "points": 598,
-   "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
-   "score": 0,
    "tier": "medium"
   }
  ]
