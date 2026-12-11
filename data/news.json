@@ -1,14 +1,109 @@
 {
- "updated": "2026-12-11T05:50:16+00:00",
+ "updated": "2026-12-11T23:24:00+00:00",
  "items": [
   {
-   "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "source": "Hacker News",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T21:12:51+00:00",
+   "field": "text",
+   "points": 112,
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Google raises Gemini 4 prices by 25%",
+   "source": "Hacker News",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T19:42:24+00:00",
+   "field": "text",
+   "points": 32,
+   "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
+   "score": -2,
+   "tier": "medium"
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T19:00:00+00:00",
+   "field": "text",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T17:12:56+00:00",
+   "field": "text",
+   "points": 160,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "source": "Hacker News",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T16:36:22+00:00",
+   "field": "text",
+   "points": 280,
+   "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "source": "Hacker News",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T12:28:05+00:00",
+   "field": "",
+   "points": 1738,
+   "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T09:13:04+00:00",
+   "field": "",
+   "points": 119,
+   "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "source": "Hacker News",
+   "url": "https://openface.co/",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T08:57:01+00:00",
+   "field": "open-source",
+   "points": 835,
+   "image": "https://openface.co/og-card.png?v=3",
+   "score": 4,
+   "tier": "top"
+  },
+  {
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "source": "Hacker News",
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "date": "2026-12-11",
    "ts": "2026-12-11T02:39:54+00:00",
    "field": "open-source",
-   "points": 327,
+   "points": 918,
    "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
    "score": 4,
    "tier": "top"
@@ -20,9 +115,42 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T01:58:35+00:00",
    "field": "text",
-   "points": 54,
+   "points": 514,
    "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
-   "score": 0,
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T00:00:00+00:00",
+   "field": "open-source",
+   "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T00:00:00+00:00",
+   "field": "text",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -35,6 +163,18 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+   "source": "Hacker News",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T19:11:45+00:00",
+   "field": "open-source",
+   "points": 348,
+   "image": "",
+   "score": -2,
+   "tier": "medium"
   },
   {
    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
@@ -55,7 +195,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T18:55:46+00:00",
    "field": "text",
-   "points": 90,
+   "points": 95,
    "image": "https://image.theregister.com/259713.jpg?imageId=259713&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
    "score": 0,
    "tier": "medium"
@@ -67,7 +207,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T17:17:34+00:00",
    "field": "text",
-   "points": 469,
+   "points": 578,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -90,7 +230,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T17:04:23+00:00",
    "field": "",
-   "points": 89,
+   "points": 95,
    "image": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
    "score": 0,
    "tier": "medium"
@@ -114,7 +254,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T16:47:56+00:00",
    "field": "audio",
-   "points": 59,
+   "points": 80,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -170,7 +310,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T12:50:21+00:00",
    "field": "open-source",
-   "points": 696,
+   "points": 749,
    "image": "https://opengraph.githubassets.com/414507a82566acf31f832a990f18ece073421d7e148247c1add6f56e6f1f8e47/QwenLM/Qwen-SVG",
    "score": 2,
    "tier": "medium"
@@ -193,7 +333,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T09:25:20+00:00",
    "field": "",
-   "points": 37,
+   "points": 38,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -216,7 +356,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T08:34:00+00:00",
    "field": "text",
-   "points": 198,
+   "points": 210,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
    "score": 1,
    "tier": "medium"
@@ -272,7 +412,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T21:50:25+00:00",
    "field": "text",
-   "points": 158,
+   "points": 161,
    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
    "score": 2,
    "tier": "medium"
@@ -307,7 +447,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T18:24:12+00:00",
    "field": "text",
-   "points": 451,
+   "points": 460,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
    "score": 2,
    "tier": "medium"
@@ -364,7 +504,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T14:59:58+00:00",
    "field": "",
-   "points": 597,
+   "points": 604,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -376,7 +516,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T14:23:33+00:00",
    "field": "",
-   "points": 842,
+   "points": 847,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -399,7 +539,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T06:18:25+00:00",
    "field": "text",
-   "points": 55,
+   "points": 56,
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": -1,
    "tier": "medium"
@@ -445,7 +585,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T19:57:30+00:00",
    "field": "text",
-   "points": 505,
+   "points": 507,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -503,7 +643,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T14:48:53+00:00",
    "field": "code",
-   "points": 1106,
+   "points": 1110,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
    "score": 2,
    "tier": "medium"
@@ -526,7 +666,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T12:47:36+00:00",
    "field": "",
-   "points": 54,
+   "points": 58,
    "image": "https://opengraph.githubassets.com/0ae85333a6c755e8cc917b6a3fd834861106d5bce28174a550f848064c09836a/riseandignite/minimail",
    "score": 1,
    "tier": "medium"
@@ -538,7 +678,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T11:43:29+00:00",
    "field": "text",
-   "points": 509,
+   "points": 511,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
    "score": 2,
    "tier": "medium"
@@ -617,7 +757,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T15:39:06+00:00",
    "field": "",
-   "points": 505,
+   "points": 506,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -653,7 +793,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T07:08:03+00:00",
    "field": "",
-   "points": 266,
+   "points": 267,
    "image": "https://vitalik.ca/images/icon.png",
    "score": 1,
    "tier": "medium"
@@ -676,7 +816,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T22:53:09+00:00",
    "field": "text",
-   "points": 601,
+   "points": 602,
    "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -688,7 +828,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 765,
+   "points": 766,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -736,7 +876,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 1155,
+   "points": 1159,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -1593,141 +1733,6 @@
    "ts": "2026-12-01T12:13:00+00:00",
    "field": "",
    "points": 249,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:52+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:47+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:31+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:26+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:08+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:05+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:04+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-visual-model-safety-pr-dc2026-5984655-v4.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:02+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T10:00:02+00:00",
-   "field": "open-source",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "It seems a Gemini ban might not be limited to just Gemini",
-   "source": "Hacker News",
-   "url": "https://flaviocopes.com/google-ai-account-bans/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T08:57:09+00:00",
-   "field": "text",
-   "points": 75,
-   "image": "https://images.flaviocopes.com/google-ai-account-bans/og.jpg?v=09b28201",
-   "score": -2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude silently prevents security camera code from describing ethnicity, age",
-   "source": "Hacker News",
-   "url": "https://twitter.com/anorthwall/status/2127113022972088758",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T03:16:40+00:00",
-   "field": "code",
-   "points": 45,
-   "image": "https://pbs.twimg.com/media/HYUGBX0XgAAlXpq?format=webp&name=large",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "From one Claude Code session to a team of agents",
-   "source": "Hacker News",
-   "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T02:30:07+00:00",
-   "field": "code",
-   "points": 62,
    "image": "",
    "score": 1,
    "tier": "medium"
