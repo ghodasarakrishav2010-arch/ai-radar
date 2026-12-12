@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T23:24:00+00:00",
+ "updated": "2026-12-12T14:45:17+00:00",
  "items": [
+  {
+   "title": "One-shot fifteen minute game creation as an AI benchmark",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50864361",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T10:19:00+00:00",
+   "field": "",
+   "points": 30,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
    "source": "Hacker News",
@@ -8,9 +20,9 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T21:12:51+00:00",
    "field": "text",
-   "points": 112,
+   "points": 458,
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -20,7 +32,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T19:42:24+00:00",
    "field": "text",
-   "points": 32,
+   "points": 38,
    "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
    "score": -2,
    "tier": "medium"
@@ -43,7 +55,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T17:12:56+00:00",
    "field": "text",
-   "points": 160,
+   "points": 214,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
    "score": 3,
    "tier": "top"
@@ -55,9 +67,20 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T16:36:22+00:00",
    "field": "text",
-   "points": 280,
+   "points": 476,
    "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
-   "score": 1,
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Easing power grid congestion",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T14:59:34+00:00",
+   "field": "",
+   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -67,7 +90,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T12:28:05+00:00",
    "field": "",
-   "points": 1738,
+   "points": 2025,
    "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
    "score": 2,
    "tier": "medium"
@@ -79,7 +102,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T09:13:04+00:00",
    "field": "",
-   "points": 119,
+   "points": 124,
    "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
    "score": 1,
    "tier": "medium"
@@ -91,7 +114,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T08:57:01+00:00",
    "field": "open-source",
-   "points": 835,
+   "points": 964,
    "image": "https://openface.co/og-card.png?v=3",
    "score": 4,
    "tier": "top"
@@ -103,7 +126,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T02:39:54+00:00",
    "field": "open-source",
-   "points": 918,
+   "points": 956,
    "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
    "score": 4,
    "tier": "top"
@@ -115,7 +138,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T01:58:35+00:00",
    "field": "text",
-   "points": 514,
+   "points": 526,
    "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -171,7 +194,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T19:11:45+00:00",
    "field": "open-source",
-   "points": 348,
+   "points": 349,
    "image": "",
    "score": -2,
    "tier": "medium"
@@ -195,7 +218,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T18:55:46+00:00",
    "field": "text",
-   "points": 95,
+   "points": 96,
    "image": "https://image.theregister.com/259713.jpg?imageId=259713&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
    "score": 0,
    "tier": "medium"
@@ -207,7 +230,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T17:17:34+00:00",
    "field": "text",
-   "points": 578,
+   "points": 583,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -254,7 +277,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T16:47:56+00:00",
    "field": "audio",
-   "points": 80,
+   "points": 81,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -310,7 +333,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T12:50:21+00:00",
    "field": "open-source",
-   "points": 749,
+   "points": 753,
    "image": "https://opengraph.githubassets.com/414507a82566acf31f832a990f18ece073421d7e148247c1add6f56e6f1f8e47/QwenLM/Qwen-SVG",
    "score": 2,
    "tier": "medium"
@@ -356,7 +379,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T08:34:00+00:00",
    "field": "text",
-   "points": 210,
+   "points": 212,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
    "score": 1,
    "tier": "medium"
@@ -447,7 +470,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T18:24:12+00:00",
    "field": "text",
-   "points": 460,
+   "points": 461,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
    "score": 2,
    "tier": "medium"
@@ -504,7 +527,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T14:59:58+00:00",
    "field": "",
-   "points": 604,
+   "points": 605,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -597,7 +620,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T18:09:27+00:00",
    "field": "",
-   "points": 592,
+   "points": 593,
    "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
    "score": 2,
    "tier": "medium"
@@ -643,7 +666,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T14:48:53+00:00",
    "field": "code",
-   "points": 1110,
+   "points": 1113,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
    "score": 2,
    "tier": "medium"
@@ -757,7 +780,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T15:39:06+00:00",
    "field": "",
-   "points": 506,
+   "points": 507,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -1711,30 +1734,6 @@
    "points": 512,
    "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
    "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-   "source": "Hacker News",
-   "url": "https://gomodel.enterpilot.io/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T14:24:52+00:00",
-   "field": "open-source",
-   "points": 69,
-   "image": "https://gomodel.enterpilot.io/og-image.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "source": "Hacker News",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T12:13:00+00:00",
-   "field": "",
-   "points": 249,
-   "image": "",
-   "score": 1,
    "tier": "medium"
   }
  ]
