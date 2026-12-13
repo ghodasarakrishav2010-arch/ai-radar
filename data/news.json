@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-12T14:45:17+00:00",
+ "updated": "2026-12-13T05:56:52+00:00",
  "items": [
+  {
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "source": "Hacker News",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T22:48:46+00:00",
+   "field": "",
+   "points": 288,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T21:35:37+00:00",
+   "field": "",
+   "points": 115,
+   "image": "https://opengraph.githubassets.com/49da5422522c431a0b283228a8c131beba278f739768485ab9a5018c16059968/openai/math",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Ultra Plan now only 10x Pro",
+   "source": "Hacker News",
+   "url": "https://claude.com/pricing",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T21:12:15+00:00",
+   "field": "text",
+   "points": 60,
+   "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "source": "Hacker News",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T21:00:02+00:00",
+   "field": "",
+   "points": 155,
+   "image": "",
+   "score": -1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "source": "Hacker News",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T18:43:23+00:00",
+   "field": "",
+   "points": 66,
+   "image": "https://cdn-images.the-express.com/img/dynamic/10/1200x630/643003.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "One-shot fifteen minute game creation as an AI benchmark",
    "source": "Hacker News",
@@ -8,9 +68,21 @@
    "date": "2026-12-12",
    "ts": "2026-12-12T10:19:00+00:00",
    "field": "",
-   "points": 30,
+   "points": 35,
    "image": "",
    "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50859956",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T22:04:24+00:00",
+   "field": "",
+   "points": 93,
+   "image": "",
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -20,7 +92,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T21:12:51+00:00",
    "field": "text",
-   "points": 458,
+   "points": 506,
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
    "score": 2,
    "tier": "medium"
@@ -32,7 +104,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T19:42:24+00:00",
    "field": "text",
-   "points": 38,
+   "points": 39,
    "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
    "score": -2,
    "tier": "medium"
@@ -55,7 +127,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T17:12:56+00:00",
    "field": "text",
-   "points": 214,
+   "points": 223,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
    "score": 3,
    "tier": "top"
@@ -67,7 +139,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T16:36:22+00:00",
    "field": "text",
-   "points": 476,
+   "points": 515,
    "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
    "score": 2,
    "tier": "medium"
@@ -90,7 +162,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T12:28:05+00:00",
    "field": "",
-   "points": 2025,
+   "points": 2083,
    "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
    "score": 2,
    "tier": "medium"
@@ -102,7 +174,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T09:13:04+00:00",
    "field": "",
-   "points": 124,
+   "points": 125,
    "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
    "score": 1,
    "tier": "medium"
@@ -114,7 +186,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T08:57:01+00:00",
    "field": "open-source",
-   "points": 964,
+   "points": 991,
    "image": "https://openface.co/og-card.png?v=3",
    "score": 4,
    "tier": "top"
@@ -126,7 +198,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T02:39:54+00:00",
    "field": "open-source",
-   "points": 956,
+   "points": 974,
    "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
    "score": 4,
    "tier": "top"
@@ -138,7 +210,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T01:58:35+00:00",
    "field": "text",
-   "points": 526,
+   "points": 537,
    "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
    "score": 2,
    "tier": "medium"
@@ -230,7 +302,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T17:17:34+00:00",
    "field": "text",
-   "points": 583,
+   "points": 587,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -333,7 +405,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T12:50:21+00:00",
    "field": "open-source",
-   "points": 753,
+   "points": 756,
    "image": "https://opengraph.githubassets.com/414507a82566acf31f832a990f18ece073421d7e148247c1add6f56e6f1f8e47/QwenLM/Qwen-SVG",
    "score": 2,
    "tier": "medium"
@@ -379,7 +451,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T08:34:00+00:00",
    "field": "text",
-   "points": 212,
+   "points": 213,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
    "score": 1,
    "tier": "medium"
@@ -470,7 +542,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T18:24:12+00:00",
    "field": "text",
-   "points": 461,
+   "points": 463,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
    "score": 2,
    "tier": "medium"
@@ -539,7 +611,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T14:23:33+00:00",
    "field": "",
-   "points": 847,
+   "points": 849,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -620,7 +692,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T18:09:27+00:00",
    "field": "",
-   "points": 593,
+   "points": 594,
    "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
    "score": 2,
    "tier": "medium"
@@ -666,7 +738,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T14:48:53+00:00",
    "field": "code",
-   "points": 1113,
+   "points": 1114,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
    "score": 2,
    "tier": "medium"
@@ -746,7 +818,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T23:38:36+00:00",
    "field": "code",
-   "points": 57,
+   "points": 58,
    "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
    "score": 0,
    "tier": "medium"
@@ -780,7 +852,7 @@
    "date": "2026-12-07",
    "ts": "2026-12-07T15:39:06+00:00",
    "field": "",
-   "points": 507,
+   "points": 509,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -851,7 +923,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 766,
+   "points": 767,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -863,7 +935,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:02:17+00:00",
    "field": "text",
-   "points": 119,
+   "points": 120,
    "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
    "score": 2,
    "tier": "medium"
@@ -899,7 +971,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T13:36:11+00:00",
    "field": "text",
-   "points": 1159,
+   "points": 1162,
    "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "score": 3,
    "tier": "top"
@@ -1325,7 +1397,7 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T20:30:54+00:00",
    "field": "open-source",
-   "points": 410,
+   "points": 411,
    "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
    "score": 2,
    "tier": "medium"
@@ -1667,74 +1739,6 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T16:58:29+00:00",
-   "field": "",
-   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T16:30:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "source": "Hacker News",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T16:27:59+00:00",
-   "field": "text",
-   "points": 464,
-   "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T15:56:55+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
-   "score": 5,
-   "tier": "top"
-  },
-  {
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T15:50:26+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic suspended us in the busiest week of the year",
-   "source": "Hacker News",
-   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T15:41:50+00:00",
-   "field": "",
-   "points": 512,
-   "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
-   "score": 2,
-   "tier": "medium"
   }
  ]
 }
