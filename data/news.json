@@ -1,6 +1,157 @@
 {
- "updated": "2026-12-14T13:58:28+00:00",
+ "updated": "2026-12-15T11:59:40+00:00",
  "items": [
+  {
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "source": "Hacker News",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T00:05:28+00:00",
+   "field": "text",
+   "points": 114,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T21:49:44+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+   "source": "Hacker News",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T20:58:22+00:00",
+   "field": "",
+   "points": 34,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T20:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Meet Skydive",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Is insurance the answer?",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Gemini Agent",
+   "source": "Hacker News",
+   "url": "https://gemini.google/overview/agent/",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T17:12:31+00:00",
+   "field": "text",
+   "points": 555,
+   "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T17:00:57+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/03/nvidia-kv-2026-ari.jpg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "LLM Memory Calculator",
+   "source": "Hacker News",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T16:01:18+00:00",
+   "field": "text",
+   "points": 127,
+   "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "source": "Hacker News",
+   "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T15:29:52+00:00",
+   "field": "",
+   "points": 32,
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T14:50:12+00:00",
+   "field": "",
+   "points": 633,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+   "source": "Hacker News",
+   "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T14:02:47+00:00",
+   "field": "text",
+   "points": 31,
+   "image": "https://repository-images.githubusercontent.com/1494263296/775d9191-dae8-4bc5-afcd-73cdfcdc06e5",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "source": "Hacker News",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T13:59:18+00:00",
+   "field": "open-source",
+   "points": 176,
+   "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "DeepSeek-v4.1-Flash-1214",
    "source": "Hacker News",
@@ -8,7 +159,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 397,
+   "points": 2209,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -20,10 +171,54 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:06:02+00:00",
    "field": "open-source",
-   "points": 52,
+   "points": 79,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
    "score": 0,
    "tier": "medium"
+  },
+  {
+   "title": "Preserving human understanding in the age of superintelligence",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T12:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How teams across MIXI build software with Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "AI is writing the equivalent of the public internet every 15 days",
@@ -32,7 +227,7 @@
    "date": "2026-12-13",
    "ts": "2026-12-13T19:06:06+00:00",
    "field": "",
-   "points": 422,
+   "points": 447,
    "image": "https://www.sid.ai/share.png",
    "score": 2,
    "tier": "medium"
@@ -80,7 +275,7 @@
    "date": "2026-12-12",
    "ts": "2026-12-12T21:18:38+00:00",
    "field": "",
-   "points": 665,
+   "points": 699,
    "image": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
    "score": 3,
    "tier": "top"
@@ -92,7 +287,7 @@
    "date": "2026-12-12",
    "ts": "2026-12-12T21:12:15+00:00",
    "field": "text",
-   "points": 69,
+   "points": 70,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 0,
    "tier": "medium"
@@ -104,7 +299,7 @@
    "date": "2026-12-12",
    "ts": "2026-12-12T21:00:02+00:00",
    "field": "",
-   "points": 212,
+   "points": 215,
    "image": "",
    "score": -1,
    "tier": "medium"
@@ -116,7 +311,7 @@
    "date": "2026-12-12",
    "ts": "2026-12-12T18:43:23+00:00",
    "field": "",
-   "points": 70,
+   "points": 71,
    "image": "https://cdn-images.the-express.com/img/dynamic/10/1200x630/643003.jpg",
    "score": 1,
    "tier": "medium"
@@ -140,7 +335,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T22:04:24+00:00",
    "field": "",
-   "points": 107,
+   "points": 108,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -152,7 +347,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T21:12:51+00:00",
    "field": "text",
-   "points": 525,
+   "points": 528,
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
    "score": 2,
    "tier": "medium"
@@ -164,7 +359,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T19:42:24+00:00",
    "field": "text",
-   "points": 39,
+   "points": 40,
    "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
    "score": -2,
    "tier": "medium"
@@ -187,7 +382,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T17:12:56+00:00",
    "field": "text",
-   "points": 228,
+   "points": 230,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
    "score": 3,
    "tier": "top"
@@ -199,7 +394,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T16:36:22+00:00",
    "field": "text",
-   "points": 526,
+   "points": 531,
    "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
    "score": 2,
    "tier": "medium"
@@ -222,7 +417,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T12:28:05+00:00",
    "field": "",
-   "points": 2097,
+   "points": 2099,
    "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
    "score": 2,
    "tier": "medium"
@@ -246,7 +441,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T08:57:01+00:00",
    "field": "open-source",
-   "points": 1004,
+   "points": 1008,
    "image": "https://openface.co/og-card.png?v=3",
    "score": 4,
    "tier": "top"
@@ -258,7 +453,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T02:39:54+00:00",
    "field": "open-source",
-   "points": 982,
+   "points": 984,
    "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
    "score": 4,
    "tier": "top"
@@ -465,7 +660,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T12:50:21+00:00",
    "field": "open-source",
-   "points": 765,
+   "points": 766,
    "image": "https://opengraph.githubassets.com/414507a82566acf31f832a990f18ece073421d7e148247c1add6f56e6f1f8e47/QwenLM/Qwen-SVG",
    "score": 2,
    "tier": "medium"
@@ -488,7 +683,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T09:25:20+00:00",
    "field": "",
-   "points": 39,
+   "points": 40,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -833,7 +1028,7 @@
    "date": "2026-12-08",
    "ts": "2026-12-08T11:43:29+00:00",
    "field": "text",
-   "points": 512,
+   "points": 513,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
    "score": 2,
    "tier": "medium"
@@ -983,7 +1178,7 @@
    "date": "2026-12-06",
    "ts": "2026-12-06T20:21:36+00:00",
    "field": "",
-   "points": 767,
+   "points": 768,
    "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
    "score": 2,
    "tier": "medium"
@@ -1553,197 +1748,6 @@
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-icecat-openai-lawsuit-1.jpg",
    "score": -2,
    "tier": "medium"
-  },
-  {
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T05:01:31+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T21:58:18+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "source": "Hacker News",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T20:28:54+00:00",
-   "field": "",
-   "points": 888,
-   "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "The demand for frontier intelligence",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T20:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T20:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Gemini 4 Live and Gemini 4 Live Translate",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T17:13:01+00:00",
-   "field": "text",
-   "points": 134,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "SubQSavant: 4M Context Window LLM",
-   "source": "Hacker News",
-   "url": "https://subq.ai/",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T16:21:27+00:00",
-   "field": "text",
-   "points": 66,
-   "image": "https://subq.ai/images/introducing-subq.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T15:06:47+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T08:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Code-driven AI illustrations are more useful than images from image models",
-   "source": "Hacker News",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T01:56:11+00:00",
-   "field": "code",
-   "points": 477,
-   "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T01:19:00+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T01:05:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/voice-code-bench",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "field": "code",
-   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Bringing dots to more people in ChatGPT",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Momentic builds software tests that adapt as products change",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
