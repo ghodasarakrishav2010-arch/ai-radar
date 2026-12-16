@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-16T05:55:27+00:00",
+ "updated": "2026-12-16T17:10:36+00:00",
  "items": [
+  {
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "source": "Hacker News",
+   "url": "https://www.allstate.com/serviceupdate",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:22:03+00:00",
+   "field": "",
+   "points": 58,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Gemini Titanium",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:03:28+00:00",
+   "field": "text",
+   "points": 200,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:00:35+00:00",
+   "field": "text",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "source": "Hacker News",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T15:54:59+00:00",
+   "field": "",
+   "points": 162,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "source": "Hacker News",
+   "url": "https://github.com/saadkamal/opensky",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T15:19:06+00:00",
+   "field": "open-source",
+   "points": 125,
+   "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T12:20:44+00:00",
+   "field": "open-source",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "source": "Hacker News",
+   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:15:56+00:00",
+   "field": "code",
+   "points": 104,
+   "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+   "source": "Hacker News",
+   "url": "https://github.com/yazinsai/localgpt",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T04:35:52+00:00",
+   "field": "text",
+   "points": 33,
+   "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Way faster lossless compression with LLMs",
    "source": "Hacker News",
@@ -8,21 +102,54 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 85,
+   "points": 182,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
-   "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
    "source": "Hacker News",
    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
    "date": "2026-12-16",
    "ts": "2026-12-16T01:02:34+00:00",
    "field": "",
-   "points": 46,
+   "points": 85,
    "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
    "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -32,8 +159,19 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T22:07:20+00:00",
    "field": "text",
-   "points": 319,
+   "points": 558,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:01:30+00:00",
+   "field": "audio",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
   },
@@ -49,17 +187,6 @@
    "tier": "top"
   },
   {
-   "title": "The judgement bubble",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Dynamic Weird Machine Programming",
    "source": "OpenAI",
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -71,13 +198,35 @@
    "tier": "medium"
   },
   {
+   "title": "The judgement bubble",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T17:53:30+00:00",
+   "field": "text",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
    "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
    "source": "Hacker News",
    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "date": "2026-12-15",
    "ts": "2026-12-15T17:29:55+00:00",
    "field": "text",
-   "points": 43,
+   "points": 46,
    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "score": 0,
    "tier": "medium"
@@ -89,7 +238,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:30:49+00:00",
    "field": "code",
-   "points": 147,
+   "points": 155,
    "image": "https://help.openai.com/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -101,7 +250,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:19:24+00:00",
    "field": "",
-   "points": 187,
+   "points": 242,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -124,7 +273,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T15:44:26+00:00",
    "field": "text",
-   "points": 53,
+   "points": 57,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
    "score": 0,
    "tier": "medium"
@@ -136,7 +285,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T15:15:41+00:00",
    "field": "",
-   "points": 90,
+   "points": 91,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -159,9 +308,21 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 381,
+   "points": 499,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+   "source": "Hacker News",
+   "url": "https://github.com/lymvista/DeskDive",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T14:07:37+00:00",
+   "field": "open-source",
+   "points": 31,
+   "image": "https://repository-images.githubusercontent.com/1497571407/1ad4db74-9852-45a5-86de-d559464eee0a",
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -171,10 +332,21 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T10:40:41+00:00",
    "field": "",
-   "points": 41,
+   "points": 43,
    "image": "",
    "score": 1,
    "tier": "medium"
+  },
+  {
+   "title": "Gemini Decision 2: A frontier decision model",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T09:55:26+00:00",
+   "field": "text",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Evidence from Scaling Agents at Anthropic",
@@ -183,7 +355,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T08:52:19+00:00",
    "field": "",
-   "points": 34,
+   "points": 37,
    "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
    "score": 1,
    "tier": "medium"
@@ -223,13 +395,25 @@
    "tier": "medium"
   },
   {
+   "title": "Make your own phone widgets with Claude",
+   "source": "Hacker News",
+   "url": "https://claude.com/resources/articles/make-widgets",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T03:05:37+00:00",
+   "field": "text",
+   "points": 32,
+   "image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
    "source": "Hacker News",
    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
    "date": "2026-12-15",
    "ts": "2026-12-15T00:05:28+00:00",
    "field": "text",
-   "points": 147,
+   "points": 152,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -319,7 +503,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T17:12:31+00:00",
    "field": "text",
-   "points": 625,
+   "points": 630,
    "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
    "score": 3,
    "tier": "top"
@@ -342,7 +526,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T16:01:18+00:00",
    "field": "text",
-   "points": 157,
+   "points": 159,
    "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
    "score": 1,
    "tier": "medium"
@@ -366,7 +550,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:50:12+00:00",
    "field": "",
-   "points": 670,
+   "points": 673,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -378,7 +562,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:02:47+00:00",
    "field": "text",
-   "points": 34,
+   "points": 36,
    "image": "https://repository-images.githubusercontent.com/1494263296/775d9191-dae8-4bc5-afcd-73cdfcdc06e5",
    "score": 0,
    "tier": "medium"
@@ -390,7 +574,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T13:59:18+00:00",
    "field": "open-source",
-   "points": 187,
+   "points": 188,
    "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
    "score": 1,
    "tier": "medium"
@@ -402,7 +586,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2333,
+   "points": 2352,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -442,17 +626,6 @@
    "tier": "top"
   },
   {
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "How teams across MIXI build software with Codex",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -462,6 +635,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "AI is writing the equivalent of the public internet every 15 days",
@@ -530,7 +714,7 @@
    "date": "2026-12-12",
    "ts": "2026-12-12T21:18:38+00:00",
    "field": "",
-   "points": 703,
+   "points": 704,
    "image": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
    "score": 3,
    "tier": "top"
@@ -602,7 +786,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T21:12:51+00:00",
    "field": "text",
-   "points": 529,
+   "points": 530,
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
    "score": 2,
    "tier": "medium"
@@ -637,7 +821,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T17:12:56+00:00",
    "field": "text",
-   "points": 230,
+   "points": 231,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
    "score": 3,
    "tier": "top"
@@ -672,7 +856,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T12:28:05+00:00",
    "field": "",
-   "points": 2104,
+   "points": 2105,
    "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
    "score": 2,
    "tier": "medium"
@@ -696,7 +880,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T08:57:01+00:00",
    "field": "open-source",
-   "points": 1010,
+   "points": 1011,
    "image": "https://openface.co/og-card.png?v=3",
    "score": 4,
    "tier": "top"
@@ -812,7 +996,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T17:17:34+00:00",
    "field": "text",
-   "points": 590,
+   "points": 591,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -1555,197 +1739,6 @@
    "field": "code",
    "points": 33,
    "image": "https://d20bench.com/images/share.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic is not living up to its ideals",
-   "source": "Hacker News",
-   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T20:43:01+00:00",
-   "field": "",
-   "points": 411,
-   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T17:22:31+00:00",
-   "field": "",
-   "points": 1261,
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Nepotism at Anthropic",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T15:16:06+00:00",
-   "field": "",
-   "points": 51,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
-   "source": "Hacker News",
-   "url": "https://github.com/haschka/qe",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T14:41:55+00:00",
-   "field": "open-source",
-   "points": 41,
-   "image": "https://opengraph.githubassets.com/fac7d6c25a7548beec0d71a07a74c77c76c38b8b1ac32d03f16c4b63cadc65c8/haschka/qe",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude refuses to share information on Dario Amodei's wife",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T14:04:26+00:00",
-   "field": "text",
-   "points": 165,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/mcpfs",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T13:06:08+00:00",
-   "field": "",
-   "points": 140,
-   "image": "https://opengraph.githubassets.com/c546cd8384835e000f8b45195731680108d07b5d3e3ea72cbac6e9d0fdf4eff9/openai/mcpfs",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T09:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Qwen 4 Is Looped?",
-   "source": "Hacker News",
-   "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T06:18:34+00:00",
-   "field": "open-source",
-   "points": 57,
-   "image": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/01_qwen4_v22_controlled_reanalysis.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T01:56:13+00:00",
-   "field": "",
-   "points": 267,
-   "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-   "source": "Hacker News",
-   "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T01:54:12+00:00",
-   "field": "text",
-   "points": 44,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T01:08:51+00:00",
-   "field": "",
-   "points": 98,
-   "image": "https://opengraph.githubassets.com/738f43aaea19e342306fcd6280c93f0c3de2a467ecf4cf7666aefbbb2018a12b/openai/math",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "source": "Hacker News",
-   "url": "https://echo.ls/dots-cwc/",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T00:32:42+00:00",
-   "field": "",
-   "points": 818,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-   "source": "Hacker News",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T22:01:24+00:00",
-   "field": "",
-   "points": 247,
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-   "source": "Hacker News",
-   "url": "https://offlaneai.com/",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T20:58:12+00:00",
-   "field": "",
-   "points": 40,
-   "image": "https://offlaneai.com/og.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI discloses P=BQP to intelligence community?",
-   "source": "Hacker News",
-   "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T20:04:12+00:00",
-   "field": "",
-   "points": 33,
-   "image": "https://pbs.twimg.com/profile_images/2097525632427282432/c7tdYJlv_400x400.jpg",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "C64 3D first person game written in assembly by an LLM",
-   "source": "Hacker News",
-   "url": "https://github.com/needlestack/lest-c64",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T19:33:25+00:00",
-   "field": "text",
-   "points": 130,
-   "image": "https://opengraph.githubassets.com/b36bc7045e3eb7f0ac942808a26b3fded5ed27975cc266f452c28e508fc55e5e/needlestack/lest-c64",
    "score": 1,
    "tier": "medium"
   }
