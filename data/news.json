@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-16T17:10:36+00:00",
+ "updated": "2026-12-17T00:02:54+00:00",
  "items": [
+  {
+   "title": "I don't want your goddamn Claude output",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T23:28:40+00:00",
+   "field": "text",
+   "points": 152,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:07:25+00:00",
+   "field": "text",
+   "points": 205,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:03:38+00:00",
+   "field": "text",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "source": "Hacker News",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T19:15:05+00:00",
+   "field": "text",
+   "points": 122,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:13:35+00:00",
+   "field": "",
+   "points": 46,
+   "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Why I believe Anthropic is not trustworthy",
+   "source": "Hacker News",
+   "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T17:29:10+00:00",
+   "field": "",
+   "points": 121,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "source": "Hacker News",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:53:55+00:00",
+   "field": "code",
+   "points": 206,
+   "image": "https://www.requesty.ai/opengraph-image.png",
+   "score": 3,
+   "tier": "top"
+  },
   {
    "title": "Allstate has been attacked almost continuously by AI tools",
    "source": "Hacker News",
@@ -8,10 +91,10 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 58,
+   "points": 395,
    "image": "",
-   "score": 1,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Gemini Titanium",
@@ -20,9 +103,9 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 200,
+   "points": 621,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -43,9 +126,9 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 162,
+   "points": 546,
    "image": "",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -55,10 +138,10 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 125,
+   "points": 412,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Hugging Face Memo Series",
@@ -78,7 +161,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T09:15:56+00:00",
    "field": "code",
-   "points": 104,
+   "points": 114,
    "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large",
    "score": 3,
    "tier": "top"
@@ -90,7 +173,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T04:35:52+00:00",
    "field": "text",
-   "points": 33,
+   "points": 35,
    "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8",
    "score": 0,
    "tier": "medium"
@@ -102,7 +185,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 182,
+   "points": 190,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -114,7 +197,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:02:34+00:00",
    "field": "",
-   "points": 85,
+   "points": 96,
    "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
    "score": 1,
    "tier": "medium"
@@ -159,7 +242,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T22:07:20+00:00",
    "field": "text",
-   "points": 558,
+   "points": 606,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -226,7 +309,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T17:29:55+00:00",
    "field": "text",
-   "points": 46,
+   "points": 48,
    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "score": 0,
    "tier": "medium"
@@ -238,7 +321,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:30:49+00:00",
    "field": "code",
-   "points": 155,
+   "points": 157,
    "image": "https://help.openai.com/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -250,7 +333,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:19:24+00:00",
    "field": "",
-   "points": 242,
+   "points": 245,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -308,7 +391,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 499,
+   "points": 514,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -320,7 +403,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:07:37+00:00",
    "field": "open-source",
-   "points": 31,
+   "points": 32,
    "image": "https://repository-images.githubusercontent.com/1497571407/1ad4db74-9852-45a5-86de-d559464eee0a",
    "score": 1,
    "tier": "medium"
@@ -355,7 +438,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T08:52:19+00:00",
    "field": "",
-   "points": 37,
+   "points": 38,
    "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
    "score": 1,
    "tier": "medium"
@@ -503,7 +586,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T17:12:31+00:00",
    "field": "text",
-   "points": 630,
+   "points": 633,
    "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
    "score": 3,
    "tier": "top"
@@ -526,7 +609,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T16:01:18+00:00",
    "field": "text",
-   "points": 159,
+   "points": 160,
    "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
    "score": 1,
    "tier": "medium"
@@ -550,7 +633,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:50:12+00:00",
    "field": "",
-   "points": 673,
+   "points": 676,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -574,7 +657,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T13:59:18+00:00",
    "field": "open-source",
-   "points": 188,
+   "points": 190,
    "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
    "score": 1,
    "tier": "medium"
@@ -586,7 +669,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2352,
+   "points": 2358,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1656,90 +1739,6 @@
    "points": 363,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
    "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "LLM UI smells and how to avoid them",
-   "source": "Hacker News",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T13:36:11+00:00",
-   "field": "text",
-   "points": 1164,
-   "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Ask HN: Are PRs still the right way to review AI written code?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50780860",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T04:08:14+00:00",
-   "field": "code",
-   "points": 31,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
-   "source": "Hacker News",
-   "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T03:58:14+00:00",
-   "field": "text",
-   "points": 40,
-   "image": "https://koody.co.uk/brand/koody-uk-share-card.png?v=2",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "source": "Hacker News",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T02:30:00+00:00",
-   "field": "text",
-   "points": 115,
-   "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-   "source": "Hacker News",
-   "url": "https://ghollbeck.github.io/claude-coke-blog/",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T00:06:27+00:00",
-   "field": "text",
-   "points": 134,
-   "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "I gave Claude a $100 drone and some instructions",
-   "source": "Hacker News",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T23:13:03+00:00",
-   "field": "text",
-   "points": 329,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-   "source": "Hacker News",
-   "url": "https://d20bench.com",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T21:38:56+00:00",
-   "field": "code",
-   "points": 33,
-   "image": "https://d20bench.com/images/share.jpg",
-   "score": 1,
    "tier": "medium"
   }
  ]
