@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T00:02:54+00:00",
+ "updated": "2026-12-17T05:47:32+00:00",
  "items": [
+  {
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "source": "Hacker News",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T04:20:49+00:00",
+   "field": "",
+   "points": 49,
+   "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "I don't want your goddamn Claude output",
    "source": "Hacker News",
@@ -8,8 +20,20 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 152,
+   "points": 1312,
    "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "source": "Hacker News",
+   "url": "https://wisdomtable.ai/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T23:02:25+00:00",
+   "field": "",
+   "points": 216,
+   "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 1,
    "tier": "medium"
   },
@@ -20,7 +44,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T20:07:25+00:00",
    "field": "text",
-   "points": 205,
+   "points": 276,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
    "score": 1,
    "tier": "medium"
@@ -43,7 +67,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T19:15:05+00:00",
    "field": "text",
-   "points": 122,
+   "points": 145,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -55,7 +79,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T18:13:35+00:00",
    "field": "",
-   "points": 46,
+   "points": 47,
    "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
    "score": 0,
    "tier": "medium"
@@ -67,7 +91,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T17:29:10+00:00",
    "field": "",
-   "points": 121,
+   "points": 127,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -79,7 +103,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:53:55+00:00",
    "field": "code",
-   "points": 206,
+   "points": 217,
    "image": "https://www.requesty.ai/opengraph-image.png",
    "score": 3,
    "tier": "top"
@@ -91,7 +115,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 395,
+   "points": 471,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -103,7 +127,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 621,
+   "points": 672,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -126,7 +150,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 546,
+   "points": 583,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -138,7 +162,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 412,
+   "points": 477,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -161,7 +185,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T09:15:56+00:00",
    "field": "code",
-   "points": 114,
+   "points": 115,
    "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large",
    "score": 3,
    "tier": "top"
@@ -173,7 +197,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T04:35:52+00:00",
    "field": "text",
-   "points": 35,
+   "points": 39,
    "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8",
    "score": 0,
    "tier": "medium"
@@ -185,7 +209,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 190,
+   "points": 193,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -197,7 +221,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:02:34+00:00",
    "field": "",
-   "points": 96,
+   "points": 97,
    "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
    "score": 1,
    "tier": "medium"
@@ -242,7 +266,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T22:07:20+00:00",
    "field": "text",
-   "points": 606,
+   "points": 607,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -321,7 +345,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:30:49+00:00",
    "field": "code",
-   "points": 157,
+   "points": 158,
    "image": "https://help.openai.com/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -333,7 +357,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:19:24+00:00",
    "field": "",
-   "points": 245,
+   "points": 247,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -391,7 +415,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 514,
+   "points": 521,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -415,7 +439,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T10:40:41+00:00",
    "field": "",
-   "points": 43,
+   "points": 44,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -438,7 +462,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T08:52:19+00:00",
    "field": "",
-   "points": 38,
+   "points": 39,
    "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
    "score": 1,
    "tier": "medium"
@@ -484,7 +508,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T03:05:37+00:00",
    "field": "text",
-   "points": 32,
+   "points": 33,
    "image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
    "score": 0,
    "tier": "medium"
@@ -496,7 +520,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T00:05:28+00:00",
    "field": "text",
-   "points": 152,
+   "points": 153,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -586,7 +610,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T17:12:31+00:00",
    "field": "text",
-   "points": 633,
+   "points": 634,
    "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
    "score": 3,
    "tier": "top"
@@ -609,7 +633,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T16:01:18+00:00",
    "field": "text",
-   "points": 160,
+   "points": 161,
    "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
    "score": 1,
    "tier": "medium"
@@ -633,7 +657,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:50:12+00:00",
    "field": "",
-   "points": 676,
+   "points": 679,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -657,7 +681,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T13:59:18+00:00",
    "field": "open-source",
-   "points": 190,
+   "points": 191,
    "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
    "score": 1,
    "tier": "medium"
@@ -669,7 +693,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2358,
+   "points": 2359,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -904,7 +928,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T17:12:56+00:00",
    "field": "text",
-   "points": 231,
+   "points": 232,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
    "score": 3,
    "tier": "top"
@@ -1714,30 +1738,6 @@
    "field": "text",
    "points": 120,
    "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Mid-conversation system instructions in the Gemini API",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T17:08:35+00:00",
-   "field": "text",
-   "points": 99,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-   "source": "Hacker News",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T14:46:23+00:00",
-   "field": "",
-   "points": 363,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
    "score": 2,
    "tier": "medium"
   }
