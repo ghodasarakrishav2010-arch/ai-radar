@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-17T12:57:50+00:00",
+ "updated": "2026-12-17T19:43:44+00:00",
  "items": [
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T19:24:18+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Mistral 5 Flash",
+   "source": "Hacker News",
+   "url": "https://docs.mistral.ai/models/mistral-5-flash",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T17:56:25+00:00",
+   "field": "open-source",
+   "points": 79,
+   "image": "https://docs.mistral.ai/og/en/models/mistral-5-flash/image.png",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T17:52:43+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Claude Conjectures",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T17:05:34+00:00",
+   "field": "text",
+   "points": 250,
+   "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T17:00:35+00:00",
+   "field": "",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
+   "video": true,
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Global post-election report",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/global-post-election-report",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T17:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "source": "Hacker News",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T16:45:43+00:00",
+   "field": "text",
+   "points": 311,
+   "image": "https://canarics.com/og-preview.jpg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Mistral 5 Flash and Nano",
+   "source": "Hacker News",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T16:05:10+00:00",
+   "field": "open-source",
+   "points": 302,
+   "image": "https://huggingnews.com/og/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7.png?v=1n4q0s7",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "source": "Hacker News",
@@ -8,7 +101,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 277,
+   "points": 292,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 1,
    "tier": "medium"
@@ -20,10 +113,32 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T02:59:38+00:00",
    "field": "open-source",
-   "points": 39,
+   "points": 41,
    "image": "",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T00:00:00+00:00",
+   "field": "",
+   "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "PerfectTed is making AI everyone’s advantage",
@@ -37,13 +152,13 @@
    "tier": "medium"
   },
   {
-   "title": "I don't want your goddamn Claude output",
+   "title": "I don't want your Claude output",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1627,
+   "points": 1763,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -55,7 +170,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 347,
+   "points": 463,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -67,7 +182,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T20:07:25+00:00",
    "field": "text",
-   "points": 330,
+   "points": 353,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
    "score": 2,
    "tier": "medium"
@@ -90,7 +205,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T19:15:05+00:00",
    "field": "text",
-   "points": 170,
+   "points": 173,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -102,7 +217,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T18:13:35+00:00",
    "field": "",
-   "points": 47,
+   "points": 48,
    "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
    "score": 0,
    "tier": "medium"
@@ -126,7 +241,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:53:55+00:00",
    "field": "code",
-   "points": 228,
+   "points": 233,
    "image": "https://www.requesty.ai/opengraph-image.png",
    "score": 3,
    "tier": "top"
@@ -138,7 +253,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 515,
+   "points": 546,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -150,7 +265,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 716,
+   "points": 735,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -173,7 +288,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 601,
+   "points": 616,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -185,7 +300,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 541,
+   "points": 586,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -200,6 +315,18 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+   "source": "Hacker News",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T11:02:32+00:00",
+   "field": "",
+   "points": 576,
+   "image": "https://radaibench.org/og-card.png",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
@@ -232,7 +359,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 195,
+   "points": 199,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -289,7 +416,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T22:07:20+00:00",
    "field": "text",
-   "points": 608,
+   "points": 613,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -380,7 +507,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:19:24+00:00",
    "field": "",
-   "points": 247,
+   "points": 249,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -438,7 +565,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 523,
+   "points": 526,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -450,7 +577,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:07:37+00:00",
    "field": "open-source",
-   "points": 33,
+   "points": 34,
    "image": "https://repository-images.githubusercontent.com/1497571407/1ad4db74-9852-45a5-86de-d559464eee0a",
    "score": 1,
    "tier": "medium"
@@ -462,7 +589,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T10:40:41+00:00",
    "field": "",
-   "points": 44,
+   "points": 45,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -680,7 +807,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:50:12+00:00",
    "field": "",
-   "points": 680,
+   "points": 682,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -716,7 +843,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2362,
+   "points": 2365,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -745,17 +872,6 @@
    "tier": "medium"
   },
   {
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "How teams across MIXI build software with Codex",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -765,6 +881,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -916,7 +1043,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T21:12:51+00:00",
    "field": "text",
-   "points": 530,
+   "points": 531,
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
    "score": 2,
    "tier": "medium"
@@ -1155,18 +1282,6 @@
    "tier": "medium"
   },
   {
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T17:00:35+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-   "video": true,
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50840628",
@@ -1229,7 +1344,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T12:50:21+00:00",
    "field": "open-source",
-   "points": 767,
+   "points": 768,
    "image": "https://opengraph.githubassets.com/414507a82566acf31f832a990f18ece073421d7e148247c1add6f56e6f1f8e47/QwenLM/Qwen-SVG",
    "score": 2,
    "tier": "medium"
@@ -1623,122 +1738,6 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "Post-quantum SSH on the Hub",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-   "source": "Hacker News",
-   "url": "https://getfrostbyte.dev/?via=hn",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T23:38:36+00:00",
-   "field": "code",
-   "points": 58,
-   "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T23:05:46+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T22:09:17+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T15:39:06+00:00",
-   "field": "",
-   "points": 513,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
-   "source": "Hacker News",
-   "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T14:17:32+00:00",
-   "field": "code",
-   "points": 33,
-   "image": "https://kodus.io/wp-content/uploads/2026/12/Kody-apresenta-Amazon-Ergo-versus-Claude-1.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-   "source": "Hacker News",
-   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T08:28:33+00:00",
-   "field": "open-source",
-   "points": 112,
-   "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "source": "Hacker News",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T07:08:03+00:00",
-   "field": "",
-   "points": 267,
-   "image": "https://vitalik.ca/images/icon.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Harness Adapters for All, Now!",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "source": "Hacker News",
-   "url": "https://twitter.com/game00dev/status/2129709935953076495",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T22:53:09+00:00",
-   "field": "text",
-   "points": 602,
-   "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
-   "score": 2,
-   "tier": "medium"
   }
  ]
 }
