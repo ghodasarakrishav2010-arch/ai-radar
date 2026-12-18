@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-18T09:30:35+00:00",
+ "updated": "2026-12-18T17:41:55+00:00",
  "items": [
+  {
+   "title": "Gemini Helium",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T16:33:12+00:00",
+   "field": "text",
+   "points": 213,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic's Rattle Language",
+   "source": "Hacker News",
+   "url": "https://github.com/anthropics/rattle",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T16:15:01+00:00",
+   "field": "",
+   "points": 194,
+   "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T08:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T08:00:00+00:00",
+   "field": "video",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "score": 3,
+   "tier": "top"
+  },
   {
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
    "source": "Hacker News",
@@ -8,9 +54,9 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 94,
+   "points": 225,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -23,6 +69,28 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "code",
+   "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+   "score": 4,
+   "tier": "top"
+  },
+  {
+   "title": "Market beyond your means",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -42,7 +110,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T22:30:17+00:00",
    "field": "open-source",
-   "points": 66,
+   "points": 77,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -88,7 +156,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 587,
+   "points": 653,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -123,7 +191,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 437,
+   "points": 451,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -135,9 +203,21 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:05:10+00:00",
    "field": "open-source",
-   "points": 307,
+   "points": 309,
    "image": "https://huggingnews.com/og/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7.png?v=1n4q0s7",
    "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+   "source": "Hacker News",
+   "url": "https://www.impulselabs.ai/",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T15:08:05+00:00",
+   "field": "",
+   "points": 31,
+   "image": "https://www.impulselabs.ai/og/home-ae5ff0eed6.png",
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -159,7 +239,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 321,
+   "points": 326,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -171,7 +251,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T02:59:38+00:00",
    "field": "open-source",
-   "points": 42,
+   "points": 43,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -216,7 +296,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1834,
+   "points": 1872,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -228,7 +308,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 488,
+   "points": 498,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -240,7 +320,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T22:14:00+00:00",
    "field": "open-source",
-   "points": 31,
+   "points": 32,
    "image": "https://nostrface.co/og-image.png?v=2",
    "score": 3,
    "tier": "top"
@@ -252,7 +332,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T20:07:25+00:00",
    "field": "text",
-   "points": 359,
+   "points": 361,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
    "score": 2,
    "tier": "medium"
@@ -275,7 +355,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T19:15:05+00:00",
    "field": "text",
-   "points": 175,
+   "points": 177,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -299,7 +379,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T17:29:10+00:00",
    "field": "",
-   "points": 137,
+   "points": 138,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -311,7 +391,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:53:55+00:00",
    "field": "code",
-   "points": 235,
+   "points": 238,
    "image": "https://www.requesty.ai/opengraph-image.png",
    "score": 3,
    "tier": "top"
@@ -323,7 +403,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 550,
+   "points": 554,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -335,7 +415,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 740,
+   "points": 741,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -358,7 +438,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 621,
+   "points": 624,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -370,7 +450,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 599,
+   "points": 601,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -393,7 +473,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T11:02:32+00:00",
    "field": "",
-   "points": 576,
+   "points": 577,
    "image": "https://radaibench.org/og-card.png",
    "score": 3,
    "tier": "top"
@@ -417,7 +497,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T04:35:52+00:00",
    "field": "text",
-   "points": 41,
+   "points": 42,
    "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8",
    "score": 0,
    "tier": "medium"
@@ -429,7 +509,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 201,
+   "points": 203,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -441,7 +521,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:02:34+00:00",
    "field": "",
-   "points": 97,
+   "points": 99,
    "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
    "score": 1,
    "tier": "medium"
@@ -577,7 +657,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:19:24+00:00",
    "field": "",
-   "points": 250,
+   "points": 251,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -635,7 +715,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 528,
+   "points": 532,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -647,7 +727,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:07:37+00:00",
    "field": "open-source",
-   "points": 35,
+   "points": 36,
    "image": "https://repository-images.githubusercontent.com/1497571407/1ad4db74-9852-45a5-86de-d559464eee0a",
    "score": 1,
    "tier": "medium"
@@ -740,7 +820,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T00:05:28+00:00",
    "field": "text",
-   "points": 153,
+   "points": 154,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -853,7 +933,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T16:01:18+00:00",
    "field": "text",
-   "points": 161,
+   "points": 162,
    "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
    "score": 1,
    "tier": "medium"
@@ -877,7 +957,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:50:12+00:00",
    "field": "",
-   "points": 683,
+   "points": 685,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -901,7 +981,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T13:59:18+00:00",
    "field": "open-source",
-   "points": 192,
+   "points": 193,
    "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
    "score": 1,
    "tier": "medium"
@@ -913,7 +993,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2368,
+   "points": 2370,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -942,14 +1022,14 @@
    "tier": "medium"
   },
   {
-   "title": "How teams across MIXI build software with Codex",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "date": "2026-12-14",
    "ts": "2026-12-14T00:00:00+00:00",
    "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
-   "score": 3,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+   "score": 4,
    "tier": "top"
   },
   {
@@ -964,14 +1044,14 @@
    "tier": "medium"
   },
   {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "title": "How teams across MIXI build software with Codex",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
    "date": "2026-12-14",
    "ts": "2026-12-14T00:00:00+00:00",
    "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
-   "score": 4,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+   "score": 3,
    "tier": "top"
   },
   {
@@ -1183,7 +1263,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T12:28:05+00:00",
    "field": "",
-   "points": 2105,
+   "points": 2109,
    "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1658,87 +1738,6 @@
    "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
    "score": 4,
    "tier": "top"
-  },
-  {
-   "title": "Anthropic bans cryptography research using Claude",
-   "source": "Hacker News",
-   "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T20:59:19+00:00",
-   "field": "text",
-   "points": 33,
-   "image": "https://pbs.twimg.com/media/HZCF5GhbgAAAJ89?format=webp&name=large",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/specter3",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T20:06:21+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "source": "Hacker News",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T19:57:30+00:00",
-   "field": "text",
-   "points": 507,
-   "image": "",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-   "source": "Hacker News",
-   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T18:09:27+00:00",
-   "field": "",
-   "points": 594,
-   "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T16:12:03+00:00",
-   "field": "",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic makes first payment in record £1.1B settlement",
-   "source": "Hacker News",
-   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T15:34:23+00:00",
-   "field": "",
-   "points": 159,
-   "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
-   "score": 1,
-   "tier": "medium"
   }
  ]
 }

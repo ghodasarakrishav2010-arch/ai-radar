@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T09:30:35+00:00",
+ "updated": "2026-12-18T17:41:55+00:00",
  "sources": [
   {
    "source": "Hugging Face",
    "ok": true,
-   "items": 944
+   "items": 100
   },
   {
    "source": "Google DeepMind",
@@ -14,7 +14,7 @@
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 1474
+   "items": 1477
   },
   {
    "source": "NVIDIA",
@@ -24,9 +24,9 @@
   {
    "source": "Hacker News",
    "ok": true,
-   "items": 129,
+   "items": 131,
    "failed_queries": 0
   }
  ],
- "with_picture": 124
+ "with_picture": 125
 }
