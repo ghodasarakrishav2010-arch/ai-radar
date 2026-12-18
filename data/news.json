@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T19:43:44+00:00",
+ "updated": "2026-12-18T00:31:27+00:00",
  "items": [
+  {
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T22:51:03+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+   "score": 5,
+   "tier": "top"
+  },
   {
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "source": "Hugging Face",
@@ -19,7 +30,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:56:25+00:00",
    "field": "open-source",
-   "points": 79,
+   "points": 81,
    "image": "https://docs.mistral.ai/og/en/models/mistral-5-flash/image.png",
    "score": 0,
    "tier": "medium"
@@ -42,9 +53,9 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 250,
+   "points": 453,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -77,7 +88,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 311,
+   "points": 389,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -89,9 +100,21 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:05:10+00:00",
    "field": "open-source",
-   "points": 302,
+   "points": 307,
    "image": "https://huggingnews.com/og/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7.png?v=1n4q0s7",
    "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude started blocking family history DNA research",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T13:55:55+00:00",
+   "field": "text",
+   "points": 31,
+   "image": "",
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -101,9 +124,9 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 292,
+   "points": 311,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -113,7 +136,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T02:59:38+00:00",
    "field": "open-source",
-   "points": 41,
+   "points": 42,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -158,7 +181,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1763,
+   "points": 1799,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -170,7 +193,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 463,
+   "points": 475,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -182,7 +205,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T20:07:25+00:00",
    "field": "text",
-   "points": 353,
+   "points": 358,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
    "score": 2,
    "tier": "medium"
@@ -229,7 +252,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T17:29:10+00:00",
    "field": "",
-   "points": 135,
+   "points": 136,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -253,7 +276,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 546,
+   "points": 548,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -265,7 +288,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 735,
+   "points": 737,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -288,7 +311,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 616,
+   "points": 617,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -300,7 +323,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 586,
+   "points": 590,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -359,7 +382,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 199,
+   "points": 200,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -416,7 +439,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T22:07:20+00:00",
    "field": "text",
-   "points": 613,
+   "points": 614,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -444,17 +467,6 @@
    "tier": "top"
   },
   {
-   "title": "The judgement bubble",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Dynamic Weird Machine Programming",
    "source": "OpenAI",
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -462,6 +474,17 @@
    "ts": "2026-12-15T18:00:00+00:00",
    "field": "code",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "The judgement bubble",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -483,7 +506,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T17:29:55+00:00",
    "field": "text",
-   "points": 48,
+   "points": 49,
    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "score": 0,
    "tier": "medium"
@@ -495,7 +518,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:30:49+00:00",
    "field": "code",
-   "points": 159,
+   "points": 160,
    "image": "https://help.openai.com/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -507,7 +530,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:19:24+00:00",
    "field": "",
-   "points": 249,
+   "points": 250,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -565,7 +588,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 526,
+   "points": 527,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -831,7 +854,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T13:59:18+00:00",
    "field": "open-source",
-   "points": 191,
+   "points": 192,
    "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
    "score": 1,
    "tier": "medium"
@@ -843,7 +866,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2365,
+   "points": 2367,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1716,28 +1739,6 @@
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
    "score": 2,
    "tier": "medium"
-  },
-  {
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T08:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T05:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
