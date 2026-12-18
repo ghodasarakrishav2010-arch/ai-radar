@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-18T00:31:27+00:00",
+ "updated": "2026-12-18T09:30:35+00:00",
  "items": [
+  {
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "source": "Hacker News",
+   "url": "https://github.com/web-casa/divemakeup",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T05:30:04+00:00",
+   "field": "open-source",
+   "points": 94,
+   "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T05:00:13+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+   "score": 3,
+   "tier": "top"
+  },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "source": "Hugging Face",
@@ -11,6 +34,18 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
    "score": 5,
    "tier": "top"
+  },
+  {
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   "source": "Hacker News",
+   "url": "https://lukstei.com/dsh-plugins/",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T22:30:17+00:00",
+   "field": "open-source",
+   "points": 66,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
   },
   {
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -30,7 +65,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:56:25+00:00",
    "field": "open-source",
-   "points": 81,
+   "points": 83,
    "image": "https://docs.mistral.ai/og/en/models/mistral-5-flash/image.png",
    "score": 0,
    "tier": "medium"
@@ -53,7 +88,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 453,
+   "points": 587,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -88,7 +123,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 389,
+   "points": 437,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -112,7 +147,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T13:55:55+00:00",
    "field": "text",
-   "points": 31,
+   "points": 32,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -124,7 +159,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 311,
+   "points": 321,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -181,7 +216,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1799,
+   "points": 1834,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -193,10 +228,22 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 475,
+   "points": 488,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+   "source": "Hacker News",
+   "url": "https://nostrface.co/",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T22:14:00+00:00",
+   "field": "open-source",
+   "points": 31,
+   "image": "https://nostrface.co/og-image.png?v=2",
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Gemini Live 1 and Gemini Live Duplex 1",
@@ -205,7 +252,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T20:07:25+00:00",
    "field": "text",
-   "points": 358,
+   "points": 359,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
    "score": 2,
    "tier": "medium"
@@ -228,7 +275,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T19:15:05+00:00",
    "field": "text",
-   "points": 173,
+   "points": 175,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -252,7 +299,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T17:29:10+00:00",
    "field": "",
-   "points": 136,
+   "points": 137,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -264,7 +311,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:53:55+00:00",
    "field": "code",
-   "points": 233,
+   "points": 235,
    "image": "https://www.requesty.ai/opengraph-image.png",
    "score": 3,
    "tier": "top"
@@ -276,7 +323,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 548,
+   "points": 550,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -288,7 +335,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 737,
+   "points": 740,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -311,7 +358,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 617,
+   "points": 621,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -323,7 +370,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 590,
+   "points": 599,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -382,7 +429,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 200,
+   "points": 201,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -439,7 +486,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T22:07:20+00:00",
    "field": "text",
-   "points": 614,
+   "points": 616,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -467,17 +514,6 @@
    "tier": "top"
   },
   {
-   "title": "Dynamic Weird Machine Programming",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "The judgement bubble",
    "source": "OpenAI",
    "url": "https://openai.com/index/the-judgement-bubble",
@@ -485,6 +521,17 @@
    "ts": "2026-12-15T18:00:00+00:00",
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -506,7 +553,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T17:29:55+00:00",
    "field": "text",
-   "points": 49,
+   "points": 50,
    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "score": 0,
    "tier": "medium"
@@ -588,7 +635,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 527,
+   "points": 528,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -600,7 +647,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:07:37+00:00",
    "field": "open-source",
-   "points": 34,
+   "points": 35,
    "image": "https://repository-images.githubusercontent.com/1497571407/1ad4db74-9852-45a5-86de-d559464eee0a",
    "score": 1,
    "tier": "medium"
@@ -783,7 +830,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T17:12:31+00:00",
    "field": "text",
-   "points": 634,
+   "points": 635,
    "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
    "score": 3,
    "tier": "top"
@@ -830,7 +877,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:50:12+00:00",
    "field": "",
-   "points": 682,
+   "points": 683,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -866,7 +913,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2367,
+   "points": 2368,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1691,53 +1738,6 @@
    "points": 159,
    "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "source": "Hacker News",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T14:48:53+00:00",
-   "field": "code",
-   "points": 1117,
-   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T14:20:38+00:00",
-   "field": "image",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-   "source": "Hacker News",
-   "url": "https://github.com/riseandignite/minimail",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T12:47:36+00:00",
-   "field": "",
-   "points": 58,
-   "image": "https://opengraph.githubassets.com/0ae85333a6c755e8cc917b6a3fd834861106d5bce28174a550f848064c09836a/riseandignite/minimail",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Local LLM development is here?",
-   "source": "Hacker News",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T11:43:29+00:00",
-   "field": "text",
-   "points": 513,
-   "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "score": 2,
    "tier": "medium"
   }
  ]
