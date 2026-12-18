@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:41:55+00:00",
+ "updated": "2026-12-18T21:56:06+00:00",
  "items": [
   {
    "title": "Gemini Helium",
@@ -8,9 +8,9 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 213,
+   "points": 498,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -20,10 +20,21 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 194,
+   "points": 465,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T11:30:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "How we built Intelligent UI in ChatGPT",
@@ -54,7 +65,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 225,
+   "points": 267,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 2,
    "tier": "medium"
@@ -110,7 +121,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T22:30:17+00:00",
    "field": "open-source",
-   "points": 77,
+   "points": 79,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -156,7 +167,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 653,
+   "points": 663,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -191,7 +202,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 451,
+   "points": 452,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -239,7 +250,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 326,
+   "points": 327,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -296,7 +307,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1872,
+   "points": 1886,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -308,7 +319,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 498,
+   "points": 502,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -320,7 +331,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T22:14:00+00:00",
    "field": "open-source",
-   "points": 32,
+   "points": 33,
    "image": "https://nostrface.co/og-image.png?v=2",
    "score": 3,
    "tier": "top"
@@ -332,7 +343,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T20:07:25+00:00",
    "field": "text",
-   "points": 361,
+   "points": 362,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
    "score": 2,
    "tier": "medium"
@@ -403,7 +414,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 554,
+   "points": 555,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -450,7 +461,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 601,
+   "points": 603,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -594,17 +605,6 @@
    "tier": "top"
   },
   {
-   "title": "The judgement bubble",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Dynamic Weird Machine Programming",
    "source": "OpenAI",
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -612,6 +612,17 @@
    "ts": "2026-12-15T18:00:00+00:00",
    "field": "code",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "The judgement bubble",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -715,7 +726,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 532,
+   "points": 533,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -739,7 +750,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T10:40:41+00:00",
    "field": "",
-   "points": 45,
+   "points": 46,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -957,7 +968,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:50:12+00:00",
    "field": "",
-   "points": 685,
+   "points": 687,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -969,7 +980,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T14:02:47+00:00",
    "field": "text",
-   "points": 36,
+   "points": 37,
    "image": "https://repository-images.githubusercontent.com/1494263296/775d9191-dae8-4bc5-afcd-73cdfcdc06e5",
    "score": 0,
    "tier": "medium"
@@ -993,7 +1004,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2370,
+   "points": 2372,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1022,14 +1033,14 @@
    "tier": "medium"
   },
   {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "title": "How teams across MIXI build software with Codex",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
    "date": "2026-12-14",
    "ts": "2026-12-14T00:00:00+00:00",
    "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
-   "score": 4,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+   "score": 3,
    "tier": "top"
   },
   {
@@ -1044,14 +1055,14 @@
    "tier": "medium"
   },
   {
-   "title": "How teams across MIXI build software with Codex",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "date": "2026-12-14",
    "ts": "2026-12-14T00:00:00+00:00",
    "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
-   "score": 3,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+   "score": 4,
    "tier": "top"
   },
   {
@@ -1263,7 +1274,7 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T12:28:05+00:00",
    "field": "",
-   "points": 2109,
+   "points": 2110,
    "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1727,17 +1738,6 @@
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": -1,
    "tier": "medium"
-  },
-  {
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/recall-eval",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
-   "score": 4,
-   "tier": "top"
   }
  ]
 }
