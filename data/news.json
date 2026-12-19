@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T21:56:06+00:00",
+ "updated": "2026-12-19T05:05:27+00:00",
  "items": [
+  {
+   "title": "Expanding our safeguards on AI research",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T01:45:19+00:00",
+   "field": "",
+   "points": 209,
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "source": "Hacker News",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T23:17:24+00:00",
+   "field": "",
+   "points": 381,
+   "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Gemini Helium",
    "source": "Hacker News",
@@ -8,7 +32,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 498,
+   "points": 643,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -20,7 +44,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 465,
+   "points": 610,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -65,7 +89,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 267,
+   "points": 280,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 2,
    "tier": "medium"
@@ -93,6 +117,28 @@
    "tier": "top"
   },
   {
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
    "title": "Market beyond your means",
    "source": "OpenAI",
    "url": "https://openai.com/index/market-beyond-your-means",
@@ -102,6 +148,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "From better models to faster inference with Etched",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -121,7 +178,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T22:30:17+00:00",
    "field": "open-source",
-   "points": 79,
+   "points": 80,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -167,7 +224,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 663,
+   "points": 665,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -202,7 +259,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 452,
+   "points": 456,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -238,7 +295,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T13:55:55+00:00",
    "field": "text",
-   "points": 32,
+   "points": 33,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -250,7 +307,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 327,
+   "points": 329,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -307,7 +364,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1886,
+   "points": 1891,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -319,7 +376,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 502,
+   "points": 504,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -449,7 +506,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 624,
+   "points": 625,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -461,7 +518,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 603,
+   "points": 607,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -532,9 +589,9 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:02:34+00:00",
    "field": "",
-   "points": 99,
+   "points": 100,
    "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -1044,17 +1101,6 @@
    "tier": "top"
   },
   {
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
@@ -1064,6 +1110,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
    "score": 4,
    "tier": "top"
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "AI is writing the equivalent of the public internet every 15 days",
@@ -1505,7 +1562,7 @@
    "date": "2026-12-10",
    "ts": "2026-12-10T12:50:21+00:00",
    "field": "open-source",
-   "points": 768,
+   "points": 769,
    "image": "https://opengraph.githubassets.com/414507a82566acf31f832a990f18ece073421d7e148247c1add6f56e6f1f8e47/QwenLM/Qwen-SVG",
    "score": 2,
    "tier": "medium"
@@ -1680,64 +1737,6 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T16:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Theta – A foundation model trained on neural network weights directly",
-   "source": "Hacker News",
-   "url": "https://weightspacelabs.ai/theta/",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T14:59:58+00:00",
-   "field": "",
-   "points": 606,
-   "image": "",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Why are we taking AI executives seriously?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T14:23:33+00:00",
-   "field": "",
-   "points": 853,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "How much water and electricity does AI use?",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T09:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/legal/aup",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T06:18:25+00:00",
-   "field": "text",
-   "points": 56,
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-   "score": -1,
-   "tier": "medium"
   }
  ]
 }
