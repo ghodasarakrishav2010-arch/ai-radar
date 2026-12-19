@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:05:27+00:00",
+ "updated": "2026-12-19T11:58:40+00:00",
  "items": [
   {
    "title": "Expanding our safeguards on AI research",
@@ -8,10 +8,10 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 209,
+   "points": 552,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -20,7 +20,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 381,
+   "points": 486,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -32,7 +32,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 643,
+   "points": 724,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -44,7 +44,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 610,
+   "points": 689,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -89,7 +89,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 280,
+   "points": 289,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 2,
    "tier": "medium"
@@ -104,6 +104,18 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
    "score": 3,
    "tier": "top"
+  },
+  {
+   "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2611.29513",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T03:46:18+00:00",
+   "field": "",
+   "points": 31,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 0,
+   "tier": "medium"
   },
   {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -178,7 +190,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T22:30:17+00:00",
    "field": "open-source",
-   "points": 80,
+   "points": 82,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -224,7 +236,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 665,
+   "points": 670,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -259,7 +271,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 456,
+   "points": 458,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -307,7 +319,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 329,
+   "points": 330,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -364,7 +376,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1891,
+   "points": 1896,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -471,7 +483,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 555,
+   "points": 556,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -483,7 +495,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 741,
+   "points": 742,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -1726,17 +1738,6 @@
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
    "score": 1,
    "tier": "medium"
-  },
-  {
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:04:49+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
