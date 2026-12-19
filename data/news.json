@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T21:13:57+00:00",
+ "updated": "2026-12-19T23:52:23+00:00",
  "items": [
+  {
+   "title": "Don't Pay Claude API Rates",
+   "source": "Hacker News",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T22:47:07+00:00",
+   "field": "text",
+   "points": 197,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Cancel Claude and Keep AI Research Open",
+   "source": "Hacker News",
+   "url": "https://dumpclaude.com/",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T21:29:21+00:00",
+   "field": "text",
+   "points": 188,
+   "image": "https://dumpclaude.com/assets/share.png",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Why Anthropic is in panic now",
    "source": "Hacker News",
@@ -20,9 +44,22 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 1327,
+   "points": 1578,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Linux in the Land of LLMs [video]",
+   "source": "Hacker News",
+   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T16:08:32+00:00",
+   "field": "video",
+   "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
+   "video": true,
+   "points": 47,
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -32,7 +69,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 1530,
+   "points": 1859,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -44,7 +81,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 311,
+   "points": 319,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -56,7 +93,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T12:36:06+00:00",
    "field": "text",
-   "points": 72,
+   "points": 77,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -68,7 +105,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 711,
+   "points": 748,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -80,7 +117,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 552,
+   "points": 560,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -92,7 +129,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 803,
+   "points": 808,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -104,7 +141,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 789,
+   "points": 793,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -296,7 +333,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 671,
+   "points": 673,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -436,7 +473,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1897,
+   "points": 1899,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -448,7 +485,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 506,
+   "points": 508,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -1704,40 +1741,6 @@
    "ts": "2026-12-10T00:00:00+00:00",
    "field": "audio",
    "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Accelerating Color’s beta development with open models",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/color-speech",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic announces Explore, a Claude artifacts app store",
-   "source": "Hacker News",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T21:50:25+00:00",
-   "field": "text",
-   "points": 161,
-   "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
    "score": 2,
    "tier": "medium"
   }
