@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-19T16:59:51+00:00",
+ "updated": "2026-12-19T21:13:57+00:00",
  "items": [
   {
-   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "title": "Why Anthropic is in panic now",
+   "source": "Hacker News",
+   "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T16:39:31+00:00",
+   "field": "",
+   "points": 45,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "source": "Hacker News",
    "url": "https://github.com/the-shop/mitnc",
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
-   "field": "",
-   "points": 196,
+   "field": "text",
+   "points": 1327,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -20,7 +32,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 592,
+   "points": 1530,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -32,9 +44,9 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 177,
+   "points": 311,
    "image": "",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -44,7 +56,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T12:36:06+00:00",
    "field": "text",
-   "points": 41,
+   "points": 72,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -56,7 +68,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 636,
+   "points": 711,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -68,7 +80,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 536,
+   "points": 552,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -80,7 +92,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 776,
+   "points": 803,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -92,7 +104,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 755,
+   "points": 789,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -137,7 +149,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 292,
+   "points": 293,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 2,
    "tier": "medium"
@@ -238,7 +250,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T22:30:17+00:00",
    "field": "open-source",
-   "points": 82,
+   "points": 83,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -343,7 +355,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T15:08:05+00:00",
    "field": "",
-   "points": 31,
+   "points": 32,
    "image": "https://www.impulselabs.ai/og/home-ae5ff0eed6.png",
    "score": 1,
    "tier": "medium"
@@ -355,7 +367,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T13:55:55+00:00",
    "field": "text",
-   "points": 33,
+   "points": 34,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -367,7 +379,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 331,
+   "points": 333,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -436,7 +448,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 505,
+   "points": 506,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -1728,17 +1740,6 @@
    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
    "score": 2,
    "tier": "medium"
-  },
-  {
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T19:14:53+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
-   "score": 4,
-   "tier": "top"
   }
  ]
 }
