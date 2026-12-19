@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-19T11:58:40+00:00",
+ "updated": "2026-12-19T16:59:51+00:00",
  "items": [
+  {
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "source": "Hacker News",
+   "url": "https://github.com/the-shop/mitnc",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T16:14:51+00:00",
+   "field": "",
+   "points": 196,
+   "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "source": "Hacker News",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T14:06:24+00:00",
+   "field": "",
+   "points": 592,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "source": "Hacker News",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T13:39:22+00:00",
+   "field": "",
+   "points": 177,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+   "source": "Hacker News",
+   "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T12:36:06+00:00",
+   "field": "text",
+   "points": 41,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Expanding our safeguards on AI research",
    "source": "Hacker News",
@@ -8,7 +56,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 552,
+   "points": 636,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -20,7 +68,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 486,
+   "points": 536,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -32,7 +80,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 724,
+   "points": 776,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -44,7 +92,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 689,
+   "points": 755,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -89,7 +137,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 289,
+   "points": 292,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 2,
    "tier": "medium"
@@ -236,7 +284,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 670,
+   "points": 671,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -271,7 +319,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 458,
+   "points": 459,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -319,7 +367,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 330,
+   "points": 331,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -376,7 +424,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1896,
+   "points": 1897,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -388,7 +436,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 504,
+   "points": 505,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -459,7 +507,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T17:29:10+00:00",
    "field": "",
-   "points": 138,
+   "points": 139,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -518,7 +566,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 625,
+   "points": 626,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -760,7 +808,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T15:44:26+00:00",
    "field": "text",
-   "points": 57,
+   "points": 58,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
    "score": 0,
    "tier": "medium"
@@ -1691,53 +1739,6 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
    "score": 4,
    "tier": "top"
-  },
-  {
-   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-   "source": "Hacker News",
-   "url": "https://twitter.com/i/trending/2130681329087906197",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T18:43:50+00:00",
-   "field": "",
-   "points": 58,
-   "image": "https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&name=medium",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "source": "Hacker News",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T18:24:12+00:00",
-   "field": "text",
-   "points": 463,
-   "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic tries to block Claude from being used to crack security systems",
-   "source": "Hacker News",
-   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:06:21+00:00",
-   "field": "text",
-   "points": 235,
-   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-   "score": 1,
-   "tier": "medium"
   }
  ]
 }
