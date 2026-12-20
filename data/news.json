@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T17:17:52+00:00",
+ "updated": "2026-12-20T21:33:06+00:00",
  "items": [
+  {
+   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "source": "Hacker News",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T19:52:05+00:00",
+   "field": "text",
+   "points": 76,
+   "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Block Anthropic traffic from your websites",
    "source": "Hacker News",
@@ -8,7 +20,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T12:37:23+00:00",
    "field": "",
-   "points": 978,
+   "points": 1284,
    "image": "https://opengraph.githubassets.com/9874a33801a547201a5bd0d04da608d8238d8f5e4208f1ea6ddc443a86e0a6ed/LEXUGE/robotic",
    "score": 2,
    "tier": "medium"
@@ -32,7 +44,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 465,
+   "points": 467,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -44,7 +56,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T01:22:26+00:00",
    "field": "",
-   "points": 84,
+   "points": 86,
    "image": "https://opengraph.githubassets.com/1a66d2a076ac3d311a45e696e026cc62b80f99e06ccdfa0b039c87810eae8100/openai/math",
    "score": 0,
    "tier": "medium"
@@ -56,7 +68,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 925,
+   "points": 948,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -68,7 +80,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T21:29:21+00:00",
    "field": "text",
-   "points": 271,
+   "points": 275,
    "image": "https://dumpclaude.com/assets/share.png",
    "score": 2,
    "tier": "medium"
@@ -80,7 +92,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:39:31+00:00",
    "field": "",
-   "points": 53,
+   "points": 54,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -92,7 +104,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 2041,
+   "points": 2066,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
    "tier": "medium"
@@ -106,7 +118,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
    "video": true,
-   "points": 88,
+   "points": 95,
    "score": 0,
    "tier": "medium"
   },
@@ -117,7 +129,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 2763,
+   "points": 2828,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -129,7 +141,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 345,
+   "points": 347,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -153,7 +165,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 797,
+   "points": 806,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -165,7 +177,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 578,
+   "points": 579,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -177,7 +189,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 822,
+   "points": 825,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -189,7 +201,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 807,
+   "points": 808,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -381,7 +393,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 673,
+   "points": 675,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -464,7 +476,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 339,
+   "points": 341,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -533,7 +545,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:02:25+00:00",
    "field": "",
-   "points": 509,
+   "points": 510,
    "image": "https://wisdomtable.ai/og-image-v2.png",
    "score": 2,
    "tier": "medium"
@@ -580,7 +592,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T19:15:05+00:00",
    "field": "text",
-   "points": 178,
+   "points": 179,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -734,7 +746,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 203,
+   "points": 204,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -746,7 +758,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:02:34+00:00",
    "field": "",
-   "points": 102,
+   "points": 103,
    "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
    "score": 2,
    "tier": "medium"
@@ -1733,18 +1745,6 @@
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
    "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: Where Is the AI Productivity?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50835699",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T09:25:20+00:00",
-   "field": "",
-   "points": 40,
-   "image": "",
-   "score": 0,
    "tier": "medium"
   }
  ]
