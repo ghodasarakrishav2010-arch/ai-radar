@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-20T12:07:58+00:00",
+ "updated": "2026-12-20T17:17:52+00:00",
  "items": [
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "source": "Hacker News",
+   "url": "https://github.com/LEXUGE/robotic",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T12:37:23+00:00",
+   "field": "",
+   "points": 978,
+   "image": "https://opengraph.githubassets.com/9874a33801a547201a5bd0d04da608d8238d8f5e4208f1ea6ddc443a86e0a6ed/LEXUGE/robotic",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Sabotaged Latest Strata Release",
+   "source": "Hacker News",
+   "url": "https://twitter.com/coldniko/status/2134318279757865235",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T06:17:48+00:00",
+   "field": "text",
+   "points": 35,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
    "source": "Hacker News",
@@ -8,7 +32,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 453,
+   "points": 465,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -20,7 +44,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T01:22:26+00:00",
    "field": "",
-   "points": 83,
+   "points": 84,
    "image": "https://opengraph.githubassets.com/1a66d2a076ac3d311a45e696e026cc62b80f99e06ccdfa0b039c87810eae8100/openai/math",
    "score": 0,
    "tier": "medium"
@@ -32,7 +56,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 813,
+   "points": 925,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -44,7 +68,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T21:29:21+00:00",
    "field": "text",
-   "points": 264,
+   "points": 271,
    "image": "https://dumpclaude.com/assets/share.png",
    "score": 2,
    "tier": "medium"
@@ -68,7 +92,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 1957,
+   "points": 2041,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
    "tier": "medium"
@@ -82,7 +106,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
    "video": true,
-   "points": 83,
+   "points": 88,
    "score": 0,
    "tier": "medium"
   },
@@ -93,7 +117,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 2526,
+   "points": 2763,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -105,7 +129,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 339,
+   "points": 345,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -117,7 +141,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T12:36:06+00:00",
    "field": "text",
-   "points": 91,
+   "points": 93,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -129,7 +153,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 784,
+   "points": 797,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -141,7 +165,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 572,
+   "points": 578,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -153,7 +177,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 818,
+   "points": 822,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -165,7 +189,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 805,
+   "points": 807,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -210,7 +234,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 298,
+   "points": 299,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 2,
    "tier": "medium"
@@ -392,7 +416,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 460,
+   "points": 462,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -440,7 +464,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 336,
+   "points": 339,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -497,7 +521,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1904,
+   "points": 1910,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -556,7 +580,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T19:15:05+00:00",
    "field": "text",
-   "points": 177,
+   "points": 178,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -580,7 +604,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T17:29:10+00:00",
    "field": "",
-   "points": 140,
+   "points": 141,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -592,7 +616,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:53:55+00:00",
    "field": "code",
-   "points": 238,
+   "points": 239,
    "image": "https://www.requesty.ai/opengraph-image.png",
    "score": 3,
    "tier": "top"
@@ -639,7 +663,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:54:59+00:00",
    "field": "",
-   "points": 626,
+   "points": 627,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -674,7 +698,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T11:02:32+00:00",
    "field": "",
-   "points": 577,
+   "points": 578,
    "image": "https://radaibench.org/og-card.png",
    "score": 3,
    "tier": "top"
@@ -686,7 +710,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T09:15:56+00:00",
    "field": "code",
-   "points": 115,
+   "points": 116,
    "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large",
    "score": 3,
    "tier": "top"
@@ -767,7 +791,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T22:07:20+00:00",
    "field": "text",
-   "points": 616,
+   "points": 617,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -846,7 +870,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T16:30:49+00:00",
    "field": "code",
-   "points": 160,
+   "points": 161,
    "image": "https://help.openai.com/og-image.png",
    "score": 1,
    "tier": "medium"
@@ -940,7 +964,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T10:40:41+00:00",
    "field": "",
-   "points": 46,
+   "points": 47,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -1021,7 +1045,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T00:05:28+00:00",
    "field": "text",
-   "points": 154,
+   "points": 155,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -1721,29 +1745,6 @@
    "points": 40,
    "image": "",
    "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T09:18:08+00:00",
-   "field": "audio",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-   "source": "Hacker News",
-   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T08:34:00+00:00",
-   "field": "text",
-   "points": 214,
-   "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
-   "score": 1,
    "tier": "medium"
   }
  ]
