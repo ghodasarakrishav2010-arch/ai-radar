@@ -1,17 +1,41 @@
 {
- "updated": "2026-12-19T23:52:23+00:00",
+ "updated": "2026-12-20T04:55:00+00:00",
  "items": [
   {
-   "title": "Don't Pay Claude API Rates",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "source": "Hacker News",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T02:44:21+00:00",
+   "field": "open-source",
+   "points": 93,
+   "image": "https://compute.cheap/og.png?v=2",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T01:22:26+00:00",
+   "field": "",
+   "points": 83,
+   "image": "https://opengraph.githubassets.com/1a66d2a076ac3d311a45e696e026cc62b80f99e06ccdfa0b039c87810eae8100/openai/math",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Don't pay Claude API rates",
    "source": "Hacker News",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 197,
+   "points": 574,
    "image": "",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Cancel Claude and Keep AI Research Open",
@@ -20,7 +44,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T21:29:21+00:00",
    "field": "text",
-   "points": 188,
+   "points": 244,
    "image": "https://dumpclaude.com/assets/share.png",
    "score": 2,
    "tier": "medium"
@@ -32,7 +56,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:39:31+00:00",
    "field": "",
-   "points": 45,
+   "points": 50,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -44,7 +68,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 1578,
+   "points": 1773,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
    "tier": "medium"
@@ -58,7 +82,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
    "video": true,
-   "points": 47,
+   "points": 74,
    "score": 0,
    "tier": "medium"
   },
@@ -69,7 +93,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 1859,
+   "points": 2184,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -81,7 +105,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 319,
+   "points": 326,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -93,7 +117,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T12:36:06+00:00",
    "field": "text",
-   "points": 77,
+   "points": 83,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -105,7 +129,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 748,
+   "points": 769,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -117,7 +141,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 560,
+   "points": 567,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -129,7 +153,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 808,
+   "points": 814,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -141,7 +165,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 793,
+   "points": 799,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -186,7 +210,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 293,
+   "points": 297,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 2,
    "tier": "medium"
@@ -287,7 +311,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T22:30:17+00:00",
    "field": "open-source",
-   "points": 83,
+   "points": 84,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -368,7 +392,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 459,
+   "points": 460,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -416,7 +440,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T04:20:49+00:00",
    "field": "",
-   "points": 333,
+   "points": 335,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
@@ -473,7 +497,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1899,
+   "points": 1903,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -592,7 +616,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 742,
+   "points": 743,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -627,7 +651,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 607,
+   "points": 608,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -698,7 +722,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:02:34+00:00",
    "field": "",
-   "points": 100,
+   "points": 101,
    "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
    "score": 2,
    "tier": "medium"
@@ -1087,7 +1111,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T17:12:31+00:00",
    "field": "text",
-   "points": 635,
+   "points": 636,
    "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
    "score": 3,
    "tier": "top"
@@ -1720,28 +1744,6 @@
    "points": 214,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Reconstructing molecular structures with AI",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T08:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Phonon TTS now speaks 15 languages",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T00:00:00+00:00",
-   "field": "audio",
-   "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
-   "score": 2,
    "tier": "medium"
   }
  ]
