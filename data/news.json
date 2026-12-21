@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-21T15:08:22+00:00",
+ "updated": "2026-12-21T22:36:58+00:00",
  "items": [
+  {
+   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "source": "Hacker News",
+   "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T20:35:49+00:00",
+   "field": "video",
+   "image": "https://i.ytimg.com/vi/-x8V1sE9WLc/hqdefault.jpg",
+   "video": true,
+   "points": 34,
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "source": "Hacker News",
+   "url": "https://commontraces.org/",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:52:37+00:00",
+   "field": "open-source",
+   "points": 130,
+   "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
+   "score": 4,
+   "tier": "top"
+  },
+  {
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "source": "Hacker News",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:20:53+00:00",
+   "field": "text",
+   "points": 174,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude sabotaged latest Strata release?",
+   "source": "Hacker News",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:40:23+00:00",
+   "field": "text",
+   "points": 391,
+   "image": "",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:12:39+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T17:08:49+00:00",
+   "field": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "source": "Hacker News",
+   "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T16:49:21+00:00",
+   "field": "",
+   "points": 59,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "source": "Hacker News",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T14:47:45+00:00",
+   "field": "",
+   "points": 853,
+   "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Introducing OpenAI Voyager",
    "source": "OpenAI",
@@ -19,7 +114,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T09:38:13+00:00",
    "field": "",
-   "points": 60,
+   "points": 62,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -65,7 +160,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T03:09:08+00:00",
    "field": "",
-   "points": 293,
+   "points": 299,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -77,7 +172,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:45:19+00:00",
    "field": "",
-   "points": 186,
+   "points": 190,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -89,7 +184,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:30:52+00:00",
    "field": "text",
-   "points": 556,
+   "points": 563,
    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
    "score": 3,
    "tier": "top"
@@ -101,7 +196,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:50:08+00:00",
    "field": "",
-   "points": 549,
+   "points": 569,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -113,10 +208,21 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:41:17+00:00",
    "field": "",
-   "points": 584,
+   "points": 595,
    "image": "",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T00:00:00+00:00",
+   "field": "text",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "Goodbye, Anthropic",
@@ -125,7 +231,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T23:50:36+00:00",
    "field": "",
-   "points": 1612,
+   "points": 1689,
    "image": "https://verne.sh/goodbye-anthropic/og.png",
    "score": 2,
    "tier": "medium"
@@ -137,7 +243,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 825,
+   "points": 843,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
    "score": 2,
    "tier": "medium"
@@ -149,7 +255,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:14:21+00:00",
    "field": "",
-   "points": 43,
+   "points": 45,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -173,21 +279,9 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T12:37:23+00:00",
    "field": "",
-   "points": 1599,
+   "points": 1625,
    "image": "https://opengraph.githubassets.com/9874a33801a547201a5bd0d04da608d8238d8f5e4208f1ea6ddc443a86e0a6ed/LEXUGE/robotic",
    "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude Sabotaged Latest Strata Release",
-   "source": "Hacker News",
-   "url": "https://twitter.com/coldniko/status/2134318279757865235",
-   "date": "2026-12-20",
-   "ts": "2026-12-20T06:17:48+00:00",
-   "field": "text",
-   "points": 39,
-   "image": "",
-   "score": 1,
    "tier": "medium"
   },
   {
@@ -197,7 +291,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 471,
+   "points": 472,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -221,7 +315,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 981,
+   "points": 987,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -233,7 +327,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T21:29:21+00:00",
    "field": "text",
-   "points": 285,
+   "points": 289,
    "image": "https://dumpclaude.com/assets/share.png",
    "score": 2,
    "tier": "medium"
@@ -257,7 +351,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 2135,
+   "points": 2147,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
    "tier": "medium"
@@ -271,7 +365,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
    "video": true,
-   "points": 97,
+   "points": 98,
    "score": 0,
    "tier": "medium"
   },
@@ -282,7 +376,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 2914,
+   "points": 2927,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -318,7 +412,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 820,
+   "points": 824,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -330,7 +424,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 583,
+   "points": 584,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -342,7 +436,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 827,
+   "points": 828,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -439,6 +533,17 @@
    "tier": "top"
   },
   {
+   "title": "From better models to faster inference with Etched",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
+  },
+  {
    "title": "Market beyond your means",
    "source": "OpenAI",
    "url": "https://openai.com/index/market-beyond-your-means",
@@ -472,17 +577,6 @@
    "tier": "medium"
   },
   {
-   "title": "From better models to faster inference with Etched",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
-  },
-  {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -500,7 +594,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T22:30:17+00:00",
    "field": "open-source",
-   "points": 84,
+   "points": 85,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -546,7 +640,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:05:34+00:00",
    "field": "text",
-   "points": 675,
+   "points": 677,
    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
    "score": 2,
    "tier": "medium"
@@ -686,7 +780,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1916,
+   "points": 1919,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -805,7 +899,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:03:28+00:00",
    "field": "text",
-   "points": 743,
+   "points": 744,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -1657,98 +1751,6 @@
    "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
    "score": 2,
    "tier": "medium"
-  },
-  {
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T09:13:04+00:00",
-   "field": "",
-   "points": 127,
-   "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "source": "Hacker News",
-   "url": "https://openface.co/",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T08:57:01+00:00",
-   "field": "open-source",
-   "points": 1011,
-   "image": "https://openface.co/og-card.png?v=3",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "source": "Hacker News",
-   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T02:39:54+00:00",
-   "field": "open-source",
-   "points": 987,
-   "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-   "source": "Hacker News",
-   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T01:58:35+00:00",
-   "field": "text",
-   "points": 545,
-   "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T00:00:00+00:00",
-   "field": "open-source",
-   "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T00:00:00+00:00",
-   "field": "text",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "The Open Data Behind Nemotron Models",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T19:15:09+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
