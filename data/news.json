@@ -1,15 +1,111 @@
 {
- "updated": "2026-12-20T21:33:06+00:00",
+ "updated": "2026-12-21T05:33:07+00:00",
  "items": [
   {
-   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "source": "Hacker News",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T03:09:08+00:00",
+   "field": "",
+   "points": 134,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "source": "Hacker News",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T01:45:19+00:00",
+   "field": "",
+   "points": 124,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "source": "Hacker News",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T01:30:52+00:00",
+   "field": "text",
+   "points": 287,
+   "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "source": "Hacker News",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T00:50:08+00:00",
+   "field": "",
+   "points": 367,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "source": "Hacker News",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T00:41:17+00:00",
+   "field": "",
+   "points": 395,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Goodbye, Anthropic",
+   "source": "Hacker News",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T23:50:36+00:00",
+   "field": "",
+   "points": 830,
+   "image": "https://verne.sh/goodbye-anthropic/og.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "I got a live feed of everyone's Gemini chat titles",
    "source": "Hacker News",
    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 76,
+   "points": 598,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "source": "Hacker News",
+   "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T19:14:21+00:00",
+   "field": "",
+   "points": 39,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Is Anthropic OK?",
+   "source": "Hacker News",
+   "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T13:57:40+00:00",
+   "field": "",
+   "points": 36,
+   "image": "",
    "score": 0,
    "tier": "medium"
   },
@@ -20,7 +116,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T12:37:23+00:00",
    "field": "",
-   "points": 1284,
+   "points": 1486,
    "image": "https://opengraph.githubassets.com/9874a33801a547201a5bd0d04da608d8238d8f5e4208f1ea6ddc443a86e0a6ed/LEXUGE/robotic",
    "score": 2,
    "tier": "medium"
@@ -32,7 +128,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T06:17:48+00:00",
    "field": "text",
-   "points": 35,
+   "points": 39,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -44,7 +140,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 467,
+   "points": 469,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -68,7 +164,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 948,
+   "points": 967,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -80,7 +176,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T21:29:21+00:00",
    "field": "text",
-   "points": 275,
+   "points": 279,
    "image": "https://dumpclaude.com/assets/share.png",
    "score": 2,
    "tier": "medium"
@@ -104,7 +200,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 2066,
+   "points": 2093,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
    "tier": "medium"
@@ -118,7 +214,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
    "video": true,
-   "points": 95,
+   "points": 96,
    "score": 0,
    "tier": "medium"
   },
@@ -129,7 +225,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 2828,
+   "points": 2880,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -141,7 +237,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 347,
+   "points": 348,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -165,7 +261,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 806,
+   "points": 812,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -177,7 +273,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 579,
+   "points": 581,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -189,7 +285,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 825,
+   "points": 826,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -201,7 +297,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 808,
+   "points": 810,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -246,10 +342,10 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 299,
+   "points": 301,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -533,7 +629,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1910,
+   "points": 1912,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -640,7 +736,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T16:22:03+00:00",
    "field": "",
-   "points": 556,
+   "points": 557,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -687,7 +783,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 610,
+   "points": 613,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -1653,97 +1749,6 @@
    "ts": "2026-12-10T17:06:40+00:00",
    "field": "audio",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "What 490k people told Anthropic they want from AI",
-   "source": "Hacker News",
-   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T17:04:23+00:00",
-   "field": "",
-   "points": 97,
-   "image": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50840628",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T16:47:56+00:00",
-   "field": "audio",
-   "points": 82,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T15:05:52+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Investing in San Francisco",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T15:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Honoring human rights defenders",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T14:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T13:59:25+00:00",
-   "field": "",
-   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Qwen-SVG",
-   "source": "Hacker News",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T12:50:21+00:00",
-   "field": "open-source",
-   "points": 769,
-   "image": "https://opengraph.githubassets.com/414507a82566acf31f832a990f18ece073421d7e148247c1add6f56e6f1f8e47/QwenLM/Qwen-SVG",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Additional privacy information for Australian users",
-   "source": "OpenAI",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T12:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   }
