@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-21T05:33:07+00:00",
+ "updated": "2026-12-21T15:08:22+00:00",
  "items": [
+  {
+   "title": "Introducing OpenAI Voyager",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/voyager",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T14:00:00+00:00",
+   "field": "",
+   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Epic Games Prohibits AI Models to Train on Their Content",
+   "source": "Hacker News",
+   "url": "https://legal.epicgames.com/epicgames/tos/preview",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T09:38:13+00:00",
+   "field": "",
+   "points": 60,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+   "source": "Hacker News",
+   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T09:32:34+00:00",
+   "field": "",
+   "points": 835,
+   "image": "",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T06:00:00+00:00",
+   "field": "text",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "The next generation of game development",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T05:44:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic designed Rattle to prevent ML research",
    "source": "Hacker News",
@@ -8,7 +65,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T03:09:08+00:00",
    "field": "",
-   "points": 134,
+   "points": 293,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -20,7 +77,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:45:19+00:00",
    "field": "",
-   "points": 124,
+   "points": 186,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -32,10 +89,10 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:30:52+00:00",
    "field": "text",
-   "points": 287,
+   "points": 556,
    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Anthropic's developer backlash has officially broken a GitHub record",
@@ -44,7 +101,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:50:08+00:00",
    "field": "",
-   "points": 367,
+   "points": 549,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -56,7 +113,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:41:17+00:00",
    "field": "",
-   "points": 395,
+   "points": 584,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -68,7 +125,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T23:50:36+00:00",
    "field": "",
-   "points": 830,
+   "points": 1612,
    "image": "https://verne.sh/goodbye-anthropic/og.png",
    "score": 2,
    "tier": "medium"
@@ -80,7 +137,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 598,
+   "points": 825,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
    "score": 2,
    "tier": "medium"
@@ -92,7 +149,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:14:21+00:00",
    "field": "",
-   "points": 39,
+   "points": 43,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -116,7 +173,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T12:37:23+00:00",
    "field": "",
-   "points": 1486,
+   "points": 1599,
    "image": "https://opengraph.githubassets.com/9874a33801a547201a5bd0d04da608d8238d8f5e4208f1ea6ddc443a86e0a6ed/LEXUGE/robotic",
    "score": 2,
    "tier": "medium"
@@ -140,7 +197,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 469,
+   "points": 471,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -152,7 +209,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T01:22:26+00:00",
    "field": "",
-   "points": 86,
+   "points": 87,
    "image": "https://opengraph.githubassets.com/1a66d2a076ac3d311a45e696e026cc62b80f99e06ccdfa0b039c87810eae8100/openai/math",
    "score": 0,
    "tier": "medium"
@@ -164,7 +221,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 967,
+   "points": 981,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -176,7 +233,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T21:29:21+00:00",
    "field": "text",
-   "points": 279,
+   "points": 285,
    "image": "https://dumpclaude.com/assets/share.png",
    "score": 2,
    "tier": "medium"
@@ -200,7 +257,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 2093,
+   "points": 2135,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
    "tier": "medium"
@@ -214,7 +271,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
    "video": true,
-   "points": 96,
+   "points": 97,
    "score": 0,
    "tier": "medium"
   },
@@ -225,7 +282,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 2880,
+   "points": 2914,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -237,7 +294,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 348,
+   "points": 349,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -249,7 +306,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T12:36:06+00:00",
    "field": "text",
-   "points": 93,
+   "points": 94,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -261,7 +318,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T01:45:19+00:00",
    "field": "",
-   "points": 812,
+   "points": 820,
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "score": 3,
    "tier": "top"
@@ -273,7 +330,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T23:17:24+00:00",
    "field": "",
-   "points": 581,
+   "points": 583,
    "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
    "score": 2,
    "tier": "medium"
@@ -285,7 +342,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 826,
+   "points": 827,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -297,7 +354,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:15:01+00:00",
    "field": "",
-   "points": 810,
+   "points": 811,
    "image": "https://opengraph.githubassets.com/b1b5a0572bed372292b6aa1ce09abf59b7557ca1b6c41247e2f9d9c9f7fc2b54/anthropics/rattle",
    "score": 2,
    "tier": "medium"
@@ -342,7 +399,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T05:30:04+00:00",
    "field": "open-source",
-   "points": 301,
+   "points": 302,
    "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
    "score": 3,
    "tier": "top"
@@ -382,6 +439,17 @@
    "tier": "top"
   },
   {
+   "title": "Market beyond your means",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -400,17 +468,6 @@
    "ts": "2026-12-18T00:00:00+00:00",
    "field": "code",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Market beyond your means",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -629,7 +686,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T23:28:40+00:00",
    "field": "text",
-   "points": 1912,
+   "points": 1916,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -783,7 +840,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 613,
+   "points": 614,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -806,7 +863,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T11:02:32+00:00",
    "field": "",
-   "points": 578,
+   "points": 579,
    "image": "https://radaibench.org/og-card.png",
    "score": 3,
    "tier": "top"
@@ -1048,7 +1105,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T14:53:47+00:00",
    "field": "text",
-   "points": 533,
+   "points": 534,
    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
    "score": 2,
    "tier": "medium"
@@ -1153,7 +1210,7 @@
    "date": "2026-12-15",
    "ts": "2026-12-15T00:05:28+00:00",
    "field": "text",
-   "points": 155,
+   "points": 156,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -1326,7 +1383,7 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T12:40:17+00:00",
    "field": "open-source",
-   "points": 2372,
+   "points": 2373,
    "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1366,17 +1423,6 @@
    "tier": "top"
   },
   {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
-  },
-  {
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -1386,6 +1432,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "AI is writing the equivalent of the public internet every 15 days",
@@ -1692,65 +1749,6 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T19:11:45+00:00",
-   "field": "open-source",
-   "points": 350,
-   "image": "",
-   "score": -2,
-   "tier": "medium"
-  },
-  {
-   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-   "source": "Hacker News",
-   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T19:11:45+00:00",
-   "field": "open-source",
-   "points": 339,
-   "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-deepseek-ipo-250-billion-en.jpg",
-   "score": -2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude likes to silently change your contracts",
-   "source": "Hacker News",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T18:55:46+00:00",
-   "field": "text",
-   "points": 96,
-   "image": "https://image.theregister.com/259713.jpg?imageId=259713&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Gemini Transcribe 1",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T17:17:34+00:00",
-   "field": "text",
-   "points": 591,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Accurate, robust transcription for real-world audio",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T17:06:40+00:00",
-   "field": "audio",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "score": 2,
-   "tier": "medium"
   }
  ]
 }
