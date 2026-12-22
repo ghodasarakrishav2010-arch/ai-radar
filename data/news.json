@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-21T22:36:58+00:00",
+ "updated": "2026-12-22T06:40:44+00:00",
  "items": [
+  {
+   "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+   "source": "Hacker News",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T06:05:14+00:00",
+   "field": "text",
+   "points": 57,
+   "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "source": "Hacker News",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T03:39:25+00:00",
+   "field": "code",
+   "points": 36,
+   "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Sitting Congress members have ties to Anthropic",
+   "source": "Hacker News",
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T03:33:41+00:00",
+   "field": "",
+   "points": 231,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T02:25:42+00:00",
+   "field": "",
+   "points": 227,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "source": "Hacker News",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T02:18:16+00:00",
+   "field": "open-source",
+   "points": 403,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T00:09:39+00:00",
+   "field": "text",
+   "points": 303,
+   "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
    "source": "Hacker News",
@@ -10,7 +82,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/-x8V1sE9WLc/hqdefault.jpg",
    "video": true,
-   "points": 34,
+   "points": 51,
    "score": 0,
    "tier": "medium"
   },
@@ -21,9 +93,9 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 130,
+   "points": 631,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
-   "score": 4,
+   "score": 5,
    "tier": "top"
   },
   {
@@ -33,7 +105,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:20:53+00:00",
    "field": "text",
-   "points": 174,
+   "points": 176,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -45,7 +117,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T18:40:23+00:00",
    "field": "text",
-   "points": 391,
+   "points": 401,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -59,6 +131,18 @@
    "field": "",
    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
    "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Updating Claude's Constitution",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:00:19+00:00",
+   "field": "text",
+   "points": 33,
+   "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -79,7 +163,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T16:49:21+00:00",
    "field": "",
-   "points": 59,
+   "points": 85,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -91,7 +175,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T14:47:45+00:00",
    "field": "",
-   "points": 853,
+   "points": 879,
    "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
    "score": 2,
    "tier": "medium"
@@ -108,13 +192,13 @@
    "tier": "top"
   },
   {
-   "title": "Epic Games Prohibits AI Models to Train on Their Content",
+   "title": "Epic Games prohibits AI models to train on their content",
    "source": "Hacker News",
    "url": "https://legal.epicgames.com/epicgames/tos/preview",
    "date": "2026-12-21",
    "ts": "2026-12-21T09:38:13+00:00",
    "field": "",
-   "points": 62,
+   "points": 63,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -160,10 +244,10 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T03:09:08+00:00",
    "field": "",
-   "points": 299,
+   "points": 304,
    "image": "",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
@@ -184,7 +268,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:30:52+00:00",
    "field": "text",
-   "points": 563,
+   "points": 565,
    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
    "score": 3,
    "tier": "top"
@@ -196,7 +280,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:50:08+00:00",
    "field": "",
-   "points": 569,
+   "points": 577,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -208,8 +292,19 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:41:17+00:00",
    "field": "",
-   "points": 595,
+   "points": 599,
    "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T00:00:00+00:00",
+   "field": "text",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -231,7 +326,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T23:50:36+00:00",
    "field": "",
-   "points": 1689,
+   "points": 1728,
    "image": "https://verne.sh/goodbye-anthropic/og.png",
    "score": 2,
    "tier": "medium"
@@ -243,7 +338,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 843,
+   "points": 847,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
    "score": 2,
    "tier": "medium"
@@ -279,7 +374,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T12:37:23+00:00",
    "field": "",
-   "points": 1625,
+   "points": 1638,
    "image": "https://opengraph.githubassets.com/9874a33801a547201a5bd0d04da608d8238d8f5e4208f1ea6ddc443a86e0a6ed/LEXUGE/robotic",
    "score": 2,
    "tier": "medium"
@@ -291,7 +386,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 472,
+   "points": 473,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -315,7 +410,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 987,
+   "points": 990,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -351,7 +446,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T16:14:51+00:00",
    "field": "text",
-   "points": 2147,
+   "points": 2150,
    "image": "https://opengraph.githubassets.com/162ad7a0d50bac1d326f1f712bc62bf79ee566ff29b7b08946b791d4e227696a/the-shop/mitnc",
    "score": 2,
    "tier": "medium"
@@ -365,7 +460,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/YGoV73qx12c/hqdefault.jpg",
    "video": true,
-   "points": 98,
+   "points": 99,
    "score": 0,
    "tier": "medium"
   },
@@ -376,7 +471,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T14:06:24+00:00",
    "field": "",
-   "points": 2927,
+   "points": 2932,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -388,7 +483,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T13:39:22+00:00",
    "field": "",
-   "points": 349,
+   "points": 350,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -436,7 +531,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 828,
+   "points": 829,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -544,13 +639,13 @@
    "tier": "top"
   },
   {
-   "title": "Market beyond your means",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
    "source": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means",
+   "url": "https://openai.com/business/customer-stories/qodo",
    "date": "2026-12-18",
    "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -566,13 +661,13 @@
    "tier": "medium"
   },
   {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "title": "Market beyond your means",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
+   "url": "https://openai.com/index/market-beyond-your-means",
    "date": "2026-12-18",
    "ts": "2026-12-18T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -1078,17 +1173,6 @@
    "tier": "top"
   },
   {
-   "title": "Dynamic Weird Machine Programming",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "The judgement bubble",
    "source": "OpenAI",
    "url": "https://openai.com/index/the-judgement-bubble",
@@ -1096,6 +1180,17 @@
    "ts": "2026-12-15T18:00:00+00:00",
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -1656,100 +1751,6 @@
    "points": 36,
    "image": "",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50859956",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T22:04:24+00:00",
-   "field": "",
-   "points": 110,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "source": "Hacker News",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T21:12:51+00:00",
-   "field": "text",
-   "points": 531,
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Google raises Gemini 4 prices by 25%",
-   "source": "Hacker News",
-   "url": "https://aistudio.google.com/docs/changelog",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T19:42:24+00:00",
-   "field": "text",
-   "points": 40,
-   "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
-   "score": -2,
-   "tier": "medium"
-  },
-  {
-   "title": "Introducing GPT‑6.3 Astra",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T19:00:00+00:00",
-   "field": "text",
-   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T17:12:56+00:00",
-   "field": "text",
-   "points": 232,
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-   "source": "Hacker News",
-   "url": "https://twitter.com/jcenters/status/2131159012800626885",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T16:36:22+00:00",
-   "field": "text",
-   "points": 532,
-   "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Easing power grid congestion",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T14:59:34+00:00",
-   "field": "",
-   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-   "source": "Hacker News",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T12:28:05+00:00",
-   "field": "",
-   "points": 2110,
-   "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
-   "score": 2,
    "tier": "medium"
   }
  ]
