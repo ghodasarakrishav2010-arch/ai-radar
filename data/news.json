@@ -1,16 +1,63 @@
 {
- "updated": "2026-12-22T06:40:44+00:00",
+ "updated": "2026-12-22T16:43:03+00:00",
  "items": [
   {
-   "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+   "title": "Bringing real-time security oversight to AI agents",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T14:02:46+00:00",
+   "field": "",
+   "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "A Language Model Built by Hand",
+   "source": "Hacker News",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T11:50:33+00:00",
+   "field": "text",
+   "points": 64,
+   "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "I'm canceling my Anthropic Max subscription",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T07:34:38+00:00",
+   "field": "",
+   "points": 1073,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T07:21:28+00:00",
+   "field": "code",
+   "points": 864,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
    "source": "Hacker News",
    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 57,
+   "points": 1364,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
-   "score": 0,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -20,9 +67,9 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:39:25+00:00",
    "field": "code",
-   "points": 36,
+   "points": 122,
    "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -32,7 +79,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:33:41+00:00",
    "field": "",
-   "points": 231,
+   "points": 270,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -44,9 +91,9 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:25:42+00:00",
    "field": "",
-   "points": 227,
+   "points": 734,
    "image": "",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -56,9 +103,21 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 403,
+   "points": 1038,
    "image": "",
    "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "With models later than Claude 5.5, structured outputs might never match schema",
+   "source": "Hacker News",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T01:24:01+00:00",
+   "field": "text",
+   "points": 61,
+   "image": "https://platform.claude.com/web-api/og/docs/en/build-with-claude/structured-outputs/output-that-never-matches?design-rev=5",
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -68,8 +127,19 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T00:09:39+00:00",
    "field": "text",
-   "points": 303,
+   "points": 643,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -82,7 +152,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/-x8V1sE9WLc/hqdefault.jpg",
    "video": true,
-   "points": 51,
+   "points": 52,
    "score": 0,
    "tier": "medium"
   },
@@ -93,7 +163,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 631,
+   "points": 894,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
@@ -117,7 +187,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T18:40:23+00:00",
    "field": "text",
-   "points": 401,
+   "points": 406,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -140,7 +210,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T18:00:19+00:00",
    "field": "text",
-   "points": 33,
+   "points": 38,
    "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
    "score": 0,
    "tier": "medium"
@@ -163,7 +233,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T16:49:21+00:00",
    "field": "",
-   "points": 85,
+   "points": 91,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -175,7 +245,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T14:47:45+00:00",
    "field": "",
-   "points": 879,
+   "points": 908,
    "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
    "score": 2,
    "tier": "medium"
@@ -244,7 +314,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T03:09:08+00:00",
    "field": "",
-   "points": 304,
+   "points": 308,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -256,7 +326,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:45:19+00:00",
    "field": "",
-   "points": 190,
+   "points": 191,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -268,7 +338,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:30:52+00:00",
    "field": "text",
-   "points": 565,
+   "points": 566,
    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
    "score": 3,
    "tier": "top"
@@ -280,7 +350,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:50:08+00:00",
    "field": "",
-   "points": 577,
+   "points": 583,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -292,7 +362,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:41:17+00:00",
    "field": "",
-   "points": 599,
+   "points": 603,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -326,7 +396,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T23:50:36+00:00",
    "field": "",
-   "points": 1728,
+   "points": 1771,
    "image": "https://verne.sh/goodbye-anthropic/og.png",
    "score": 2,
    "tier": "medium"
@@ -338,7 +408,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 847,
+   "points": 848,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
    "score": 2,
    "tier": "medium"
@@ -362,7 +432,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T13:57:40+00:00",
    "field": "",
-   "points": 36,
+   "points": 37,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -374,7 +444,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T12:37:23+00:00",
    "field": "",
-   "points": 1638,
+   "points": 1653,
    "image": "https://opengraph.githubassets.com/9874a33801a547201a5bd0d04da608d8238d8f5e4208f1ea6ddc443a86e0a6ed/LEXUGE/robotic",
    "score": 2,
    "tier": "medium"
@@ -386,7 +456,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 473,
+   "points": 474,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -410,7 +480,7 @@
    "date": "2026-12-19",
    "ts": "2026-12-19T22:47:07+00:00",
    "field": "text",
-   "points": 990,
+   "points": 991,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -628,28 +698,6 @@
    "tier": "top"
   },
   {
-   "title": "From better models to faster inference with Etched",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -668,6 +716,28 @@
    "ts": "2026-12-18T00:00:00+00:00",
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "From better models to faster inference with Etched",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -1029,7 +1099,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T15:19:06+00:00",
    "field": "open-source",
-   "points": 614,
+   "points": 615,
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
@@ -1601,17 +1671,6 @@
    "tier": "medium"
   },
   {
-   "title": "How teams across MIXI build software with Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
-   "score": 3,
-   "tier": "top"
-  },
-  {
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -1631,6 +1690,17 @@
    "field": "code",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
    "score": 4,
+   "tier": "top"
+  },
+  {
+   "title": "How teams across MIXI build software with Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+   "score": 3,
    "tier": "top"
   },
   {
@@ -1677,78 +1747,6 @@
    "ts": "2026-12-12T22:48:46+00:00",
    "field": "",
    "points": 288,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T21:35:37+00:00",
-   "field": "",
-   "points": 124,
-   "image": "https://opengraph.githubassets.com/49da5422522c431a0b283228a8c131beba278f739768485ab9a5018c16059968/openai/math",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "source": "Hacker News",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T21:18:38+00:00",
-   "field": "",
-   "points": 705,
-   "image": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Claude Ultra Plan now only 10x Pro",
-   "source": "Hacker News",
-   "url": "https://claude.com/pricing",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T21:12:15+00:00",
-   "field": "text",
-   "points": 70,
-   "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "source": "Hacker News",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T21:00:02+00:00",
-   "field": "",
-   "points": 216,
-   "image": "",
-   "score": -1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-   "source": "Hacker News",
-   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T18:43:23+00:00",
-   "field": "",
-   "points": 71,
-   "image": "https://cdn-images.the-express.com/img/dynamic/10/1200x630/643003.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "One-shot fifteen minute game creation as an AI benchmark",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50864361",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T10:19:00+00:00",
-   "field": "",
-   "points": 36,
    "image": "",
    "score": 1,
    "tier": "medium"
