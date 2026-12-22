@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-22T16:43:03+00:00",
+ "updated": "2026-12-22T23:02:47+00:00",
  "items": [
+  {
+   "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+   "source": "Hacker News",
+   "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T21:31:13+00:00",
+   "field": "",
+   "points": 45,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic's Crypto-Notes",
+   "source": "Hacker News",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T19:56:29+00:00",
+   "field": "",
+   "points": 114,
+   "image": "https://opengraph.githubassets.com/ac1783a1b110876c35d4ade3233d7b729f56514fc45cc707669701608626119f/anthropics/crypto-notes",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T19:47:35+00:00",
+   "field": "text",
+   "points": 147,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T19:00:00+00:00",
+   "field": "text",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:13:58+00:00",
+   "field": "text",
+   "points": 459,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:00:00+00:00",
+   "field": "",
+   "points": 233,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "source": "Hacker News",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T17:56:45+00:00",
+   "field": "code",
+   "points": 230,
+   "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "source": "Hacker News",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T17:21:32+00:00",
+   "field": "text",
+   "points": 602,
+   "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+   "source": "Hacker News",
+   "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T15:18:47+00:00",
+   "field": "",
+   "points": 54,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Bringing real-time security oversight to AI agents",
    "source": "Google DeepMind",
@@ -13,13 +120,24 @@
    "tier": "top"
   },
   {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T12:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
    "title": "A Language Model Built by Hand",
    "source": "Hacker News",
    "url": "https://www.vals.ai/research/hand-built-language-model",
    "date": "2026-12-22",
    "ts": "2026-12-22T11:50:33+00:00",
    "field": "text",
-   "points": 64,
+   "points": 94,
    "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
    "score": 1,
    "tier": "medium"
@@ -31,7 +149,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:34:38+00:00",
    "field": "",
-   "points": 1073,
+   "points": 1246,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -43,7 +161,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 864,
+   "points": 1228,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -55,7 +173,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1364,
+   "points": 1668,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -67,7 +185,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:39:25+00:00",
    "field": "code",
-   "points": 122,
+   "points": 136,
    "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
    "score": 1,
    "tier": "medium"
@@ -79,7 +197,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:33:41+00:00",
    "field": "",
-   "points": 270,
+   "points": 275,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -91,7 +209,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:25:42+00:00",
    "field": "",
-   "points": 734,
+   "points": 832,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -103,7 +221,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1038,
+   "points": 1179,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -115,7 +233,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T01:24:01+00:00",
    "field": "text",
-   "points": 61,
+   "points": 66,
    "image": "https://platform.claude.com/web-api/og/docs/en/build-with-claude/structured-outputs/output-that-never-matches?design-rev=5",
    "score": 1,
    "tier": "medium"
@@ -127,7 +245,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T00:09:39+00:00",
    "field": "text",
-   "points": 643,
+   "points": 698,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
    "score": 2,
    "tier": "medium"
@@ -152,7 +270,7 @@
    "field": "video",
    "image": "https://i.ytimg.com/vi/-x8V1sE9WLc/hqdefault.jpg",
    "video": true,
-   "points": 52,
+   "points": 53,
    "score": 0,
    "tier": "medium"
   },
@@ -163,7 +281,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 894,
+   "points": 927,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
@@ -175,7 +293,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:20:53+00:00",
    "field": "text",
-   "points": 176,
+   "points": 177,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -187,7 +305,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T18:40:23+00:00",
    "field": "text",
-   "points": 406,
+   "points": 409,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -233,7 +351,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T16:49:21+00:00",
    "field": "",
-   "points": 91,
+   "points": 96,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -245,7 +363,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T14:47:45+00:00",
    "field": "",
-   "points": 908,
+   "points": 913,
    "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
    "score": 2,
    "tier": "medium"
@@ -314,7 +432,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T03:09:08+00:00",
    "field": "",
-   "points": 308,
+   "points": 312,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -338,7 +456,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:30:52+00:00",
    "field": "text",
-   "points": 566,
+   "points": 568,
    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
    "score": 3,
    "tier": "top"
@@ -350,7 +468,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T00:50:08+00:00",
    "field": "",
-   "points": 583,
+   "points": 585,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -408,7 +526,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 848,
+   "points": 850,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
    "score": 2,
    "tier": "medium"
@@ -698,15 +816,15 @@
    "tier": "top"
   },
   {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "title": "From better models to faster inference with Etched",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "url": "https://openai.com/index/faster-inference-with-etched",
    "date": "2026-12-18",
    "ts": "2026-12-18T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "Market beyond your means",
@@ -720,15 +838,15 @@
    "tier": "medium"
   },
   {
-   "title": "From better models to faster inference with Etched",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "source": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "date": "2026-12-18",
    "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -1243,17 +1361,6 @@
    "tier": "top"
   },
   {
-   "title": "The judgement bubble",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Dynamic Weird Machine Programming",
    "source": "OpenAI",
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -1261,6 +1368,17 @@
    "ts": "2026-12-15T18:00:00+00:00",
    "field": "code",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "The judgement bubble",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -1632,122 +1750,6 @@
    "field": "open-source",
    "points": 193,
    "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "source": "Hacker News",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T12:40:17+00:00",
-   "field": "open-source",
-   "points": 2373,
-   "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-   "source": "Hacker News",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T12:06:02+00:00",
-   "field": "open-source",
-   "points": 79,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Preserving human understanding in the age of superintelligence",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T12:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "How teams across MIXI build software with Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "source": "Hacker News",
-   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "date": "2026-12-13",
-   "ts": "2026-12-13T19:06:06+00:00",
-   "field": "",
-   "points": 452,
-   "image": "https://www.sid.ai/share.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50879332",
-   "date": "2026-12-13",
-   "ts": "2026-12-13T18:11:13+00:00",
-   "field": "",
-   "points": 31,
-   "image": "",
-   "score": -2,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: Has anyone written a complex software system with Claude?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50876719",
-   "date": "2026-12-13",
-   "ts": "2026-12-13T14:22:07+00:00",
-   "field": "text",
-   "points": 47,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-   "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/erh/",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T22:48:46+00:00",
-   "field": "",
-   "points": 288,
-   "image": "",
    "score": 1,
    "tier": "medium"
   }
