@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:02:49+00:00",
+ "updated": "2026-12-23T05:56:44+00:00",
  "fields": [
   {
    "id": "text",
@@ -487,12 +487,17 @@
    "source": "Arena text-to-video leaderboard",
    "source_url": "https://arena.ai/leaderboard",
    "category": "overall",
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "models": [
     {
      "name": "Muse Video 2",
      "company": "Meta",
      "score": 1612
+    },
+    {
+     "name": "Dreamina Seedance 2.6 (720p)",
+     "company": "ByteDance",
+     "score": 1583
     },
     {
      "name": "Gemini Omni 1.2 Flash",
@@ -633,11 +638,6 @@
      "name": "Wan 2.5 Preview",
      "company": "Alibaba",
      "score": 1244
-    },
-    {
-     "name": "PixVerse V5.6",
-     "company": "Pixverse",
-     "score": 1236
     }
    ]
   },
@@ -967,7 +967,7 @@
    "source": "Arena Agent leaderboard",
    "source_url": "https://arena.ai/leaderboard",
    "category": "overall",
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "models": [
     {
      "name": "Claude Fable 5.2 (Max)",
@@ -977,7 +977,7 @@
     {
      "name": "GPT-6.3 Astra (Max)",
      "company": "OpenAI",
-     "score": 0.297
+     "score": 0.296
     },
     {
      "name": "Claude Opus 5.5 (Max)",
@@ -985,9 +985,14 @@
      "score": 0.289
     },
     {
+     "name": "Claude Sonnet 5.6 (Max)",
+     "company": "Anthropic",
+     "score": 0.248
+    },
+    {
      "name": "Gemini 4 Neon (xHigh)",
      "company": "Google",
-     "score": 0.238
+     "score": 0.239
     },
     {
      "name": "Gemini 4 Carbon (High)",
@@ -1002,17 +1007,17 @@
     {
      "name": "Claude Sonnet 5.5 (Max)",
      "company": "Anthropic",
-     "score": 0.195
+     "score": 0.192
     },
     {
      "name": "Claude Opus 5.5 (High)",
      "company": "Anthropic",
-     "score": 0.189
+     "score": 0.19
     },
     {
      "name": "Gemini Helium (xHigh)",
      "company": "Google",
-     "score": 0.183
+     "score": 0.184
     },
     {
      "name": "Gemini 4 Hydrogen (xHigh)",
@@ -1022,27 +1027,27 @@
     {
      "name": "GPT-6 Astra (Max)",
      "company": "OpenAI",
-     "score": 0.158
+     "score": 0.159
     },
     {
      "name": "Claude Fable 5.1 (Max)",
      "company": "Anthropic",
-     "score": 0.157
+     "score": 0.155
     },
     {
      "name": "GPT-6.2 Astra (Max)",
      "company": "OpenAI",
-     "score": 0.149
-    },
-    {
-     "name": "Kimi K3.2 Flash (Max)",
-     "company": "Moonshot AI",
-     "score": 0.146
+     "score": 0.15
     },
     {
      "name": "GPT-6.1 Terra (Max)",
      "company": "OpenAI",
-     "score": 0.138
+     "score": 0.137
+    },
+    {
+     "name": "Kimi K3.2 Flash (Max)",
+     "company": "Moonshot AI",
+     "score": 0.137
     },
     {
      "name": "GPT-6.1 Sol (Max)",
@@ -1052,12 +1057,12 @@
     {
      "name": "Claude Sonnet 5.5 (High)",
      "company": "Anthropic",
-     "score": 0.131
+     "score": 0.132
     },
     {
      "name": "Gemini 4 Argon (High)",
      "company": "Google",
-     "score": 0.131
+     "score": 0.13
     },
     {
      "name": "GPT-6.2 Sol (Max)",
@@ -1077,17 +1082,17 @@
     {
      "name": "Claude Opus 5 (Max)",
      "company": "Anthropic",
-     "score": 0.098
+     "score": 0.094
     },
     {
      "name": "Claude Fable 5 (High)",
      "company": "Anthropic",
-     "score": 0.082
+     "score": 0.085
     },
     {
      "name": "GPT-6 Sol (Max)",
      "company": "OpenAI",
-     "score": 0.079
+     "score": 0.077
     },
     {
      "name": "Qwen4-Max (xHigh)",
@@ -1097,7 +1102,7 @@
     {
      "name": "GPT-6.1 Terra (Medium)",
      "company": "OpenAI",
-     "score": 0.067
+     "score": 0.068
     },
     {
      "name": "Kimi K3.1 Pro (Max)",
@@ -1105,19 +1110,14 @@
      "score": 0.058
     },
     {
-     "name": "Mistral 5 Flash (max)",
-     "company": "Mistral",
+     "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
+     "company": "DeepSeek",
      "score": 0.056
     },
     {
-     "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
-     "company": "DeepSeek",
+     "name": "Mistral 5 Flash (max)",
+     "company": "Mistral",
      "score": 0.055
-    },
-    {
-     "name": "Hy4",
-     "company": "Tencent",
-     "score": 0.048
     }
    ]
   },

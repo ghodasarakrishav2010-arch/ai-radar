@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22T23:02:47+00:00",
+ "updated": "2026-12-23T05:56:41+00:00",
  "items": [
+  {
+   "title": "\"Anthropic has officially started worshiping Claude\"",
+   "source": "Hacker News",
+   "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T02:59:32+00:00",
+   "field": "text",
+   "points": 30,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: AI Labs, are there adults in the room?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51017485",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T02:26:06+00:00",
+   "field": "",
+   "points": 72,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T00:28:03+00:00",
+   "field": "",
+   "points": 330,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
    "source": "Hacker News",
@@ -8,8 +44,20 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T21:31:13+00:00",
    "field": "",
-   "points": 45,
+   "points": 55,
    "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic makes data retention mandatory on all Claude plans",
+   "source": "Hacker News",
+   "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T20:26:33+00:00",
+   "field": "text",
+   "points": 30,
+   "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
    "score": 0,
    "tier": "medium"
   },
@@ -20,7 +68,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:56:29+00:00",
    "field": "",
-   "points": 114,
+   "points": 189,
    "image": "https://opengraph.githubassets.com/ac1783a1b110876c35d4ade3233d7b729f56514fc45cc707669701608626119f/anthropics/crypto-notes",
    "score": 1,
    "tier": "medium"
@@ -32,9 +80,9 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 147,
+   "points": 345,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -55,7 +103,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:13:58+00:00",
    "field": "text",
-   "points": 459,
+   "points": 496,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -67,9 +115,9 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:00:00+00:00",
    "field": "",
-   "points": 233,
+   "points": 313,
    "image": "",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -79,7 +127,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:56:45+00:00",
    "field": "code",
-   "points": 230,
+   "points": 235,
    "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
    "score": 2,
    "tier": "medium"
@@ -91,7 +139,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:21:32+00:00",
    "field": "text",
-   "points": 602,
+   "points": 642,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 2,
    "tier": "medium"
@@ -103,7 +151,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T15:18:47+00:00",
    "field": "",
-   "points": 54,
+   "points": 55,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -137,7 +185,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T11:50:33+00:00",
    "field": "text",
-   "points": 94,
+   "points": 95,
    "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
    "score": 1,
    "tier": "medium"
@@ -149,7 +197,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:34:38+00:00",
    "field": "",
-   "points": 1246,
+   "points": 1266,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -161,7 +209,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 1228,
+   "points": 1307,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -173,7 +221,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1668,
+   "points": 1700,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -185,7 +233,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:39:25+00:00",
    "field": "code",
-   "points": 136,
+   "points": 138,
    "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
    "score": 1,
    "tier": "medium"
@@ -197,7 +245,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:33:41+00:00",
    "field": "",
-   "points": 275,
+   "points": 276,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -209,7 +257,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:25:42+00:00",
    "field": "",
-   "points": 832,
+   "points": 842,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -221,7 +269,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1179,
+   "points": 1197,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -245,7 +293,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T00:09:39+00:00",
    "field": "text",
-   "points": 698,
+   "points": 705,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
    "score": 2,
    "tier": "medium"
@@ -281,7 +329,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 927,
+   "points": 932,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
@@ -363,7 +411,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T14:47:45+00:00",
    "field": "",
-   "points": 913,
+   "points": 916,
    "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
    "score": 2,
    "tier": "medium"
@@ -444,7 +492,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:45:19+00:00",
    "field": "",
-   "points": 191,
+   "points": 192,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -526,7 +574,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 850,
+   "points": 851,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
    "score": 2,
    "tier": "medium"
@@ -900,7 +948,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T17:56:25+00:00",
    "field": "open-source",
-   "points": 83,
+   "points": 84,
    "image": "https://docs.mistral.ai/og/en/models/mistral-5-flash/image.png",
    "score": 0,
    "tier": "medium"
@@ -1702,54 +1750,6 @@
    "field": "text",
    "points": 162,
    "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic boss says 'we don't know how' AI models work",
-   "source": "Hacker News",
-   "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T15:29:52+00:00",
-   "field": "",
-   "points": 32,
-   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: How do you deal with AI anxiety?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T14:50:12+00:00",
-   "field": "",
-   "points": 687,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
-   "source": "Hacker News",
-   "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T14:02:47+00:00",
-   "field": "text",
-   "points": 37,
-   "image": "https://repository-images.githubusercontent.com/1494263296/775d9191-dae8-4bc5-afcd-73cdfcdc06e5",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-   "source": "Hacker News",
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T13:59:18+00:00",
-   "field": "open-source",
-   "points": 193,
-   "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
    "score": 1,
    "tier": "medium"
   }
