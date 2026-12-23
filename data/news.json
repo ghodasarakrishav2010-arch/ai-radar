@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-23T13:42:37+00:00",
+ "updated": "2026-12-23T20:39:22+00:00",
  "items": [
+  {
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "source": "Hacker News",
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T19:02:35+00:00",
+   "field": "",
+   "points": 106,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "source": "Hacker News",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T17:46:50+00:00",
+   "field": "",
+   "points": 178,
+   "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI also becomes unusable – what next?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51025085",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T16:17:24+00:00",
+   "field": "",
+   "points": 87,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Tell HN: Anthropic doesn't need you forever",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51025030",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T16:13:27+00:00",
+   "field": "",
+   "points": 211,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "What Claude 3D Builds produces",
+   "source": "Hacker News",
+   "url": "https://compilecad.com/claude-3d-builds",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T14:08:29+00:00",
+   "field": "text",
+   "points": 34,
+   "image": "https://compilecad.com/og/claude-3d-builds",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "source": "Hacker News",
+   "url": "https://github.com/erfanzar/inferrex",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T13:43:24+00:00",
+   "field": "text",
+   "points": 266,
+   "image": "https://opengraph.githubassets.com/a16285e76fcbb8bd561edd7c24d3eab05c47a3618e00d991c1401c54f13d1b04/erfanzar/inferrax",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "source": "Hacker News",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T13:19:20+00:00",
+   "field": "text",
+   "points": 558,
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Making sense of Anthropic's crypto dump",
+   "source": "Hacker News",
+   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T12:58:14+00:00",
+   "field": "",
+   "points": 103,
+   "image": "https://symbolic.software/og/post_hu_6d96ea2afa360c91.png",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Ask HN: What is your experience with DeepSeek harness?",
    "source": "Hacker News",
@@ -8,9 +104,9 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T11:29:39+00:00",
    "field": "open-source",
-   "points": 55,
+   "points": 171,
    "image": "",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -20,19 +116,19 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 237,
+   "points": 499,
    "image": "",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
-   "title": "Tell HN: Claude Is Stopping My Everything",
+   "title": "Tell HN: Claude is stopping my everything",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51019938",
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 742,
+   "points": 1548,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -44,7 +140,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T06:40:37+00:00",
    "field": "",
-   "points": 161,
+   "points": 186,
    "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
    "score": 2,
    "tier": "medium"
@@ -68,7 +164,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T02:26:06+00:00",
    "field": "",
-   "points": 82,
+   "points": 85,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -80,8 +176,19 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T00:28:03+00:00",
    "field": "",
-   "points": 637,
+   "points": 802,
    "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Animating worlds",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -92,7 +199,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T21:31:13+00:00",
    "field": "",
-   "points": 57,
+   "points": 58,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -116,7 +223,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:56:29+00:00",
    "field": "",
-   "points": 208,
+   "points": 219,
    "image": "https://opengraph.githubassets.com/ac1783a1b110876c35d4ade3233d7b729f56514fc45cc707669701608626119f/anthropics/crypto-notes",
    "score": 1,
    "tier": "medium"
@@ -128,7 +235,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 456,
+   "points": 474,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -151,7 +258,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:13:58+00:00",
    "field": "text",
-   "points": 512,
+   "points": 526,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -163,7 +270,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:00:00+00:00",
    "field": "",
-   "points": 328,
+   "points": 343,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -175,7 +282,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:56:45+00:00",
    "field": "code",
-   "points": 235,
+   "points": 237,
    "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
    "score": 2,
    "tier": "medium"
@@ -187,7 +294,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:21:32+00:00",
    "field": "text",
-   "points": 653,
+   "points": 661,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 2,
    "tier": "medium"
@@ -245,7 +352,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:34:38+00:00",
    "field": "",
-   "points": 1283,
+   "points": 1295,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -257,7 +364,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 1334,
+   "points": 1359,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -269,7 +376,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1715,
+   "points": 1737,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -281,7 +388,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:39:25+00:00",
    "field": "code",
-   "points": 140,
+   "points": 141,
    "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
    "score": 1,
    "tier": "medium"
@@ -293,7 +400,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:33:41+00:00",
    "field": "",
-   "points": 276,
+   "points": 277,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -305,7 +412,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:25:42+00:00",
    "field": "",
-   "points": 846,
+   "points": 852,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -317,7 +424,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1205,
+   "points": 1221,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -341,7 +448,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T00:09:39+00:00",
    "field": "text",
-   "points": 708,
+   "points": 714,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
    "score": 2,
    "tier": "medium"
@@ -377,7 +484,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 935,
+   "points": 940,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
@@ -401,7 +508,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T18:40:23+00:00",
    "field": "text",
-   "points": 409,
+   "points": 410,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -447,7 +554,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T16:49:21+00:00",
    "field": "",
-   "points": 96,
+   "points": 97,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -552,7 +659,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:30:52+00:00",
    "field": "text",
-   "points": 568,
+   "points": 569,
    "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
    "score": 3,
    "tier": "top"
@@ -582,17 +689,6 @@
    "tier": "medium"
   },
   {
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T00:00:00+00:00",
-   "field": "text",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "source": "OpenAI",
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -602,6 +698,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
    "score": 4,
    "tier": "top"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T00:00:00+00:00",
+   "field": "text",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "Goodbye, Anthropic",
@@ -622,7 +729,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T19:52:05+00:00",
    "field": "text",
-   "points": 851,
+   "points": 853,
    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
    "score": 2,
    "tier": "medium"
@@ -1457,17 +1564,6 @@
    "tier": "top"
   },
   {
-   "title": "Dynamic Weird Machine Programming",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
    "title": "The judgement bubble",
    "source": "OpenAI",
    "url": "https://openai.com/index/the-judgement-bubble",
@@ -1475,6 +1571,17 @@
    "ts": "2026-12-15T18:00:00+00:00",
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:00:00+00:00",
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -1651,108 +1758,6 @@
    "points": 46,
    "image": "https://www.gadgetreview.com/wp-content/uploads/Dario-Amodei-3-scaled.jpg",
    "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T06:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Make your own phone widgets with Claude",
-   "source": "Hacker News",
-   "url": "https://claude.com/resources/articles/make-widgets",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T03:05:37+00:00",
-   "field": "text",
-   "points": 33,
-   "image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-   "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T00:05:28+00:00",
-   "field": "text",
-   "points": 156,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T00:00:00+00:00",
-   "field": "video",
-   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T00:00:00+00:00",
-   "field": "audio",
-   "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T21:49:44+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
-   "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T20:58:22+00:00",
-   "field": "",
-   "points": 37,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T20:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Meet Skydive",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/meet-skydive",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
-   "score": 2,
    "tier": "medium"
   }
  ]

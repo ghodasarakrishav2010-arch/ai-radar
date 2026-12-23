@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:42:37+00:00",
+ "updated": "2026-12-23T20:39:22+00:00",
  "sources": [
   {
    "source": "Hugging Face",
@@ -8,13 +8,13 @@
   },
   {
    "source": "Google DeepMind",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 1490
+   "items": 1491
   },
   {
    "source": "NVIDIA",
@@ -24,9 +24,9 @@
   {
    "source": "Hacker News",
    "ok": true,
-   "items": 114,
+   "items": 118,
    "failed_queries": 0
   }
  ],
- "with_picture": 106
+ "with_picture": 105
 }
