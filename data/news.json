@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-24T10:16:04+00:00",
+ "updated": "2026-12-24T18:42:45+00:00",
  "items": [
+  {
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T15:58:39+00:00",
+   "field": "",
+   "points": 97,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI has banned composing music in Codex",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T12:47:51+00:00",
+   "field": "code",
+   "points": 327,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "source": "Hacker News",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T11:33:09+00:00",
+   "field": "",
+   "points": 866,
+   "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+   "source": "Hacker News",
+   "url": "https://twitter.com/choblin29/status/2135375741286338975",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T07:32:26+00:00",
+   "field": "text",
+   "points": 35,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Did OpenAI just ban Codex from composing music through code?",
    "source": "Hacker News",
@@ -8,7 +56,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T05:23:39+00:00",
    "field": "code",
-   "points": 104,
+   "points": 186,
    "image": "",
    "score": -1,
    "tier": "medium"
@@ -20,7 +68,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T00:49:37+00:00",
    "field": "open-source",
-   "points": 93,
+   "points": 95,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png",
    "score": 0,
    "tier": "medium"
@@ -32,9 +80,9 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T20:58:30+00:00",
    "field": "",
-   "points": 98,
+   "points": 100,
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -44,7 +92,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T20:23:53+00:00",
    "field": "text",
-   "points": 52,
+   "points": 58,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -56,7 +104,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 539,
+   "points": 556,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -68,7 +116,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:02:35+00:00",
    "field": "",
-   "points": 137,
+   "points": 139,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -80,7 +128,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 439,
+   "points": 481,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -92,7 +140,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:17:24+00:00",
    "field": "",
-   "points": 95,
+   "points": 96,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -104,7 +152,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:13:27+00:00",
    "field": "",
-   "points": 254,
+   "points": 259,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -116,7 +164,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:17:17+00:00",
    "field": "text",
-   "points": 108,
+   "points": 124,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -140,7 +188,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:43:24+00:00",
    "field": "text",
-   "points": 321,
+   "points": 329,
    "image": "https://opengraph.githubassets.com/a16285e76fcbb8bd561edd7c24d3eab05c47a3618e00d991c1401c54f13d1b04/erfanzar/inferrax",
    "score": 2,
    "tier": "medium"
@@ -152,7 +200,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 585,
+   "points": 591,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -164,7 +212,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T12:58:14+00:00",
    "field": "",
-   "points": 118,
+   "points": 120,
    "image": "https://symbolic.software/og/post_hu_6d96ea2afa360c91.png",
    "score": 1,
    "tier": "medium"
@@ -176,7 +224,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T11:29:39+00:00",
    "field": "open-source",
-   "points": 214,
+   "points": 223,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -188,7 +236,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 526,
+   "points": 532,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -200,7 +248,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1605,
+   "points": 1626,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -212,7 +260,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T06:40:37+00:00",
    "field": "",
-   "points": 222,
+   "points": 227,
    "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
    "score": 2,
    "tier": "medium"
@@ -248,7 +296,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T00:28:03+00:00",
    "field": "",
-   "points": 825,
+   "points": 831,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -306,9 +354,9 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T20:11:22+00:00",
    "field": "text",
-   "points": 99,
+   "points": 197,
    "image": "https://repository-images.githubusercontent.com/1504335604/73ba33aa-ee2a-469d-9307-54f9ce8651e9",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -330,7 +378,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 486,
+   "points": 488,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -353,7 +401,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:13:58+00:00",
    "field": "text",
-   "points": 531,
+   "points": 532,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -365,7 +413,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:00:00+00:00",
    "field": "",
-   "points": 352,
+   "points": 354,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -377,7 +425,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:56:45+00:00",
    "field": "code",
-   "points": 237,
+   "points": 238,
    "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
    "score": 2,
    "tier": "medium"
@@ -389,7 +437,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:21:32+00:00",
    "field": "text",
-   "points": 667,
+   "points": 668,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 2,
    "tier": "medium"
@@ -447,7 +495,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:34:38+00:00",
    "field": "",
-   "points": 1307,
+   "points": 1308,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -459,7 +507,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 1382,
+   "points": 1385,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -471,7 +519,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1755,
+   "points": 1757,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -519,7 +567,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1229,
+   "points": 1231,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -543,7 +591,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T00:09:39+00:00",
    "field": "text",
-   "points": 718,
+   "points": 719,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
    "score": 2,
    "tier": "medium"
@@ -1713,53 +1761,6 @@
    "points": 161,
    "image": "https://help.openai.com/og-image.png",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "source": "Hacker News",
-   "url": "https://jo3-l.dev/posts/chonky-sdk/",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T16:19:24+00:00",
-   "field": "",
-   "points": 251,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T15:47:52+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.19018",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T15:44:26+00:00",
-   "field": "text",
-   "points": 58,
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
-   "source": "Hacker News",
-   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T15:15:41+00:00",
-   "field": "",
-   "points": 91,
-   "image": "",
-   "score": 0,
    "tier": "medium"
   }
  ]
