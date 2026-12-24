@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T01:26:34+00:00",
+ "updated": "2026-12-24T10:16:04+00:00",
  "items": [
+  {
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T05:23:39+00:00",
+   "field": "code",
+   "points": 104,
+   "image": "",
+   "score": -1,
+   "tier": "medium"
+  },
+  {
+   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+   "source": "Hacker News",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T00:49:37+00:00",
+   "field": "open-source",
+   "points": 93,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic's \"shadow company\" of AI agents",
    "source": "Hacker News",
@@ -8,9 +32,21 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T20:58:30+00:00",
    "field": "",
-   "points": 90,
+   "points": 98,
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
    "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Tell HN: You can't use Claude to improve your SaaS security",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51028412",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T20:23:53+00:00",
+   "field": "text",
+   "points": 52,
+   "image": "",
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -20,7 +56,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 405,
+   "points": 539,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -32,7 +68,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:02:35+00:00",
    "field": "",
-   "points": 129,
+   "points": 137,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -44,7 +80,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 338,
+   "points": 439,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -56,7 +92,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:17:24+00:00",
    "field": "",
-   "points": 92,
+   "points": 95,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -68,7 +104,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:13:27+00:00",
    "field": "",
-   "points": 244,
+   "points": 254,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -80,9 +116,9 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:17:17+00:00",
    "field": "text",
-   "points": 65,
+   "points": 108,
    "image": "",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -92,7 +128,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:08:29+00:00",
    "field": "text",
-   "points": 34,
+   "points": 35,
    "image": "https://compilecad.com/og/claude-3d-builds",
    "score": 1,
    "tier": "medium"
@@ -104,9 +140,9 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:43:24+00:00",
    "field": "text",
-   "points": 297,
+   "points": 321,
    "image": "https://opengraph.githubassets.com/a16285e76fcbb8bd561edd7c24d3eab05c47a3618e00d991c1401c54f13d1b04/erfanzar/inferrax",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -116,7 +152,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 566,
+   "points": 585,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -128,7 +164,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T12:58:14+00:00",
    "field": "",
-   "points": 109,
+   "points": 118,
    "image": "https://symbolic.software/og/post_hu_6d96ea2afa360c91.png",
    "score": 1,
    "tier": "medium"
@@ -140,7 +176,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T11:29:39+00:00",
    "field": "open-source",
-   "points": 200,
+   "points": 214,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -152,7 +188,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 513,
+   "points": 526,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -164,7 +200,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1580,
+   "points": 1605,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -176,7 +212,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T06:40:37+00:00",
    "field": "",
-   "points": 204,
+   "points": 222,
    "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
    "score": 2,
    "tier": "medium"
@@ -200,7 +236,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T02:26:06+00:00",
    "field": "",
-   "points": 85,
+   "points": 86,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -212,7 +248,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T00:28:03+00:00",
    "field": "",
-   "points": 812,
+   "points": 825,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -225,6 +261,17 @@
    "ts": "2026-12-23T00:00:00+00:00",
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T00:00:00+00:00",
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   },
@@ -253,13 +300,25 @@
    "tier": "medium"
   },
   {
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "source": "Hacker News",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T20:11:22+00:00",
+   "field": "text",
+   "points": 99,
+   "image": "https://repository-images.githubusercontent.com/1504335604/73ba33aa-ee2a-469d-9307-54f9ce8651e9",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
    "title": "Anthropic's Crypto-Notes",
    "source": "Hacker News",
    "url": "https://github.com/anthropics/crypto-notes",
    "date": "2026-12-22",
    "ts": "2026-12-22T19:56:29+00:00",
    "field": "",
-   "points": 221,
+   "points": 225,
    "image": "https://opengraph.githubassets.com/ac1783a1b110876c35d4ade3233d7b729f56514fc45cc707669701608626119f/anthropics/crypto-notes",
    "score": 1,
    "tier": "medium"
@@ -271,7 +330,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 479,
+   "points": 486,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -294,7 +353,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:13:58+00:00",
    "field": "text",
-   "points": 528,
+   "points": 531,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -306,7 +365,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:00:00+00:00",
    "field": "",
-   "points": 347,
+   "points": 352,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -330,7 +389,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:21:32+00:00",
    "field": "text",
-   "points": 662,
+   "points": 667,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 2,
    "tier": "medium"
@@ -388,7 +447,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:34:38+00:00",
    "field": "",
-   "points": 1302,
+   "points": 1307,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -400,7 +459,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 1368,
+   "points": 1382,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -412,7 +471,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1742,
+   "points": 1755,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -424,7 +483,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:39:25+00:00",
    "field": "code",
-   "points": 141,
+   "points": 142,
    "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
    "score": 1,
    "tier": "medium"
@@ -460,7 +519,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1224,
+   "points": 1229,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -484,7 +543,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T00:09:39+00:00",
    "field": "text",
-   "points": 715,
+   "points": 718,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
    "score": 2,
    "tier": "medium"
@@ -520,7 +579,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 941,
+   "points": 943,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
@@ -683,7 +742,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:45:19+00:00",
    "field": "",
-   "points": 193,
+   "points": 194,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -725,17 +784,6 @@
    "tier": "medium"
   },
   {
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T00:00:00+00:00",
-   "field": "text",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
-  },
-  {
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -745,6 +793,17 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T00:00:00+00:00",
+   "field": "text",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "Goodbye, Anthropic",
@@ -1055,15 +1114,15 @@
    "tier": "top"
   },
   {
-   "title": "From better models to faster inference with Etched",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
    "source": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
+   "url": "https://openai.com/business/customer-stories/qodo",
    "date": "2026-12-18",
    "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
+   "field": "code",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+   "score": 2,
+   "tier": "medium"
   },
   {
    "title": "Market beyond your means",
@@ -1088,15 +1147,15 @@
    "tier": "medium"
   },
   {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "title": "From better models to faster inference with Etched",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
+   "url": "https://openai.com/index/faster-inference-with-etched",
    "date": "2026-12-18",
    "ts": "2026-12-18T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
+   "field": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "score": 4,
+   "tier": "top"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -1515,7 +1574,7 @@
    "date": "2026-12-16",
    "ts": "2026-12-16T01:42:12+00:00",
    "field": "",
-   "points": 204,
+   "points": 205,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
    "tier": "medium"
@@ -1702,64 +1761,6 @@
    "image": "",
    "score": 0,
    "tier": "medium"
-  },
-  {
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T15:13:08+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "Go Contributions in the LLM Era",
-   "source": "Hacker News",
-   "url": "https://go.dev/blog/llm-era",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T14:53:47+00:00",
-   "field": "text",
-   "points": 534,
-   "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-   "source": "Hacker News",
-   "url": "https://github.com/lymvista/DeskDive",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T14:07:37+00:00",
-   "field": "open-source",
-   "points": 36,
-   "image": "https://repository-images.githubusercontent.com/1497571407/1ad4db74-9852-45a5-86de-d559464eee0a",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50903238",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T10:40:41+00:00",
-   "field": "",
-   "points": 47,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Gemini Decision 2: A frontier decision model",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T09:55:26+00:00",
-   "field": "text",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
