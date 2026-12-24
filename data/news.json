@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T20:39:22+00:00",
+ "updated": "2026-12-24T01:26:34+00:00",
  "items": [
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "source": "Hacker News",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T20:58:30+00:00",
+   "field": "",
+   "points": 90,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T19:26:21+00:00",
+   "field": "",
+   "points": 405,
+   "image": "",
+   "score": 3,
+   "tier": "top"
+  },
   {
    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
    "source": "Hacker News",
@@ -8,7 +32,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:02:35+00:00",
    "field": "",
-   "points": 106,
+   "points": 129,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -20,10 +44,10 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 178,
+   "points": 338,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "OpenAI also becomes unusable – what next?",
@@ -32,7 +56,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:17:24+00:00",
    "field": "",
-   "points": 87,
+   "points": 92,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -44,9 +68,21 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:13:27+00:00",
    "field": "",
-   "points": 211,
+   "points": 244,
    "image": "",
    "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+   "source": "Hacker News",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T14:17:17+00:00",
+   "field": "text",
+   "points": 65,
+   "image": "",
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -68,7 +104,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:43:24+00:00",
    "field": "text",
-   "points": 266,
+   "points": 297,
    "image": "https://opengraph.githubassets.com/a16285e76fcbb8bd561edd7c24d3eab05c47a3618e00d991c1401c54f13d1b04/erfanzar/inferrax",
    "score": 1,
    "tier": "medium"
@@ -80,7 +116,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 558,
+   "points": 566,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -92,7 +128,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T12:58:14+00:00",
    "field": "",
-   "points": 103,
+   "points": 109,
    "image": "https://symbolic.software/og/post_hu_6d96ea2afa360c91.png",
    "score": 1,
    "tier": "medium"
@@ -104,7 +140,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T11:29:39+00:00",
    "field": "open-source",
-   "points": 171,
+   "points": 200,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -116,7 +152,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 499,
+   "points": 513,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -128,7 +164,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1548,
+   "points": 1580,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -140,7 +176,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T06:40:37+00:00",
    "field": "",
-   "points": 186,
+   "points": 204,
    "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
    "score": 2,
    "tier": "medium"
@@ -176,7 +212,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T00:28:03+00:00",
    "field": "",
-   "points": 802,
+   "points": 812,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -223,7 +259,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:56:29+00:00",
    "field": "",
-   "points": 219,
+   "points": 221,
    "image": "https://opengraph.githubassets.com/ac1783a1b110876c35d4ade3233d7b729f56514fc45cc707669701608626119f/anthropics/crypto-notes",
    "score": 1,
    "tier": "medium"
@@ -235,7 +271,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 474,
+   "points": 479,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -258,7 +294,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:13:58+00:00",
    "field": "text",
-   "points": 526,
+   "points": 528,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -270,7 +306,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:00:00+00:00",
    "field": "",
-   "points": 343,
+   "points": 347,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -294,7 +330,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:21:32+00:00",
    "field": "text",
-   "points": 661,
+   "points": 662,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 2,
    "tier": "medium"
@@ -352,7 +388,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:34:38+00:00",
    "field": "",
-   "points": 1295,
+   "points": 1302,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -364,7 +400,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 1359,
+   "points": 1368,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -376,7 +412,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1737,
+   "points": 1742,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -424,7 +460,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1221,
+   "points": 1224,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -448,7 +484,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T00:09:39+00:00",
    "field": "text",
-   "points": 714,
+   "points": 715,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
    "score": 2,
    "tier": "medium"
@@ -484,7 +520,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 940,
+   "points": 941,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
@@ -647,7 +683,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T01:45:19+00:00",
    "field": "",
-   "points": 192,
+   "points": 193,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -1724,41 +1760,6 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "Evidence from Scaling Agents at Anthropic",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/institute/scaling-agents",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T08:52:19+00:00",
-   "field": "",
-   "points": 39,
-   "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T08:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-   "source": "Hacker News",
-   "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T07:26:51+00:00",
-   "field": "",
-   "points": 46,
-   "image": "https://www.gadgetreview.com/wp-content/uploads/Dario-Amodei-3-scaled.jpg",
-   "score": 0,
-   "tier": "medium"
   }
  ]
 }
