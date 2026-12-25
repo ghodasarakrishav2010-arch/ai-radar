@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T18:42:45+00:00",
+ "updated": "2026-12-25T01:18:14+00:00",
  "items": [
+  {
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "source": "Hacker News",
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T22:16:21+00:00",
+   "field": "",
+   "points": 96,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T20:02:13+00:00",
+   "field": "code",
+   "points": 442,
+   "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
    "source": "Hacker News",
@@ -8,9 +32,9 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T15:58:39+00:00",
    "field": "",
-   "points": 97,
+   "points": 119,
    "image": "",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -20,7 +44,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T12:47:51+00:00",
    "field": "code",
-   "points": 327,
+   "points": 343,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -32,7 +56,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 866,
+   "points": 1076,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -44,7 +68,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T07:32:26+00:00",
    "field": "text",
-   "points": 35,
+   "points": 38,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -56,7 +80,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T05:23:39+00:00",
    "field": "code",
-   "points": 186,
+   "points": 198,
    "image": "",
    "score": -1,
    "tier": "medium"
@@ -68,7 +92,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T00:49:37+00:00",
    "field": "open-source",
-   "points": 95,
+   "points": 96,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png",
    "score": 0,
    "tier": "medium"
@@ -92,7 +116,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T20:23:53+00:00",
    "field": "text",
-   "points": 58,
+   "points": 59,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -104,7 +128,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 556,
+   "points": 560,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -128,7 +152,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 481,
+   "points": 486,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -140,7 +164,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:17:24+00:00",
    "field": "",
-   "points": 96,
+   "points": 97,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -152,7 +176,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:13:27+00:00",
    "field": "",
-   "points": 259,
+   "points": 260,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -164,7 +188,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:17:17+00:00",
    "field": "text",
-   "points": 124,
+   "points": 127,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -188,7 +212,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:43:24+00:00",
    "field": "text",
-   "points": 329,
+   "points": 333,
    "image": "https://opengraph.githubassets.com/a16285e76fcbb8bd561edd7c24d3eab05c47a3618e00d991c1401c54f13d1b04/erfanzar/inferrax",
    "score": 2,
    "tier": "medium"
@@ -200,7 +224,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 591,
+   "points": 593,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -224,7 +248,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T11:29:39+00:00",
    "field": "open-source",
-   "points": 223,
+   "points": 226,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -236,7 +260,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 532,
+   "points": 533,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -248,7 +272,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1626,
+   "points": 1630,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -260,7 +284,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T06:40:37+00:00",
    "field": "",
-   "points": 227,
+   "points": 228,
    "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
    "score": 2,
    "tier": "medium"
@@ -296,7 +320,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T00:28:03+00:00",
    "field": "",
-   "points": 831,
+   "points": 836,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -366,7 +390,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:56:29+00:00",
    "field": "",
-   "points": 225,
+   "points": 226,
    "image": "https://opengraph.githubassets.com/ac1783a1b110876c35d4ade3233d7b729f56514fc45cc707669701608626119f/anthropics/crypto-notes",
    "score": 1,
    "tier": "medium"
@@ -378,7 +402,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 488,
+   "points": 489,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -437,7 +461,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:21:32+00:00",
    "field": "text",
-   "points": 668,
+   "points": 669,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 2,
    "tier": "medium"
@@ -507,7 +531,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 1385,
+   "points": 1390,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -519,7 +543,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1757,
+   "points": 1760,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -531,7 +555,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T03:39:25+00:00",
    "field": "code",
-   "points": 142,
+   "points": 143,
    "image": "https://opengraph.githubassets.com/3ab44d86946265e1cd309ae1c6459aa6faf658a9860cd0802232a8fca7d36547/day50-dev/unrefuse",
    "score": 1,
    "tier": "medium"
@@ -567,7 +591,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1231,
+   "points": 1233,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -920,7 +944,7 @@
    "date": "2026-12-20",
    "ts": "2026-12-20T02:44:21+00:00",
    "field": "open-source",
-   "points": 474,
+   "points": 475,
    "image": "https://compute.cheap/og.png?v=2",
    "score": 2,
    "tier": "medium"
@@ -1738,30 +1762,6 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T17:29:55+00:00",
-   "field": "text",
-   "points": 50,
-   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-   "source": "Hacker News",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T16:30:49+00:00",
-   "field": "code",
-   "points": 161,
-   "image": "https://help.openai.com/og-image.png",
-   "score": 1,
-   "tier": "medium"
   }
  ]
 }
