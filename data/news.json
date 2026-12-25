@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-25T10:25:26+00:00",
+ "updated": "2026-12-25T18:42:08+00:00",
  "items": [
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T15:34:21+00:00",
+   "field": "text",
+   "points": 141,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "source": "Hacker News",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T14:59:14+00:00",
+   "field": "text",
+   "points": 58,
+   "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "source": "Hacker News",
+   "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T14:17:42+00:00",
+   "field": "",
+   "points": 31,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
    "source": "Hacker News",
@@ -8,7 +44,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T22:16:21+00:00",
    "field": "",
-   "points": 108,
+   "points": 113,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -20,7 +56,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T21:12:20+00:00",
    "field": "open-source",
-   "points": 39,
+   "points": 54,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -32,7 +68,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T20:02:13+00:00",
    "field": "code",
-   "points": 487,
+   "points": 508,
    "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
    "score": 2,
    "tier": "medium"
@@ -44,7 +80,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T15:58:39+00:00",
    "field": "",
-   "points": 132,
+   "points": 133,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -56,7 +92,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T12:47:51+00:00",
    "field": "code",
-   "points": 347,
+   "points": 350,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -68,7 +104,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1214,
+   "points": 1260,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -92,7 +128,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T05:23:39+00:00",
    "field": "code",
-   "points": 199,
+   "points": 200,
    "image": "",
    "score": -1,
    "tier": "medium"
@@ -128,7 +164,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T20:23:53+00:00",
    "field": "text",
-   "points": 60,
+   "points": 62,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -140,7 +176,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 567,
+   "points": 571,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -152,7 +188,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:02:35+00:00",
    "field": "",
-   "points": 140,
+   "points": 142,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -164,7 +200,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 487,
+   "points": 491,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -176,7 +212,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:17:24+00:00",
    "field": "",
-   "points": 98,
+   "points": 99,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -200,7 +236,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:17:17+00:00",
    "field": "text",
-   "points": 133,
+   "points": 138,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -224,7 +260,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:43:24+00:00",
    "field": "text",
-   "points": 335,
+   "points": 336,
    "image": "https://opengraph.githubassets.com/a16285e76fcbb8bd561edd7c24d3eab05c47a3618e00d991c1401c54f13d1b04/erfanzar/inferrax",
    "score": 2,
    "tier": "medium"
@@ -236,7 +272,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 596,
+   "points": 600,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -272,7 +308,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 536,
+   "points": 537,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -284,7 +320,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1639,
+   "points": 1642,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -296,7 +332,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T06:40:37+00:00",
    "field": "",
-   "points": 230,
+   "points": 232,
    "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
    "score": 2,
    "tier": "medium"
@@ -332,7 +368,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T00:28:03+00:00",
    "field": "",
-   "points": 837,
+   "points": 839,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -414,7 +450,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 489,
+   "points": 490,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -437,7 +473,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:13:58+00:00",
    "field": "text",
-   "points": 533,
+   "points": 536,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -449,7 +485,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:00:00+00:00",
    "field": "",
-   "points": 354,
+   "points": 355,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -473,7 +509,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T17:21:32+00:00",
    "field": "text",
-   "points": 669,
+   "points": 670,
    "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
    "score": 2,
    "tier": "medium"
@@ -543,7 +579,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T07:21:28+00:00",
    "field": "code",
-   "points": 1401,
+   "points": 1409,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -555,7 +591,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1763,
+   "points": 1764,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -603,7 +639,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1238,
+   "points": 1239,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -1728,39 +1764,6 @@
    "ts": "2026-12-15T18:01:30+00:00",
    "field": "audio",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:53+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "The judgement bubble",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Dynamic Weird Machine Programming",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
    "score": 2,
    "tier": "medium"
   }
