@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T18:42:08+00:00",
+ "updated": "2026-12-26T01:08:48+00:00",
  "items": [
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "source": "Hacker News",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T19:58:31+00:00",
+   "field": "",
+   "points": 183,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "source": "Hacker News",
@@ -8,7 +20,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T15:34:21+00:00",
    "field": "text",
-   "points": 141,
+   "points": 252,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -20,7 +32,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T14:59:14+00:00",
    "field": "text",
-   "points": 58,
+   "points": 69,
    "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
    "score": 0,
    "tier": "medium"
@@ -32,7 +44,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T14:17:42+00:00",
    "field": "",
-   "points": 31,
+   "points": 33,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -56,7 +68,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T21:12:20+00:00",
    "field": "open-source",
-   "points": 54,
+   "points": 61,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -68,7 +80,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T20:02:13+00:00",
    "field": "code",
-   "points": 508,
+   "points": 516,
    "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
    "score": 2,
    "tier": "medium"
@@ -92,7 +104,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T12:47:51+00:00",
    "field": "code",
-   "points": 350,
+   "points": 354,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -104,7 +116,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1260,
+   "points": 1270,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -176,7 +188,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 571,
+   "points": 572,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -200,7 +212,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 491,
+   "points": 492,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -236,7 +248,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:17:17+00:00",
    "field": "text",
-   "points": 138,
+   "points": 140,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -248,7 +260,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:08:29+00:00",
    "field": "text",
-   "points": 35,
+   "points": 36,
    "image": "https://compilecad.com/og/claude-3d-builds",
    "score": 1,
    "tier": "medium"
@@ -272,7 +284,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 600,
+   "points": 601,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -320,7 +332,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1642,
+   "points": 1644,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -473,7 +485,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T18:13:58+00:00",
    "field": "text",
-   "points": 536,
+   "points": 537,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -555,7 +567,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T11:50:33+00:00",
    "field": "text",
-   "points": 95,
+   "points": 96,
    "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
    "score": 1,
    "tier": "medium"
@@ -591,7 +603,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T06:05:14+00:00",
    "field": "text",
-   "points": 1764,
+   "points": 1766,
    "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
    "score": 2,
    "tier": "medium"
@@ -1753,17 +1765,6 @@
    "field": "text",
    "points": 617,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:01:30+00:00",
-   "field": "audio",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
    "score": 2,
    "tier": "medium"
   }
