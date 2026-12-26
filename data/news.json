@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26T01:08:48+00:00",
+ "updated": "2026-12-26T09:52:45+00:00",
  "items": [
+  {
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "source": "Hacker News",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T06:21:09+00:00",
+   "field": "",
+   "points": 37,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "source": "Hacker News",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T01:55:21+00:00",
+   "field": "text",
+   "points": 85,
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8b221d9b841918cda4f74bb6df8fa6a1eae530c6-1254x1254.png?w=1200&auto=format",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Evil Attractor States in LLMs",
+   "source": "Hacker News",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T23:17:07+00:00",
+   "field": "",
+   "points": 193,
+   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
    "source": "Hacker News",
@@ -8,9 +44,33 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T19:58:31+00:00",
    "field": "",
-   "points": 183,
+   "points": 373,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51053043",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T19:42:37+00:00",
+   "field": "text",
+   "points": 33,
    "image": "",
    "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+   "source": "Hacker News",
+   "url": "https://github.com/cr0sh/leo-public",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T16:15:17+00:00",
+   "field": "open-source",
+   "points": 38,
+   "image": "https://opengraph.githubassets.com/f8e83c107dbbcf2830e14132a8e7cfa199f156ad84a41f149f6a8e16c14862dc/cr0sh/leo-public",
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -20,10 +80,10 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T15:34:21+00:00",
    "field": "text",
-   "points": 252,
+   "points": 309,
    "image": "",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
@@ -32,7 +92,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T14:59:14+00:00",
    "field": "text",
-   "points": 69,
+   "points": 74,
    "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
    "score": 0,
    "tier": "medium"
@@ -44,7 +104,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T14:17:42+00:00",
    "field": "",
-   "points": 33,
+   "points": 34,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -68,7 +128,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T21:12:20+00:00",
    "field": "open-source",
-   "points": 61,
+   "points": 65,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -80,7 +140,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T20:02:13+00:00",
    "field": "code",
-   "points": 516,
+   "points": 521,
    "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
    "score": 2,
    "tier": "medium"
@@ -92,7 +152,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T15:58:39+00:00",
    "field": "",
-   "points": 133,
+   "points": 135,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -104,7 +164,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T12:47:51+00:00",
    "field": "code",
-   "points": 354,
+   "points": 358,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -116,7 +176,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1270,
+   "points": 1273,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -140,7 +200,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T05:23:39+00:00",
    "field": "code",
-   "points": 200,
+   "points": 201,
    "image": "",
    "score": -1,
    "tier": "medium"
@@ -176,7 +236,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T20:23:53+00:00",
    "field": "text",
-   "points": 62,
+   "points": 63,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -188,7 +248,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 572,
+   "points": 573,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -212,7 +272,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 492,
+   "points": 493,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -248,7 +308,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:17:17+00:00",
    "field": "text",
-   "points": 140,
+   "points": 142,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -296,7 +356,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T12:58:14+00:00",
    "field": "",
-   "points": 120,
+   "points": 121,
    "image": "https://symbolic.software/og/post_hu_6d96ea2afa360c91.png",
    "score": 1,
    "tier": "medium"
@@ -308,7 +368,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T11:29:39+00:00",
    "field": "open-source",
-   "points": 228,
+   "points": 229,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -332,7 +392,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1644,
+   "points": 1645,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -651,7 +711,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1239,
+   "points": 1240,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -1149,7 +1209,7 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T16:33:12+00:00",
    "field": "text",
-   "points": 829,
+   "points": 830,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
@@ -1388,7 +1448,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T16:45:43+00:00",
    "field": "text",
-   "points": 462,
+   "points": 463,
    "image": "https://canarics.com/og-preview.jpg",
    "score": 2,
    "tier": "medium"
@@ -1709,63 +1769,6 @@
    "points": 205,
    "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
    "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-   "source": "Hacker News",
-   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T01:02:34+00:00",
-   "field": "",
-   "points": 103,
-   "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Gemini Decision 2",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T22:07:20+00:00",
-   "field": "text",
-   "points": 617,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
-   "score": 2,
    "tier": "medium"
   }
  ]
