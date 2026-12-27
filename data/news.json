@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T05:39:47+00:00",
+ "updated": "2026-12-27T13:10:01+00:00",
  "items": [
+  {
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "source": "Hacker News",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T04:46:00+00:00",
+   "field": "",
+   "points": 73,
+   "image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
+   "score": 1,
+   "tier": "medium"
+  },
   {
    "title": "Ask HN: How Would AI Smell?",
    "source": "Hacker News",
@@ -8,7 +20,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T02:48:26+00:00",
    "field": "",
-   "points": 50,
+   "points": 69,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -20,7 +32,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T23:38:35+00:00",
    "field": "",
-   "points": 118,
+   "points": 128,
    "image": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/17151933/github-sign-in-idv.jpg",
    "score": 2,
    "tier": "medium"
@@ -32,7 +44,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T16:19:19+00:00",
    "field": "",
-   "points": 913,
+   "points": 1086,
    "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
    "score": 3,
    "tier": "top"
@@ -44,7 +56,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T15:20:23+00:00",
    "field": "",
-   "points": 252,
+   "points": 260,
    "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
    "score": 2,
    "tier": "medium"
@@ -56,7 +68,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T06:21:09+00:00",
    "field": "",
-   "points": 200,
+   "points": 213,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -80,7 +92,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T23:17:07+00:00",
    "field": "",
-   "points": 246,
+   "points": 248,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
    "score": 1,
    "tier": "medium"
@@ -92,7 +104,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T19:58:31+00:00",
    "field": "",
-   "points": 465,
+   "points": 469,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -116,7 +128,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T16:15:17+00:00",
    "field": "open-source",
-   "points": 44,
+   "points": 45,
    "image": "https://opengraph.githubassets.com/f8e83c107dbbcf2830e14132a8e7cfa199f156ad84a41f149f6a8e16c14862dc/cr0sh/leo-public",
    "score": 0,
    "tier": "medium"
@@ -188,7 +200,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T20:02:13+00:00",
    "field": "code",
-   "points": 528,
+   "points": 529,
    "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
    "score": 2,
    "tier": "medium"
@@ -224,7 +236,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1281,
+   "points": 1282,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -344,7 +356,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T16:13:27+00:00",
    "field": "",
-   "points": 261,
+   "points": 262,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -368,7 +380,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:08:29+00:00",
    "field": "text",
-   "points": 36,
+   "points": 37,
    "image": "https://compilecad.com/og/claude-3d-builds",
    "score": 1,
    "tier": "medium"
@@ -392,7 +404,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 602,
+   "points": 603,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -428,7 +440,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 539,
+   "points": 540,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -488,7 +500,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T00:28:03+00:00",
    "field": "",
-   "points": 839,
+   "points": 841,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -558,7 +570,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:56:29+00:00",
    "field": "",
-   "points": 226,
+   "points": 227,
    "image": "https://opengraph.githubassets.com/ac1783a1b110876c35d4ade3233d7b729f56514fc45cc707669701608626119f/anthropics/crypto-notes",
    "score": 1,
    "tier": "medium"
@@ -759,7 +771,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1241,
+   "points": 1243,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -819,7 +831,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T19:52:37+00:00",
    "field": "open-source",
-   "points": 945,
+   "points": 946,
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
@@ -1759,17 +1771,6 @@
    "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "Hugging Face Memo Series",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T12:20:44+00:00",
-   "field": "open-source",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
-   "score": 2,
-   "tier": "medium"
   }
  ]
 }
