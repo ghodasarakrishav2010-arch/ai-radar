@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T21:46:17+00:00",
+ "updated": "2026-12-27T05:39:47+00:00",
  "items": [
+  {
+   "title": "Ask HN: How Would AI Smell?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51069669",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T02:48:26+00:00",
+   "field": "",
+   "points": 50,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "US bill would require identity checks to download certain AI models",
+   "source": "Hacker News",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T23:38:35+00:00",
+   "field": "",
+   "points": 118,
+   "image": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/17151933/github-sign-in-idv.jpg",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "source": "Hacker News",
@@ -8,7 +32,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T16:19:19+00:00",
    "field": "",
-   "points": 579,
+   "points": 913,
    "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
    "score": 3,
    "tier": "top"
@@ -20,7 +44,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T15:20:23+00:00",
    "field": "",
-   "points": 239,
+   "points": 252,
    "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
    "score": 2,
    "tier": "medium"
@@ -32,7 +56,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T06:21:09+00:00",
    "field": "",
-   "points": 155,
+   "points": 200,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -56,7 +80,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T23:17:07+00:00",
    "field": "",
-   "points": 244,
+   "points": 246,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
    "score": 1,
    "tier": "medium"
@@ -68,7 +92,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T19:58:31+00:00",
    "field": "",
-   "points": 455,
+   "points": 465,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -80,7 +104,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T19:42:37+00:00",
    "field": "text",
-   "points": 43,
+   "points": 48,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -104,7 +128,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T15:34:21+00:00",
    "field": "text",
-   "points": 347,
+   "points": 348,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -116,7 +140,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T14:59:14+00:00",
    "field": "text",
-   "points": 75,
+   "points": 76,
    "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
    "score": 0,
    "tier": "medium"
@@ -128,7 +152,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T14:17:42+00:00",
    "field": "",
-   "points": 34,
+   "points": 35,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -140,7 +164,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T22:16:21+00:00",
    "field": "",
-   "points": 114,
+   "points": 115,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -152,7 +176,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T21:12:20+00:00",
    "field": "open-source",
-   "points": 68,
+   "points": 70,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -272,7 +296,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 574,
+   "points": 575,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -332,7 +356,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T14:17:17+00:00",
    "field": "text",
-   "points": 145,
+   "points": 148,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -356,7 +380,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:43:24+00:00",
    "field": "text",
-   "points": 337,
+   "points": 338,
    "image": "https://opengraph.githubassets.com/a16285e76fcbb8bd561edd7c24d3eab05c47a3618e00d991c1401c54f13d1b04/erfanzar/inferrax",
    "score": 2,
    "tier": "medium"
@@ -380,7 +404,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T12:58:14+00:00",
    "field": "",
-   "points": 121,
+   "points": 122,
    "image": "https://symbolic.software/og/post_hu_6d96ea2afa360c91.png",
    "score": 1,
    "tier": "medium"
@@ -416,7 +440,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:07:08+00:00",
    "field": "text",
-   "points": 1647,
+   "points": 1648,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -1746,30 +1770,6 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
    "score": 2,
    "tier": "medium"
-  },
-  {
-   "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-   "source": "Hacker News",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T11:02:32+00:00",
-   "field": "",
-   "points": 579,
-   "image": "https://radaibench.org/og-card.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-   "source": "Hacker News",
-   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T09:15:56+00:00",
-   "field": "code",
-   "points": 116,
-   "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large",
-   "score": 3,
-   "tier": "top"
   }
  ]
 }
