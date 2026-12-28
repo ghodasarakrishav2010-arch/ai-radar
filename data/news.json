@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T19:42:59+00:00",
+ "updated": "2026-12-28T01:04:08+00:00",
  "items": [
+  {
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "source": "Hacker News",
+   "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T23:05:55+00:00",
+   "field": "text",
+   "points": 61,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
    "source": "Hacker News",
@@ -8,7 +20,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T15:01:07+00:00",
    "field": "text",
-   "points": 136,
+   "points": 166,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -20,7 +32,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T04:46:00+00:00",
    "field": "",
-   "points": 126,
+   "points": 143,
    "image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
    "score": 2,
    "tier": "medium"
@@ -32,7 +44,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T02:48:26+00:00",
    "field": "",
-   "points": 74,
+   "points": 75,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -44,9 +56,21 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T23:38:35+00:00",
    "field": "",
-   "points": 134,
+   "points": 136,
    "image": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/17151933/github-sign-in-idv.jpg",
    "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+   "source": "Hacker News",
+   "url": "https://github.com/MuhammadSadiyev/zllm",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T20:11:08+00:00",
+   "field": "",
+   "points": 30,
+   "image": "https://opengraph.githubassets.com/07fef1bc469a78220f7389732742236da223cf741073342eaa8d53d354dd2267/MuhammadSadiyev/zllm",
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -56,7 +80,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T16:19:19+00:00",
    "field": "",
-   "points": 1151,
+   "points": 1171,
    "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
    "score": 3,
    "tier": "top"
@@ -80,7 +104,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T15:20:23+00:00",
    "field": "",
-   "points": 270,
+   "points": 275,
    "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
    "score": 2,
    "tier": "medium"
@@ -116,7 +140,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T23:17:07+00:00",
    "field": "",
-   "points": 252,
+   "points": 253,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
    "score": 1,
    "tier": "medium"
@@ -128,7 +152,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T19:58:31+00:00",
    "field": "",
-   "points": 473,
+   "points": 477,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -140,7 +164,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T19:42:37+00:00",
    "field": "text",
-   "points": 48,
+   "points": 49,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -260,7 +284,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1284,
+   "points": 1285,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -332,7 +356,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 575,
+   "points": 576,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -356,7 +380,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 495,
+   "points": 497,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -428,7 +452,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T13:19:20+00:00",
    "field": "text",
-   "points": 604,
+   "points": 605,
    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
    "score": 2,
    "tier": "medium"
@@ -464,7 +488,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T08:57:45+00:00",
    "field": "",
-   "points": 540,
+   "points": 541,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -606,7 +630,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 491,
+   "points": 492,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -795,7 +819,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T02:18:16+00:00",
    "field": "open-source",
-   "points": 1243,
+   "points": 1244,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -1748,29 +1772,6 @@
    "image": "",
    "score": 3,
    "tier": "top"
-  },
-  {
-   "title": "Gemini Titanium",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T16:03:28+00:00",
-   "field": "text",
-   "points": 744,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T16:00:35+00:00",
-   "field": "text",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-   "score": 2,
-   "tier": "medium"
   }
  ]
 }
