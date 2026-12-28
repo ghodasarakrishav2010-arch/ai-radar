@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:21:42+00:00",
+ "updated": "2026-12-28T22:23:44+00:00",
  "sources": [
   {
    "source": "Hugging Face",
@@ -24,9 +24,9 @@
   {
    "source": "Hacker News",
    "ok": true,
-   "items": 125,
+   "items": 124,
    "failed_queries": 0
   }
  ],
- "with_picture": 89
+ "with_picture": 88
 }

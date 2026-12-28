@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-28T11:21:42+00:00",
+ "updated": "2026-12-28T22:23:44+00:00",
  "items": [
+  {
+   "title": "Check if Claude's trojan ran on your device",
+   "source": "Hacker News",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T20:36:56+00:00",
+   "field": "text",
+   "points": 303,
+   "image": "https://opengraph.githubassets.com/046110fe31cae895b915c856c9aeca06f697ba574327b74ca7b109f9762e0643/LayoutXML/Umber-Finch-check",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "source": "Hacker News",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T19:51:59+00:00",
+   "field": "open-source",
+   "points": 120,
+   "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Desktop ran hidden system checks on users' PCs",
+   "source": "Hacker News",
+   "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T18:51:26+00:00",
+   "field": "text",
+   "points": 37,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Doomerism is more exhausting than AI",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51089986",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T16:29:37+00:00",
+   "field": "",
+   "points": 61,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "source": "Hacker News",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T12:36:17+00:00",
+   "field": "",
+   "points": 1645,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Time for Anthropic to Build the Tower",
    "source": "Hacker News",
@@ -8,7 +68,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T03:57:44+00:00",
    "field": "",
-   "points": 58,
+   "points": 60,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -20,7 +80,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T03:56:36+00:00",
    "field": "",
-   "points": 53,
+   "points": 59,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -32,7 +92,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T03:00:08+00:00",
    "field": "text",
-   "points": 37,
+   "points": 40,
    "image": "https://repository-images.githubusercontent.com/1508117110/8f0b405c-66ce-4699-8bcb-243dafe2707a",
    "score": 0,
    "tier": "medium"
@@ -44,7 +104,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T02:37:09+00:00",
    "field": "text",
-   "points": 301,
+   "points": 334,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -56,7 +116,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T02:32:15+00:00",
    "field": "text",
-   "points": 1566,
+   "points": 2739,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -68,7 +128,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T01:04:18+00:00",
    "field": "text",
-   "points": 153,
+   "points": 157,
    "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
    "score": 1,
    "tier": "medium"
@@ -80,7 +140,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T00:07:54+00:00",
    "field": "text",
-   "points": 152,
+   "points": 154,
    "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
    "score": 1,
    "tier": "medium"
@@ -92,7 +152,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T23:05:55+00:00",
    "field": "text",
-   "points": 449,
+   "points": 581,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -104,7 +164,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T22:55:25+00:00",
    "field": "open-source",
-   "points": 63,
+   "points": 72,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -139,7 +199,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T04:46:00+00:00",
    "field": "",
-   "points": 145,
+   "points": 147,
    "image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
    "score": 2,
    "tier": "medium"
@@ -151,7 +211,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T02:48:26+00:00",
    "field": "",
-   "points": 78,
+   "points": 79,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -187,7 +247,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T16:19:19+00:00",
    "field": "",
-   "points": 1183,
+   "points": 1198,
    "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
    "score": 3,
    "tier": "top"
@@ -199,7 +259,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T15:26:31+00:00",
    "field": "open-source",
-   "points": 31,
+   "points": 32,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -211,7 +271,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T15:20:23+00:00",
    "field": "",
-   "points": 276,
+   "points": 278,
    "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
    "score": 2,
    "tier": "medium"
@@ -259,7 +319,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T19:58:31+00:00",
    "field": "",
-   "points": 479,
+   "points": 480,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -391,7 +451,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1285,
+   "points": 1287,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -463,7 +523,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T19:26:21+00:00",
    "field": "",
-   "points": 576,
+   "points": 577,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -487,7 +547,7 @@
    "date": "2026-12-23",
    "ts": "2026-12-23T17:46:50+00:00",
    "field": "",
-   "points": 497,
+   "points": 498,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
    "score": 3,
    "tier": "top"
@@ -1056,7 +1116,7 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T16:49:21+00:00",
    "field": "",
-   "points": 97,
+   "points": 98,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -1713,63 +1773,6 @@
    "field": "",
    "points": 341,
    "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-   "source": "Hacker News",
-   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T02:59:38+00:00",
-   "field": "open-source",
-   "points": 43,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T00:00:00+00:00",
-   "field": "",
-   "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "I don't want your Claude output",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T23:28:40+00:00",
-   "field": "text",
-   "points": 1919,
-   "image": "",
    "score": 2,
    "tier": "medium"
   }
