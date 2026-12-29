@@ -1,16 +1,52 @@
 {
- "updated": "2026-12-28T22:23:44+00:00",
+ "updated": "2026-12-29T07:01:39+00:00",
  "items": [
   {
-   "title": "Check if Claude's trojan ran on your device",
+   "title": "Removing a fraud prevention test from Claude",
+   "source": "Hacker News",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T01:18:53+00:00",
+   "field": "text",
+   "points": 387,
+   "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Fraude – Anthropic Wall of Shame",
+   "source": "Hacker News",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T20:39:57+00:00",
+   "field": "",
+   "points": 480,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
    "source": "Hacker News",
    "url": "https://github.com/LayoutXML/Umber-Finch-check",
    "date": "2026-12-28",
    "ts": "2026-12-28T20:36:56+00:00",
    "field": "text",
-   "points": 303,
+   "points": 881,
    "image": "https://opengraph.githubassets.com/046110fe31cae895b915c856c9aeca06f697ba574327b74ca7b109f9762e0643/LayoutXML/Umber-Finch-check",
    "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+   "source": "Hacker News",
+   "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T20:15:36+00:00",
+   "field": "text",
+   "points": 35,
+   "image": "https://repository-images.githubusercontent.com/1515501756/cfbbe3a5-05e5-41b2-b35e-2bc89997670e",
+   "score": 0,
    "tier": "medium"
   },
   {
@@ -20,9 +56,9 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T19:51:59+00:00",
    "field": "open-source",
-   "points": 120,
+   "points": 478,
    "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -32,7 +68,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T18:51:26+00:00",
    "field": "text",
-   "points": 37,
+   "points": 75,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -44,7 +80,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T16:29:37+00:00",
    "field": "",
-   "points": 61,
+   "points": 64,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -56,7 +92,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T12:36:17+00:00",
    "field": "",
-   "points": 1645,
+   "points": 1963,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -104,7 +140,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T02:37:09+00:00",
    "field": "text",
-   "points": 334,
+   "points": 339,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -116,7 +152,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T02:32:15+00:00",
    "field": "text",
-   "points": 2739,
+   "points": 2981,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -128,7 +164,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T01:04:18+00:00",
    "field": "text",
-   "points": 157,
+   "points": 159,
    "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
    "score": 1,
    "tier": "medium"
@@ -140,7 +176,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T00:07:54+00:00",
    "field": "text",
-   "points": 154,
+   "points": 156,
    "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
    "score": 1,
    "tier": "medium"
@@ -152,7 +188,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T23:05:55+00:00",
    "field": "text",
-   "points": 581,
+   "points": 612,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -164,7 +200,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T22:55:25+00:00",
    "field": "open-source",
-   "points": 72,
+   "points": 73,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -176,7 +212,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T19:03:14+00:00",
    "field": "",
-   "points": 30,
+   "points": 31,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -199,7 +235,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T04:46:00+00:00",
    "field": "",
-   "points": 147,
+   "points": 149,
    "image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
    "score": 2,
    "tier": "medium"
@@ -223,7 +259,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T23:38:35+00:00",
    "field": "",
-   "points": 136,
+   "points": 137,
    "image": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/17151933/github-sign-in-idv.jpg",
    "score": 2,
    "tier": "medium"
@@ -247,7 +283,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T16:19:19+00:00",
    "field": "",
-   "points": 1198,
+   "points": 1201,
    "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
    "score": 3,
    "tier": "top"
@@ -283,7 +319,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T06:21:09+00:00",
    "field": "",
-   "points": 218,
+   "points": 219,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -355,7 +391,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T15:34:21+00:00",
    "field": "text",
-   "points": 349,
+   "points": 350,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -1737,42 +1773,6 @@
    "field": "open-source",
    "points": 309,
    "image": "https://huggingnews.com/og/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7.png?v=1n4q0s7",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-   "source": "Hacker News",
-   "url": "https://www.impulselabs.ai/",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T15:08:05+00:00",
-   "field": "",
-   "points": 32,
-   "image": "https://www.impulselabs.ai/og/home-ae5ff0eed6.png",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude started blocking family history DNA research",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T13:55:55+00:00",
-   "field": "text",
-   "points": 34,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-   "source": "Hacker News",
-   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T04:20:49+00:00",
-   "field": "",
-   "points": 341,
-   "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
    "score": 2,
    "tier": "medium"
   }
