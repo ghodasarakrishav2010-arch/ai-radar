@@ -1,16 +1,88 @@
 {
- "updated": "2026-12-29T17:13:49+00:00",
+ "updated": "2026-12-29T23:32:54+00:00",
  "items": [
   {
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "title": "Trust in Claude Is Eroding",
+   "source": "Hacker News",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T20:46:58+00:00",
+   "field": "text",
+   "points": 78,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51109643",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T20:40:52+00:00",
+   "field": "",
+   "points": 55,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "source": "Hacker News",
+   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T19:02:16+00:00",
+   "field": "text",
+   "points": 77,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: What is the end game of AI?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51108165",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T18:59:30+00:00",
+   "field": "",
+   "points": 54,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Why Anthropic is a bad company",
+   "source": "Hacker News",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T18:35:08+00:00",
+   "field": "",
+   "points": 589,
+   "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "source": "Hacker News",
+   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T16:08:33+00:00",
+   "field": "",
+   "points": 92,
+   "image": "https://web.archive.org/web/20261215104839im_/https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
    "source": "Hacker News",
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
    "date": "2026-12-29",
    "ts": "2026-12-29T15:18:47+00:00",
    "field": "text",
-   "points": 73,
+   "points": 177,
    "image": "",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -20,7 +92,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T14:28:09+00:00",
    "field": "",
-   "points": 37,
+   "points": 64,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -32,7 +104,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T14:26:54+00:00",
    "field": "text",
-   "points": 359,
+   "points": 877,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -56,7 +128,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T11:12:53+00:00",
    "field": "text",
-   "points": 413,
+   "points": 621,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
    "score": 2,
    "tier": "medium"
@@ -68,8 +140,20 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T10:49:54+00:00",
    "field": "",
-   "points": 122,
+   "points": 182,
    "image": "https://substackcdn.com/image/fetch/$s_!AuU2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHakAYoAawAAnk6n.jpg",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+   "source": "Hacker News",
+   "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T08:49:39+00:00",
+   "field": "open-source",
+   "points": 30,
+   "image": "",
    "score": 1,
    "tier": "medium"
   },
@@ -80,7 +164,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T07:17:37+00:00",
    "field": "",
-   "points": 66,
+   "points": 71,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -92,7 +176,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T05:03:20+00:00",
    "field": "text",
-   "points": 72,
+   "points": 79,
    "image": "https://image.theregister.com/5318509.jpg?imageId=5318509&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
    "score": 0,
    "tier": "medium"
@@ -104,7 +188,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T01:18:53+00:00",
    "field": "text",
-   "points": 1013,
+   "points": 1084,
    "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
    "score": 2,
    "tier": "medium"
@@ -116,7 +200,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T20:39:57+00:00",
    "field": "",
-   "points": 522,
+   "points": 527,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -128,7 +212,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T20:36:56+00:00",
    "field": "text",
-   "points": 1093,
+   "points": 1125,
    "image": "https://opengraph.githubassets.com/046110fe31cae895b915c856c9aeca06f697ba574327b74ca7b109f9762e0643/LayoutXML/Umber-Finch-check",
    "score": 2,
    "tier": "medium"
@@ -152,7 +236,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T19:51:59+00:00",
    "field": "open-source",
-   "points": 829,
+   "points": 867,
    "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
    "score": 2,
    "tier": "medium"
@@ -164,7 +248,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T18:51:26+00:00",
    "field": "text",
-   "points": 81,
+   "points": 83,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -176,7 +260,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T16:29:37+00:00",
    "field": "",
-   "points": 65,
+   "points": 66,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -188,7 +272,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T12:36:17+00:00",
    "field": "",
-   "points": 2024,
+   "points": 2040,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -212,7 +296,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T03:56:36+00:00",
    "field": "",
-   "points": 59,
+   "points": 60,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -236,7 +320,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T02:37:09+00:00",
    "field": "text",
-   "points": 343,
+   "points": 345,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -248,7 +332,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T02:32:15+00:00",
    "field": "text",
-   "points": 3047,
+   "points": 3065,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -284,7 +368,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T23:05:55+00:00",
    "field": "text",
-   "points": 623,
+   "points": 629,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -314,14 +398,15 @@
    "tier": "medium"
   },
   {
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "source": "Google DeepMind",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "source": "Hacker News",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27",
-   "ts": "2026-12-27T14:50:31+00:00",
+   "ts": "2026-12-27T15:01:07+00:00",
    "field": "text",
+   "points": 183,
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-   "score": 2,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -343,7 +428,7 @@
    "date": "2026-12-27",
    "ts": "2026-12-27T04:46:00+00:00",
    "field": "",
-   "points": 150,
+   "points": 151,
    "image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
    "score": 2,
    "tier": "medium"
@@ -427,7 +512,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T06:21:09+00:00",
    "field": "",
-   "points": 219,
+   "points": 220,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -487,7 +572,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T16:15:17+00:00",
    "field": "open-source",
-   "points": 45,
+   "points": 46,
    "image": "https://opengraph.githubassets.com/f8e83c107dbbcf2830e14132a8e7cfa199f156ad84a41f149f6a8e16c14862dc/cr0sh/leo-public",
    "score": 0,
    "tier": "medium"
@@ -499,7 +584,7 @@
    "date": "2026-12-25",
    "ts": "2026-12-25T15:34:21+00:00",
    "field": "text",
-   "points": 350,
+   "points": 352,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -941,7 +1026,7 @@
    "date": "2026-12-22",
    "ts": "2026-12-22T19:47:35+00:00",
    "field": "text",
-   "points": 492,
+   "points": 493,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
    "score": 2,
    "tier": "medium"
@@ -1699,84 +1784,6 @@
    "field": "",
    "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
    "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2611.29513",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T03:46:18+00:00",
-   "field": "",
-   "points": 31,
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "code",
-   "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Market beyond your means",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "code",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "From better models to faster inference with Etched",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "field": "",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-   "score": 4,
-   "tier": "top"
-  },
-  {
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T22:51:03+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
-   "score": 5,
    "tier": "top"
   }
  ]
