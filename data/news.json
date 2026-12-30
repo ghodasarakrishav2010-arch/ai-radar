@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-30T14:23:25+00:00",
+ "updated": "2026-12-30T23:33:42+00:00",
  "items": [
+  {
+   "title": "Claude 5.6 now bans genealogical research?",
+   "source": "Hacker News",
+   "url": "https://imgur.com/a/3YQon9a",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T19:13:52+00:00",
+   "field": "text",
+   "points": 109,
+   "image": "https://i.imgur.com/OTNo64Xh.jpg",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "source": "Hacker News",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T18:09:34+00:00",
+   "field": "",
+   "points": 406,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "How LLMs work, an intuitive and visual guide",
+   "source": "Hacker News",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T16:38:29+00:00",
+   "field": "",
+   "points": 627,
+   "image": "",
+   "score": 3,
+   "tier": "top"
+  },
+  {
+   "title": "Anthropic is building a program to get right wing medias on board",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T15:05:26+00:00",
+   "field": "",
+   "points": 55,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude is refusing to do a ton of math now",
+   "source": "Hacker News",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T12:10:02+00:00",
+   "field": "text",
+   "points": 85,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "score": 0,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic refused $100k refund to AI researcher",
    "source": "Hacker News",
@@ -8,7 +68,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T05:54:05+00:00",
    "field": "",
-   "points": 33,
+   "points": 41,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -20,7 +80,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T05:23:10+00:00",
    "field": "text",
-   "points": 31,
+   "points": 34,
    "image": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg",
    "score": 0,
    "tier": "medium"
@@ -32,7 +92,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T04:39:27+00:00",
    "field": "text",
-   "points": 840,
+   "points": 1350,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -44,7 +104,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T22:54:00+00:00",
    "field": "",
-   "points": 50,
+   "points": 52,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -56,7 +116,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T22:40:36+00:00",
    "field": "",
-   "points": 41,
+   "points": 42,
    "image": "https://www.chosun.com/resizer/v2/5U5WD6GWHJFMFG7DRFVDBL7T6Y.jpg?auth=e55f12481819e3fd56839bc23ac178489854747876f2c70c5f005db4bf7e80e6&width=1200&height=630&smart=true",
    "score": 1,
    "tier": "medium"
@@ -68,7 +128,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T20:46:58+00:00",
    "field": "text",
-   "points": 103,
+   "points": 108,
    "image": "https://daringfireball.net/graphics/df-wide-card.png",
    "score": 1,
    "tier": "medium"
@@ -80,7 +140,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T20:40:52+00:00",
    "field": "",
-   "points": 60,
+   "points": 61,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -92,7 +152,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T19:02:16+00:00",
    "field": "text",
-   "points": 91,
+   "points": 92,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -104,7 +164,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T18:59:30+00:00",
    "field": "",
-   "points": 64,
+   "points": 66,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -116,7 +176,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T18:35:08+00:00",
    "field": "",
-   "points": 742,
+   "points": 775,
    "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
    "score": 2,
    "tier": "medium"
@@ -128,7 +188,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T16:08:33+00:00",
    "field": "",
-   "points": 102,
+   "points": 103,
    "image": "https://web.archive.org/web/20261215104839im_/https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "score": 2,
    "tier": "medium"
@@ -140,7 +200,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T15:18:47+00:00",
    "field": "text",
-   "points": 215,
+   "points": 222,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -152,7 +212,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T14:28:09+00:00",
    "field": "",
-   "points": 83,
+   "points": 88,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -164,7 +224,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T14:26:54+00:00",
    "field": "text",
-   "points": 979,
+   "points": 1018,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -188,7 +248,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T11:30:35+00:00",
    "field": "",
-   "points": 157,
+   "points": 189,
    "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
    "score": 2,
    "tier": "medium"
@@ -200,7 +260,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T11:12:53+00:00",
    "field": "text",
-   "points": 654,
+   "points": 661,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
    "score": 2,
    "tier": "medium"
@@ -212,7 +272,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T10:49:54+00:00",
    "field": "",
-   "points": 196,
+   "points": 198,
    "image": "https://substackcdn.com/image/fetch/$s_!AuU2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHakAYoAawAAnk6n.jpg",
    "score": 1,
    "tier": "medium"
@@ -236,7 +296,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T07:17:37+00:00",
    "field": "",
-   "points": 72,
+   "points": 73,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -260,7 +320,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T01:18:53+00:00",
    "field": "text",
-   "points": 1102,
+   "points": 1122,
    "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
    "score": 2,
    "tier": "medium"
@@ -272,7 +332,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T20:39:57+00:00",
    "field": "",
-   "points": 532,
+   "points": 535,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -284,7 +344,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T20:36:56+00:00",
    "field": "text",
-   "points": 1144,
+   "points": 1150,
    "image": "https://opengraph.githubassets.com/046110fe31cae895b915c856c9aeca06f697ba574327b74ca7b109f9762e0643/LayoutXML/Umber-Finch-check",
    "score": 2,
    "tier": "medium"
@@ -308,7 +368,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T19:51:59+00:00",
    "field": "open-source",
-   "points": 890,
+   "points": 900,
    "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
    "score": 2,
    "tier": "medium"
@@ -332,7 +392,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T16:29:37+00:00",
    "field": "",
-   "points": 66,
+   "points": 67,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -344,7 +404,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T12:36:17+00:00",
    "field": "",
-   "points": 2061,
+   "points": 2068,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -470,15 +530,14 @@
    "tier": "medium"
   },
   {
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-   "source": "Hacker News",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27",
-   "ts": "2026-12-27T15:01:07+00:00",
+   "ts": "2026-12-27T14:50:31+00:00",
    "field": "text",
-   "points": 183,
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -548,7 +607,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T16:19:19+00:00",
    "field": "",
-   "points": 1207,
+   "points": 1208,
    "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
    "score": 3,
    "tier": "top"
@@ -752,7 +811,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1287,
+   "points": 1288,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -1727,66 +1786,6 @@
    "field": "",
    "points": 2932,
    "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "source": "Hacker News",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T13:39:22+00:00",
-   "field": "",
-   "points": 350,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-   "source": "Hacker News",
-   "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T12:36:06+00:00",
-   "field": "text",
-   "points": 94,
-   "image": "",
-   "score": 0,
-   "tier": "medium"
-  },
-  {
-   "title": "Expanding our safeguards on AI research",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T01:45:19+00:00",
-   "field": "",
-   "points": 824,
-   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "source": "Hacker News",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T23:17:24+00:00",
-   "field": "",
-   "points": 584,
-   "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Gemini Helium",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T16:33:12+00:00",
-   "field": "text",
-   "points": 830,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
    "score": 2,
    "tier": "medium"
   }
