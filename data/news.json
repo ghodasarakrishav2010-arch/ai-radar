@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-31T21:22:36+00:00",
+ "updated": "2027-01-01T06:47:40+00:00",
  "items": [
+  {
+   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+   "source": "Hacker News",
+   "url": "https://pathguided.com/reports/workhorses",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T02:27:19+00:00",
+   "field": "code",
+   "points": 60,
+   "image": "https://pathguided.com/images/marketing/pages-og/report-workhorses.png?v=9addef455aff389f",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T23:58:38+00:00",
+   "field": "",
+   "points": 119,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "source": "Hacker News",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T22:05:00+00:00",
+   "field": "text",
+   "points": 46,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "Ask HN: Good alternatives to Claude?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T22:05:00+00:00",
+   "field": "text",
+   "points": 270,
+   "image": "",
+   "score": 1,
+   "tier": "medium"
+  },
+  {
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "source": "Hacker News",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T21:12:35+00:00",
+   "field": "",
+   "points": 382,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
    "source": "Hacker News",
@@ -8,9 +68,9 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T19:00:34+00:00",
    "field": "",
-   "points": 280,
+   "points": 315,
    "image": "https://opengraph.githubassets.com/fd31080f480f4517e88756d51b34ee50692d4a7fb04e7d7a6f622ff6e44abad1/kevinnbass/anthropic-political-money-and-network",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -20,7 +80,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T16:34:00+00:00",
    "field": "",
-   "points": 61,
+   "points": 69,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -32,7 +92,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T16:22:24+00:00",
    "field": "text",
-   "points": 428,
+   "points": 812,
    "image": "https://opengraph.githubassets.com/048f355a2186a6db7d2369a410911f182b0e112f94e9c8f83133800d6e42ae0a/DavidBellamy/claude-sift-beacon-evidence",
    "score": 2,
    "tier": "medium"
@@ -44,7 +104,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T15:09:24+00:00",
    "field": "",
-   "points": 237,
+   "points": 257,
    "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
    "score": 1,
    "tier": "medium"
@@ -56,7 +116,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T15:01:25+00:00",
    "field": "code",
-   "points": 1157,
+   "points": 1374,
    "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
    "score": 3,
    "tier": "top"
@@ -68,7 +128,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T13:49:01+00:00",
    "field": "text",
-   "points": 107,
+   "points": 122,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -80,9 +140,9 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T12:16:33+00:00",
    "field": "code",
-   "points": 98,
+   "points": 102,
    "image": "",
-   "score": 0,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -92,7 +152,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T09:58:59+00:00",
    "field": "text",
-   "points": 67,
+   "points": 70,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -104,7 +164,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T06:05:19+00:00",
    "field": "text",
-   "points": 75,
+   "points": 80,
    "image": "https://www.hallattorneys.com/social-image",
    "score": 0,
    "tier": "medium"
@@ -116,7 +176,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T05:56:02+00:00",
    "field": "text",
-   "points": 202,
+   "points": 205,
    "image": "https://www.hallattorneys.com/social-image",
    "score": 1,
    "tier": "medium"
@@ -140,7 +200,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T04:22:03+00:00",
    "field": "text",
-   "points": 281,
+   "points": 284,
    "image": "https://declauding.org/social.png?v=2",
    "score": 1,
    "tier": "medium"
@@ -152,7 +212,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T01:14:32+00:00",
    "field": "",
-   "points": 594,
+   "points": 605,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -188,7 +248,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T18:09:34+00:00",
    "field": "",
-   "points": 555,
+   "points": 562,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -200,7 +260,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T16:38:29+00:00",
    "field": "",
-   "points": 1117,
+   "points": 1130,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -224,7 +284,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T12:10:02+00:00",
    "field": "text",
-   "points": 95,
+   "points": 96,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
    "score": 0,
    "tier": "medium"
@@ -260,7 +320,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T04:39:27+00:00",
    "field": "text",
-   "points": 1420,
+   "points": 1429,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -355,7 +415,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T18:35:08+00:00",
    "field": "",
-   "points": 791,
+   "points": 794,
    "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
    "score": 2,
    "tier": "medium"
@@ -427,7 +487,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T11:30:35+00:00",
    "field": "",
-   "points": 200,
+   "points": 202,
    "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
    "score": 2,
    "tier": "medium"
@@ -439,7 +499,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T11:12:53+00:00",
    "field": "text",
-   "points": 665,
+   "points": 666,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
    "score": 2,
    "tier": "medium"
@@ -547,7 +607,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T19:51:59+00:00",
    "field": "open-source",
-   "points": 910,
+   "points": 913,
    "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
    "score": 2,
    "tier": "medium"
@@ -990,7 +1050,7 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T11:33:09+00:00",
    "field": "",
-   "points": 1288,
+   "points": 1289,
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "score": 3,
    "tier": "top"
@@ -1726,66 +1786,6 @@
    "ts": "2026-12-21T05:44:00+00:00",
    "field": "",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic designed Rattle to prevent ML research",
-   "source": "Hacker News",
-   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T03:09:08+00:00",
-   "field": "",
-   "points": 312,
-   "image": "",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T01:45:19+00:00",
-   "field": "",
-   "points": 194,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "source": "Hacker News",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T01:30:52+00:00",
-   "field": "text",
-   "points": 569,
-   "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "source": "Hacker News",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T00:50:08+00:00",
-   "field": "",
-   "points": 585,
-   "image": "",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "source": "Hacker News",
-   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T00:41:17+00:00",
-   "field": "",
-   "points": 603,
-   "image": "",
    "score": 2,
    "tier": "medium"
   }
