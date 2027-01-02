@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-02T06:03:49+00:00",
+ "updated": "2027-01-02T13:38:11+00:00",
  "items": [
+  {
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "source": "Hacker News",
+   "url": "https://data.pewdiepie.com/",
+   "date": "2027-01-02",
+   "ts": "2027-01-02T11:58:16+00:00",
+   "field": "open-source",
+   "points": 103,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Gemini 4 Neon is in a sustained nerf",
    "source": "Hacker News",
@@ -8,7 +20,7 @@
    "date": "2027-01-02",
    "ts": "2027-01-02T01:39:18+00:00",
    "field": "text",
-   "points": 34,
+   "points": 52,
    "image": "https://www.nerfcheck.com/api/og?tool=opus-5-6",
    "score": 0,
    "tier": "medium"
@@ -20,7 +32,7 @@
    "date": "2027-01-02",
    "ts": "2027-01-02T01:28:29+00:00",
    "field": "",
-   "points": 33,
+   "points": 36,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -32,10 +44,10 @@
    "date": "2027-01-02",
    "ts": "2027-01-02T01:14:47+00:00",
    "field": "",
-   "points": 147,
+   "points": 326,
    "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
-   "score": 2,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
@@ -44,7 +56,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T22:47:43+00:00",
    "field": "text",
-   "points": 35,
+   "points": 42,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -56,7 +68,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T17:20:37+00:00",
    "field": "",
-   "points": 66,
+   "points": 69,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
    "score": 0,
    "tier": "medium"
@@ -68,9 +80,9 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T16:38:30+00:00",
    "field": "text",
-   "points": 286,
+   "points": 326,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -80,7 +92,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T14:12:19+00:00",
    "field": "",
-   "points": 439,
+   "points": 626,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -92,7 +104,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T12:02:37+00:00",
    "field": "",
-   "points": 423,
+   "points": 426,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -104,7 +116,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T06:52:09+00:00",
    "field": "",
-   "points": 43,
+   "points": 44,
    "image": "https://i.insider.com/6b371c8e0d57e526fdfcfdae?width=1200&format=jpeg",
    "score": 0,
    "tier": "medium"
@@ -128,7 +140,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T23:58:38+00:00",
    "field": "",
-   "points": 156,
+   "points": 157,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -140,7 +152,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T22:05:00+00:00",
    "field": "text",
-   "points": 72,
+   "points": 73,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -152,7 +164,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T22:05:00+00:00",
    "field": "text",
-   "points": 539,
+   "points": 544,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -176,7 +188,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T21:12:35+00:00",
    "field": "",
-   "points": 410,
+   "points": 412,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -200,7 +212,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T16:34:00+00:00",
    "field": "",
-   "points": 77,
+   "points": 78,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -212,7 +224,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T16:22:24+00:00",
    "field": "text",
-   "points": 966,
+   "points": 970,
    "image": "https://opengraph.githubassets.com/048f355a2186a6db7d2369a410911f182b0e112f94e9c8f83133800d6e42ae0a/DavidBellamy/claude-sift-beacon-evidence",
    "score": 2,
    "tier": "medium"
@@ -236,7 +248,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T15:01:25+00:00",
    "field": "code",
-   "points": 1487,
+   "points": 1497,
    "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
    "score": 3,
    "tier": "top"
@@ -248,7 +260,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T13:49:01+00:00",
    "field": "text",
-   "points": 127,
+   "points": 128,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -344,7 +356,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T01:14:32+00:00",
    "field": "",
-   "points": 621,
+   "points": 622,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -403,7 +415,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T16:38:29+00:00",
    "field": "",
-   "points": 1150,
+   "points": 1153,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -535,7 +547,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T18:59:30+00:00",
    "field": "",
-   "points": 73,
+   "points": 74,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -619,7 +631,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T11:30:35+00:00",
    "field": "",
-   "points": 205,
+   "points": 207,
    "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
    "score": 2,
    "tier": "medium"
@@ -913,14 +925,15 @@
    "tier": "medium"
   },
   {
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "source": "Google DeepMind",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "source": "Hacker News",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27",
-   "ts": "2026-12-27T14:50:31+00:00",
+   "ts": "2026-12-27T15:01:07+00:00",
    "field": "text",
+   "points": 183,
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-   "score": 2,
+   "score": 1,
    "tier": "medium"
   },
   {
@@ -1026,7 +1039,7 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T06:21:09+00:00",
    "field": "",
-   "points": 221,
+   "points": 222,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -1781,18 +1794,6 @@
    "points": 53,
    "score": 0,
    "tier": "medium"
-  },
-  {
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "source": "Hacker News",
-   "url": "https://commontraces.org/",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T19:52:37+00:00",
-   "field": "open-source",
-   "points": 946,
-   "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
-   "score": 5,
-   "tier": "top"
   }
  ]
 }
