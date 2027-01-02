@@ -1,6 +1,54 @@
 {
- "updated": "2027-01-01T23:33:47+00:00",
+ "updated": "2027-01-02T06:03:49+00:00",
  "items": [
+  {
+   "title": "Gemini 4 Neon is in a sustained nerf",
+   "source": "Hacker News",
+   "url": "https://www.nerfcheck.com",
+   "date": "2027-01-02",
+   "ts": "2027-01-02T01:39:18+00:00",
+   "field": "text",
+   "points": 34,
+   "image": "https://www.nerfcheck.com/api/og?tool=opus-5-6",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "AI Has Dehumanized Me",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51154938",
+   "date": "2027-01-02",
+   "ts": "2027-01-02T01:28:29+00:00",
+   "field": "",
+   "points": 33,
+   "image": "",
+   "score": 0,
+   "tier": "medium"
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "date": "2027-01-02",
+   "ts": "2027-01-02T01:14:47+00:00",
+   "field": "",
+   "points": 147,
+   "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+   "score": 2,
+   "tier": "medium"
+  },
+  {
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51153304",
+   "date": "2027-01-01",
+   "ts": "2027-01-01T22:47:43+00:00",
+   "field": "text",
+   "points": 35,
+   "image": "",
+   "score": 2,
+   "tier": "medium"
+  },
   {
    "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
    "source": "Hacker News",
@@ -8,7 +56,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T17:20:37+00:00",
    "field": "",
-   "points": 55,
+   "points": 66,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
    "score": 0,
    "tier": "medium"
@@ -20,7 +68,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T16:38:30+00:00",
    "field": "text",
-   "points": 234,
+   "points": 286,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
    "score": 1,
    "tier": "medium"
@@ -32,10 +80,10 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T14:12:19+00:00",
    "field": "",
-   "points": 78,
+   "points": 439,
    "image": "",
-   "score": 1,
-   "tier": "medium"
+   "score": 3,
+   "tier": "top"
   },
   {
    "title": "Tell HN: You can't ever change your Anthropic email",
@@ -44,7 +92,7 @@
    "date": "2027-01-01",
    "ts": "2027-01-01T12:02:37+00:00",
    "field": "",
-   "points": 411,
+   "points": 423,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -80,7 +128,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T23:58:38+00:00",
    "field": "",
-   "points": 155,
+   "points": 156,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -92,7 +140,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T22:05:00+00:00",
    "field": "text",
-   "points": 70,
+   "points": 72,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -104,7 +152,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T22:05:00+00:00",
    "field": "text",
-   "points": 533,
+   "points": 539,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -116,7 +164,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T21:58:27+00:00",
    "field": "",
-   "points": 35,
+   "points": 38,
    "image": "https://artificialanalysis.ai/en/models/grok-5/opengraph-image?12b2c4c590c9b596",
    "score": 0,
    "tier": "medium"
@@ -140,7 +188,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T19:00:34+00:00",
    "field": "",
-   "points": 336,
+   "points": 339,
    "image": "https://opengraph.githubassets.com/fd31080f480f4517e88756d51b34ee50692d4a7fb04e7d7a6f622ff6e44abad1/kevinnbass/anthropic-political-money-and-network",
    "score": 2,
    "tier": "medium"
@@ -164,7 +212,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T16:22:24+00:00",
    "field": "text",
-   "points": 962,
+   "points": 966,
    "image": "https://opengraph.githubassets.com/048f355a2186a6db7d2369a410911f182b0e112f94e9c8f83133800d6e42ae0a/DavidBellamy/claude-sift-beacon-evidence",
    "score": 2,
    "tier": "medium"
@@ -188,7 +236,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T15:01:25+00:00",
    "field": "code",
-   "points": 1472,
+   "points": 1487,
    "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
    "score": 3,
    "tier": "top"
@@ -212,7 +260,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T12:16:33+00:00",
    "field": "code",
-   "points": 105,
+   "points": 106,
    "image": "",
    "score": 1,
    "tier": "medium"
@@ -296,7 +344,7 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T01:14:32+00:00",
    "field": "",
-   "points": 620,
+   "points": 621,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -343,7 +391,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T18:09:34+00:00",
    "field": "",
-   "points": 570,
+   "points": 571,
    "image": "",
    "score": 2,
    "tier": "medium"
@@ -355,7 +403,7 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T16:38:29+00:00",
    "field": "",
-   "points": 1146,
+   "points": 1150,
    "image": "",
    "score": 3,
    "tier": "top"
@@ -535,7 +583,7 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T14:28:09+00:00",
    "field": "",
-   "points": 93,
+   "points": 94,
    "image": "",
    "score": 0,
    "tier": "medium"
@@ -703,7 +751,7 @@
    "date": "2026-12-28",
    "ts": "2026-12-28T19:51:59+00:00",
    "field": "open-source",
-   "points": 913,
+   "points": 914,
    "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
    "score": 2,
    "tier": "medium"
@@ -865,15 +913,14 @@
    "tier": "medium"
   },
   {
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-   "source": "Hacker News",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27",
-   "ts": "2026-12-27T15:01:07+00:00",
+   "ts": "2026-12-27T14:50:31+00:00",
    "field": "text",
-   "points": 183,
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-   "score": 1,
+   "score": 2,
    "tier": "medium"
   },
   {
@@ -1746,53 +1793,6 @@
    "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
    "score": 5,
    "tier": "top"
-  },
-  {
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-   "source": "Hacker News",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T19:20:53+00:00",
-   "field": "text",
-   "points": 177,
-   "image": "",
-   "score": 1,
-   "tier": "medium"
-  },
-  {
-   "title": "Claude sabotaged latest Strata release?",
-   "source": "Hacker News",
-   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T18:40:23+00:00",
-   "field": "text",
-   "points": 410,
-   "image": "",
-   "score": 3,
-   "tier": "top"
-  },
-  {
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T18:12:39+00:00",
-   "field": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
-   "score": 2,
-   "tier": "medium"
-  },
-  {
-   "title": "Updating Claude's Constitution",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T18:00:19+00:00",
-   "field": "text",
-   "points": 38,
-   "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
-   "score": 0,
-   "tier": "medium"
   }
  ]
 }
